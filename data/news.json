@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28T13:42:44.548914+00:00",
+  "fetched_at": "2026-11-28T21:24:55.720374+00:00",
   "total": 118,
   "items": [
     {
@@ -2213,28 +2213,28 @@
       "_translation_hash": "e012fb3ab164d7c0753c4e0e70e6080b2108b8ee93b0f2b70990e6cecedfe1aa"
     },
     {
-      "title": "PPI for final demand increases 0.3% in October; goods advance 0.5%, services rise 0.2%",
-      "link": "https://www.bls.gov/news.release/archives/ppi_11132026.htm",
-      "summary": "",
-      "published_at": "2026-11-13T07:50:34.956-05:00",
-      "source": "bls_ppi",
-      "category": "inflation",
-      "impact": "medium",
+      "title": "GDP, (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
+      "link": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+      "summary": "Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026 (July, August, and September), according to the second estimate released today by the U.S. Bureau of Economic Analysis (BEA). In the second quarter, real GDP increased 2.2 percent. The contributors to the increase in real GDP in the third quarter were increases in investment, consumer spending, and government spending that were partly offset by a decrease in exports. Imports, which are a sub",
+      "published_at": "Wed, 25 Nov 2026 08:30:00 EST",
+      "source": "bea",
+      "category": "growth",
+      "impact": "high",
       "gold_bias": "neutral",
-      "why_key": "inflation_neutral",
-      "_translation_hash": "c2f9364567be754d6c8a9eeeb80e6f915f5c9d51e44de0250276f9b726366d2b"
+      "why_key": "growth_neutral",
+      "_translation_hash": "3bc6c6eae7a443818f72733f2a7fad3aef84737e5d421f8a7efd4705b459155e"
     },
     {
-      "title": "PPI for final demand increases 1.3% in September; goods advance 2.6%, services rise 0.8%",
-      "link": "https://www.bls.gov/news.release/archives/ppi_10152026.htm",
-      "summary": "",
-      "published_at": "2026-10-15T07:50:51.146-04:00",
-      "source": "bls_ppi",
-      "category": "inflation",
-      "impact": "medium",
+      "title": "Personal Income and Outlays, October 2026",
+      "link": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+      "summary": "Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)–personal income less personal current taxes–increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 percent). Personal outlays–the sum of PCE, personal interest payments, and personal current transfer payments–increased $69.3 billion in Oct",
+      "published_at": "Wed, 25 Nov 2026 08:30:00 EST",
+      "source": "bea",
+      "category": "growth",
+      "impact": "high",
       "gold_bias": "neutral",
-      "why_key": "inflation_neutral",
-      "_translation_hash": "8664b1562ed6090060f871b5acf8ca52f23a18c0161d2cf3015acbb3d55c6dad"
+      "why_key": "growth_neutral",
+      "_translation_hash": "273c815d2000a86d80dab91da4b702b546a64a199e1d862f65c2e00666fd60ca"
     }
   ]
 }
