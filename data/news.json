@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28T21:24:55.720374+00:00",
+  "fetched_at": "2026-11-29T02:29:05.393751+00:00",
   "total": 118,
   "items": [
     {
@@ -2213,28 +2213,28 @@
       "_translation_hash": "e012fb3ab164d7c0753c4e0e70e6080b2108b8ee93b0f2b70990e6cecedfe1aa"
     },
     {
-      "title": "GDP, (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
-      "link": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-      "summary": "Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026 (July, August, and September), according to the second estimate released today by the U.S. Bureau of Economic Analysis (BEA). In the second quarter, real GDP increased 2.2 percent. The contributors to the increase in real GDP in the third quarter were increases in investment, consumer spending, and government spending that were partly offset by a decrease in exports. Imports, which are a sub",
-      "published_at": "Wed, 25 Nov 2026 08:30:00 EST",
-      "source": "bea",
-      "category": "growth",
-      "impact": "high",
+      "title": "September job openings, hires, and total separations change little; quits increase",
+      "link": "https://www.bls.gov/news.release/archives/jolts_11032026.htm",
+      "summary": "",
+      "published_at": "2026-11-03T09:20:35.968-05:00",
+      "source": "bls_jolts",
+      "category": "labor",
+      "impact": "medium",
       "gold_bias": "neutral",
-      "why_key": "growth_neutral",
-      "_translation_hash": "3bc6c6eae7a443818f72733f2a7fad3aef84737e5d421f8a7efd4705b459155e"
+      "why_key": "labor_neutral",
+      "_translation_hash": "aba05dda7c4881b1e6a1543222947192fb6495eea12f35d6128c0ee08213d6d3"
     },
     {
-      "title": "Personal Income and Outlays, October 2026",
-      "link": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-      "summary": "Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)–personal income less personal current taxes–increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 percent). Personal outlays–the sum of PCE, personal interest payments, and personal current transfer payments–increased $69.3 billion in Oct",
-      "published_at": "Wed, 25 Nov 2026 08:30:00 EST",
-      "source": "bea",
-      "category": "growth",
-      "impact": "high",
+      "title": "August job openings and hires change little; total separations unchanged",
+      "link": "https://www.bls.gov/news.release/archives/jolts_09292026.htm",
+      "summary": "",
+      "published_at": "2026-09-29T09:20:32.09-04:00",
+      "source": "bls_jolts",
+      "category": "labor",
+      "impact": "medium",
       "gold_bias": "neutral",
-      "why_key": "growth_neutral",
-      "_translation_hash": "273c815d2000a86d80dab91da4b702b546a64a199e1d862f65c2e00666fd60ca"
+      "why_key": "labor_neutral",
+      "_translation_hash": "ae4643776403e9edf0d3aa5d8e13271c518393a47f56aa095daf1f73b02a8e61"
     }
   ]
 }
