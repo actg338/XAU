@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-11-29T10:40:31+00:00",
-  "source_updated_at": "2026-11-29T10:40:31+00:00",
+  "as_of": "2026-11-29T18:48:40+00:00",
+  "source_updated_at": "2026-11-29T18:48:40+00:00",
   "source": "CME FedWatch via QuikStrike",
   "source_url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html",
   "current_rate": "3.75-4.00%",
@@ -8,22 +8,22 @@
     {
       "date": "2026-12-09",
       "label": "2026-12",
-      "hold": 1.6,
-      "hike": 98.4,
+      "hold": 1.1,
+      "hike": 98.9,
       "cut": 0.0
     },
     {
       "date": "2027-01-27",
       "label": "2027-01",
-      "hold": 0.5,
-      "hike": 99.5,
+      "hold": 0.4,
+      "hike": 99.6,
       "cut": 0.0
     },
     {
       "date": "2027-03-17",
       "label": "2027-03",
-      "hold": 0.2,
-      "hike": 99.8,
+      "hold": 0.1,
+      "hike": 99.9,
       "cut": 0.0
     },
     {
@@ -34,5 +34,5 @@
       "cut": 0.0
     }
   ],
-  "fetched_at": "2026-11-29T10:54:34.319735+00:00"
+  "fetched_at": "2026-11-29T19:01:12.799450+00:00"
 }
