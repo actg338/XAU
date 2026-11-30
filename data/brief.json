@@ -1,14 +1,16 @@
 {
-  "generated_at": "2026-11-30T09:58:13.524347+00:00",
+  "generated_at": "2026-11-30T23:17:31.664783+00:00",
   "direction": "bearish",
   "label_key": "strong_bearish",
-  "confidence": 85,
+  "confidence": 81,
   "score": -35,
   "drivers": [
     "fedwatch",
     "dxy"
   ],
-  "counter_risks": [],
+  "counter_risks": [
+    "xau"
+  ],
   "top_news": [
     {
       "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",

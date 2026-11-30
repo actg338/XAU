@@ -1,7 +1,45 @@
 {
-  "fetched_at": "2026-11-30T09:58:13.179319+00:00",
-  "total": 118,
+  "fetched_at": "2026-11-30T23:17:27.363754+00:00",
+  "total": 117,
   "items": [
+    {
+      "title": "Bowman, Supervision and Regulation",
+      "link": "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm",
+      "summary": "Testimony Before the Committee on Financial Services, U.S. House of Representatives, Washington, D.C.",
+      "published_at": "Mon, 30 Nov 2026 22:00:00 GMT",
+      "source": "fed_remarks",
+      "category": "other",
+      "impact": "low",
+      "gold_bias": "neutral",
+      "why_key": "other_neutral",
+      "_translation_hash": "a403da507735cf1e0ae296e2c34e281fda019db5bc19786d95b825c171a696db",
+      "translations": {
+        "zh-CN": {
+          "title": "鲍曼，监督与监管",
+          "summary": "在华盛顿特区美国众议院金融服务委员会作证"
+        },
+        "ja": {
+          "title": "ボーマン氏、監督および規制",
+          "summary": "米国下院、ワシントンD.C.の金融サービス委員会での証言"
+        },
+        "ko": {
+          "title": "Bowman, 감독 및 규제",
+          "summary": "워싱턴 D.C. 미국 하원 금융서비스위원회 앞의 증언"
+        },
+        "zh-TW": {
+          "title": "鮑曼，監督與監管",
+          "summary": "在華盛頓特區美國眾議院金融服務委員會作證"
+        },
+        "de": {
+          "title": "Bowman, Aufsicht und Regulierung",
+          "summary": "Aussage vor dem Ausschuss für Finanzdienstleistungen, US-Repräsentantenhaus, Washington, D.C."
+        },
+        "fr": {
+          "title": "Bowman, surveillance et réglementation",
+          "summary": "Témoignage devant le Comité des services financiers, Chambre des représentants des États-Unis, Washington, D.C."
+        }
+      }
+    },
     {
       "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
       "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
@@ -197,7 +235,7 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
       "summary": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
       "published_at": "Tue, 24 Nov 2026 19:00:00 GMT",
-      "source": "fed_press",
+      "source": "fed_policy",
       "category": "other",
       "impact": "low",
       "gold_bias": "neutral",
@@ -801,44 +839,6 @@
       }
     },
     {
-      "title": "Joint Statement on an Agreement Between the United States of America and the Kingdom of Thailand on Reciprocal Trade",
-      "link": "https://www.whitehouse.gov/briefings-statements/2026/11/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-kingdom-of-thailand-on-reciprocal-trade/",
-      "summary": "On November 17, 2026, in Manila, Philippines, President Donald J. Trump and Prime Minister Anutin Charnvirakul confirmed that the United States of America (“the United States”) and the Kingdom of Thailand (“Thailand”) have reached substantial conclusion in their negotiations for an Agreement Between the United States of America and the Kingdom of Thailand on Reciprocal […] The post Joint Statement on an Agreement Between the United States of America and the Kingdom of Thailand on Reciprocal Trad",
-      "published_at": "Tue, 17 Nov 2026 12:43:27 +0000",
-      "source": "white_house",
-      "category": "inflation",
-      "impact": "medium",
-      "gold_bias": "neutral",
-      "why_key": "inflation_neutral",
-      "_translation_hash": "6df68055abfb881efc6f6840a2941eb134b4f08cbc297f592c5852e4ac30489f",
-      "translations": {
-        "zh-CN": {
-          "title": "关于美利坚合众国和泰王国互惠贸易协定的联合声明",
-          "summary": "2026 年 11 月 17 日，唐纳德·J·特朗普总统和泰国总理阿努廷·占维拉古 (Anutin Charnvirakul) 在菲律宾马尼拉确认，美利坚合众国（“美国”）和泰王国（“泰国”）已就《美利坚合众国与泰王国互惠贸易协定》谈判达成实质性结论 […] 《关于美利坚合众国与泰王国互惠贸易协定的联合声明》"
-        },
-        "ja": {
-          "title": "相互貿易に関するアメリカ合衆国とタイ王国間の協定に関する共同声明",
-          "summary": "2026年11月17日、フィリピンのマニラで、ドナルド・J・トランプ大統領とアヌティン・チャーンヴィラクル首相は、アメリカ合衆国（「アメリカ合衆国」）とタイ王国（「タイ」）がアメリカ合衆国とタイ王国の間の相互協定に向けた交渉で実質的な結論に達したことを確認した。 […]アメリカ合衆国とタイ王国の間の相互協定に関するポスト共同声明トラッド"
-        },
-        "zh-TW": {
-          "title": "關於美利堅合眾國和泰王國互惠貿易協定的聯合聲明",
-          "summary": "2026 年 11 月 17 日，唐納德·J·特朗普總統和泰國總理阿努廷·佔維拉古 (Anutin Charnvirakul) 在菲律賓馬尼拉確認，美利堅合眾國（“美國”）和泰王國（“泰國”）已就《美利堅合眾國與泰利王國互惠貿易協定》談判聲明《"
-        },
-        "ko": {
-          "title": "미국과 태국 사이의 상호 무역 협정에 관한 공동성명",
-          "summary": "2026년 11월 17일 필리핀 마닐라에서 도널드 J. 트럼프 대통령과 아누틴 찬비라쿨 총리는 미국(“미국”)과 태국 왕국(“태국”)이 미국과 태국 왕국 간의 상호 무역 협정에 관한 협상에서 실질적인 결론에 도달했음을 확인했습니다."
-        },
-        "de": {
-          "title": "Gemeinsame Erklärung zu einem Abkommen zwischen den Vereinigten Staaten von Amerika und dem Königreich Thailand über gegenseitigen Handel",
-          "summary": "Am 17. November 2026 bestätigten Präsident Donald J. Trump und Premierminister Anutin Charnvirakul in Manila, Philippinen, dass die Vereinigten Staaten von Amerika („die Vereinigten Staaten“) und das Königreich Thailand („Thailand“) in ihren Verhandlungen über ein Abkommen zwischen den Vereinigten Staaten von Amerika und dem Königreich Thailand über gegenseitigen Handel einen wesentlichen Abschluss erzielt haben"
-        },
-        "fr": {
-          "title": "Déclaration commune sur un accord commercial réciproque entre les États-Unis d'Amérique et le Royaume de Thaïlande",
-          "summary": "Le 17 novembre 2026, à Manille, aux Philippines, le président Donald J. Trump et le Premier ministre Anutin Charnvirakul ont confirmé que les États-Unis d'Amérique (« les États-Unis ») et le Royaume de Thaïlande (« Thaïlande ») étaient parvenus à des conclusions substantielles dans leurs négociations en vue d'un accord entre les États-Unis d'Amérique et le Royaume de Thaïlande sur la réciprocité […]."
-        }
-      }
-    },
-    {
       "title": "Warsh, Opening Remarks",
       "link": "https://www.federalreserve.gov/newsevents/speech/warsh20261116a.htm",
       "summary": "Speech At the Productivity and Jobs Task Force Conference, hosted by the Federal Reserve Board and the Federal Reserve Bank of San Francisco, San Francisco, California",
@@ -1261,7 +1261,7 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
       "summary": "Federal Reserve issues FOMC statement",
       "published_at": "Wed, 28 Oct 2026 18:00:00 GMT",
-      "source": "fed_press",
+      "source": "fed_policy",
       "category": "monetary_policy",
       "impact": "high",
       "gold_bias": "neutral",
@@ -1375,7 +1375,7 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
       "summary": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
       "published_at": "Tue, 13 Oct 2026 18:00:00 GMT",
-      "source": "fed_press",
+      "source": "fed_policy",
       "category": "other",
       "impact": "low",
       "gold_bias": "neutral",
@@ -1481,44 +1481,6 @@
         "fr": {
           "title": "Procès-verbal du Comité fédéral de l'open market, 15-16 septembre 2026",
           "summary": "Procès-verbal du Comité fédéral de l'open market, 15-16 septembre 2026"
-        }
-      }
-    },
-    {
-      "title": "Bowman, Modernizing the Regulatory and Supervisory Landscape",
-      "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261006a.htm",
-      "summary": "Speech At the 2026 Community Banking Research Conference, sponsored by the Federal Reserve System, the Conference of State Bank Supervisors, and the Federal Deposit Insurance Corporation, St. Louis, Missouri",
-      "published_at": "Tue, 6 Oct 2026 14:45:00 GMT",
-      "source": "fed_remarks",
-      "category": "monetary_policy",
-      "impact": "medium",
-      "gold_bias": "neutral",
-      "why_key": "monetary_policy_neutral",
-      "_translation_hash": "d05a033e18d6c0aeb14aae45dec292c1e77eddb8a39483ff3fd376f1e9fb3a59",
-      "translations": {
-        "zh-CN": {
-          "title": "鲍曼，监管和监督环境现代化",
-          "summary": "在由联邦储备系统、州银行监管者会议和联邦存款保险公司主办的 2026 年社区银行研究会议上的讲话，密苏里州圣路易斯"
-        },
-        "ja": {
-          "title": "ボーマン氏、規制と監督の状況を現代化する",
-          "summary": "スピーチ ミズーリ州セントルイスの連邦準備制度、州銀行監督者会議、連邦預金保険公社主催の2026年コミュニティ・バンキング・リサーチ・カンファレンスにて"
-        },
-        "zh-TW": {
-          "title": "鮑曼，監管和監督環境現代化",
-          "summary": "在由聯邦儲備系統、州銀行監管者會議和聯邦存款保險公司主辦的 2026 年社區銀行研究會議上的講話，密蘇裡州聖路易斯"
-        },
-        "ko": {
-          "title": "Bowman, 규제 및 감독 환경 현대화",
-          "summary": "미주리주 세인트루이스에서 연방준비제도(Federal Reserve System), 주립은행 감독관 회의(Conference of State Bank Supervisors), 연방예금보험공사(Federal Deposit Insurance Corporation)가 후원하는 2026년 커뮤니티 뱅킹 연구 컨퍼런스에서 연설"
-        },
-        "fr": {
-          "title": "Bowman, Moderniser le paysage de la réglementation et de la surveillance",
-          "summary": "Discours prononcé lors de la conférence 2026 sur la recherche sur les banques communautaires, parrainée par la Réserve fédérale, la Conférence des superviseurs des banques d'État et la Federal Deposit Insurance Corporation, St. Louis, Missouri"
-        },
-        "de": {
-          "title": "Bowman, Modernisierung der Regulierungs- und Aufsichtslandschaft",
-          "summary": "Rede auf der Community Banking Research Conference 2026, gesponsert vom Federal Reserve System, der Conference of State Bank Supervisors und der Federal Deposit Insurance Corporation, St. Louis, Missouri"
         }
       }
     },
@@ -2213,28 +2175,40 @@
       "_translation_hash": "e012fb3ab164d7c0753c4e0e70e6080b2108b8ee93b0f2b70990e6cecedfe1aa"
     },
     {
-      "title": "GDP, (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
-      "link": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-      "summary": "Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026 (July, August, and September), according to the second estimate released today by the U.S. Bureau of Economic Analysis (BEA). In the second quarter, real GDP increased 2.2 percent. The contributors to the increase in real GDP in the third quarter were increases in investment, consumer spending, and government spending that were partly offset by a decrease in exports. Imports, which are a sub",
-      "published_at": "Wed, 25 Nov 2026 08:30:00 EST",
-      "source": "bea",
-      "category": "growth",
+      "title": "CPI for all items increases 0.4% in October; shelter rises",
+      "link": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
+      "summary": "",
+      "published_at": "2026-11-10T07:55:47.272-05:00",
+      "source": "bls_cpi",
+      "category": "inflation",
       "impact": "high",
       "gold_bias": "neutral",
-      "why_key": "growth_neutral",
-      "_translation_hash": "3bc6c6eae7a443818f72733f2a7fad3aef84737e5d421f8a7efd4705b459155e"
+      "why_key": "inflation_neutral",
+      "_translation_hash": "d4e1f4bd825e1b0ab0b3497f79b688eab249440fc5dec9e8a5eb0c7e6c81a3b9"
     },
     {
-      "title": "Personal Income and Outlays, October 2026",
-      "link": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-      "summary": "Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)–personal income less personal current taxes–increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 percent). Personal outlays–the sum of PCE, personal interest payments, and personal current transfer payments–increased $69.3 billion in Oct",
-      "published_at": "Wed, 25 Nov 2026 08:30:00 EST",
-      "source": "bea",
-      "category": "growth",
+      "title": "CPI for all items increases 0.6% in September; gasoline rises",
+      "link": "https://www.bls.gov/news.release/archives/cpi_10142026.htm",
+      "summary": "",
+      "published_at": "2026-10-14T07:50:31.2-04:00",
+      "source": "bls_cpi",
+      "category": "inflation",
       "impact": "high",
       "gold_bias": "neutral",
-      "why_key": "growth_neutral",
-      "_translation_hash": "273c815d2000a86d80dab91da4b702b546a64a199e1d862f65c2e00666fd60ca"
+      "why_key": "inflation_neutral",
+      "_translation_hash": "7fef741aac2905fa4409098c1ff216f28dca8a73df99fa4b092c6807717f5588"
+    },
+    {
+      "title": "CPI for all items increases 0.4% in August; gasoline rises",
+      "link": "https://www.bls.gov/news.release/archives/cpi_09112026.htm",
+      "summary": "",
+      "published_at": "2026-09-11T07:50:40.968-04:00",
+      "source": "bls_cpi",
+      "category": "inflation",
+      "impact": "high",
+      "gold_bias": "neutral",
+      "why_key": "inflation_neutral",
+      "_translation_hash": "16821baf0c127102bd383d0e61fff0c55916961de3535902f98a08a38ea62de5"
     }
   ]
 }
