@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T08:13:15.666237+00:00",
+  "fetched_at": "2026-12-04T17:05:01.818965+00:00",
   "total": 116,
   "items": [
     {
@@ -2075,88 +2075,88 @@
       "_translation_hash": "8cb0feea009ec1c94d48c00d3404e09e4ff44e4246b3bf6320d20a9cbc5f450f"
     },
     {
-      "title": "Both payroll employment (+64,000) and unemployment rate (4.6%) change little in November",
-      "link": "https://www.bls.gov/news.release/archives/empsit_12162025.htm",
-      "summary": "",
-      "published_at": "2025-12-16T08:30:00-05:00",
-      "source": "bls_jobs",
-      "category": "labor",
+      "title": "GDP by County and Personal Income by County, 2025",
+      "link": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+      "summary": "Real gross domestic product (GDP) increased in 2,131 counties, decreased in 947 counties, and was unchanged in 37 counties in 2025. County-level changes ranged from a 127.2 percent increase in Esmeralda County, NV, to a 32.4 percent decline in Haskell County, KS. Personal income, in current dollars, increased in 3,087 counties, and decreased in 28 counties in 2025. County-level changes ranged from a 49.5 percent increase in Cochran County, TX, to a 16.9 percent decline in Haskell County, KS.",
+      "published_at": "Wed, 02 Dec 2026 08:30:00 EST",
+      "source": "bea",
+      "category": "growth",
       "impact": "high",
       "gold_bias": "neutral",
-      "why_key": "labor_neutral",
-      "_translation_hash": "b6b48fb53a5a62da2133cb4e82ec3cb623a572b1b617a52fed45d717559fdd99"
+      "why_key": "growth_neutral",
+      "_translation_hash": "d0ab470a3767233e9c8f447e6a0bd23e2f4084ae6b1982abc5969989521c3af6"
     },
     {
-      "title": "Payroll employment rises by 165,000 in October; unemployment rate changes little at 4.1%",
-      "link": "https://www.bls.gov/news.release/archives/empsit_11062026.htm",
-      "summary": "",
-      "published_at": "2026-11-06T07:50:31.965-05:00",
-      "source": "bls_jobs",
-      "category": "labor",
+      "title": "GDP, (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
+      "link": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+      "summary": "Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026 (July, August, and September), according to the second estimate released today by the U.S. Bureau of Economic Analysis (BEA). In the second quarter, real GDP increased 2.2 percent. The contributors to the increase in real GDP in the third quarter were increases in investment, consumer spending, and government spending that were partly offset by a decrease in exports. Imports, which are a sub",
+      "published_at": "Wed, 25 Nov 2026 08:30:00 EST",
+      "source": "bea",
+      "category": "growth",
       "impact": "high",
       "gold_bias": "neutral",
-      "why_key": "labor_neutral",
-      "_translation_hash": "9722cb61a6a73107b6fd1b55cc7889fc86dc058c01b76886a580981bdfb03fb7"
+      "why_key": "growth_neutral",
+      "_translation_hash": "3bc6c6eae7a443818f72733f2a7fad3aef84737e5d421f8a7efd4705b459155e"
     },
     {
-      "title": "Both payroll employment (+29,000) and unemployment rate (4.2%) change little in September",
-      "link": "https://www.bls.gov/news.release/archives/empsit_10022026.htm",
-      "summary": "",
-      "published_at": "2026-10-02T07:51:08.289-04:00",
-      "source": "bls_jobs",
-      "category": "labor",
+      "title": "Personal Income and Outlays, October 2026",
+      "link": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+      "summary": "Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)–personal income less personal current taxes–increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 percent). Personal outlays–the sum of PCE, personal interest payments, and personal current transfer payments–increased $69.3 billion in Oct",
+      "published_at": "Wed, 25 Nov 2026 08:30:00 EST",
+      "source": "bea",
+      "category": "growth",
       "impact": "high",
       "gold_bias": "neutral",
-      "why_key": "labor_neutral",
-      "_translation_hash": "96841db93c0b04c1b65eabfa6b25531e2ea9b14f1619ecf8beef34b102ef9ef5"
+      "why_key": "growth_neutral",
+      "_translation_hash": "273c815d2000a86d80dab91da4b702b546a64a199e1d862f65c2e00666fd60ca"
     },
     {
-      "title": "Payroll employment increases by 162,000 in August; unemployment rate unchanged at 4.1%",
-      "link": "https://www.bls.gov/news.release/archives/empsit_09042026.htm",
-      "summary": "",
-      "published_at": "2026-09-04T07:51:08.695-04:00",
-      "source": "bls_jobs",
-      "category": "labor",
-      "impact": "high",
+      "title": "U.S. International Trade in Goods and Services, September 2026",
+      "link": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-september-2026",
+      "summary": "The U.S. goods and services trade deficit decreased in September 2026 according to the U.S. Bureau of Economic Analysis and the U.S. Census Bureau. The deficit decreased from $105.7 billion in August (revised) to $105.0 billion in September, as exports increased more than imports. The goods deficit decreased $0.7 billion in September to $135.9 billion. The services surplus decreased less than $0.1 billion in September to $30.9 billion.",
+      "published_at": "Wed, 04 Nov 2026 08:30:00 EST",
+      "source": "bea",
+      "category": "trade",
+      "impact": "medium",
       "gold_bias": "neutral",
-      "why_key": "labor_neutral",
-      "_translation_hash": "49b1542c52b1f8034e8ab011771940c7a52f53795abb67536de62c040206f247"
+      "why_key": "trade_neutral",
+      "_translation_hash": "f1ffc74a901cd3def86cfbbf49b7a228f06c39e402d9926a0551ff39dda23388"
     },
     {
-      "title": "Both payroll employment (-23,000) and unemployment rate (4.1%) change little in July",
-      "link": "https://www.bls.gov/news.release/archives/empsit_08072026.htm",
-      "summary": "",
-      "published_at": "2026-08-07T07:50:34.021-04:00",
-      "source": "bls_jobs",
-      "category": "labor",
+      "title": "Personal Income and Outlays, September 2026",
+      "link": "https://www.bea.gov/news/2026/personal-income-and-outlays-september-2026",
+      "summary": "Personal income increased $54.5 billion (0.2 percent at a monthly rate) in September, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)–personal income less personal current taxes–increased $52.7 billion (0.2 percent), and personal consumption expenditures (PCE) increased $113.1 billion (0.5 percent). Personal outlays–the sum of PCE, personal interest payments, and personal current transfer payments–increased $113.0 billion in S",
+      "published_at": "Thu, 29 Oct 2026 08:30:00 EDT",
+      "source": "bea",
+      "category": "growth",
       "impact": "high",
       "gold_bias": "neutral",
-      "why_key": "labor_neutral",
-      "_translation_hash": "2fea409a8f0ce6ef44be9fa047cb23023b83659a75711cfa6dc325a532e2e4c0"
+      "why_key": "growth_neutral",
+      "_translation_hash": "c1a2125ac3d31a2cd78f6856de67bbc388d2a48b0b3cdae22393b53087e79b2d"
     },
     {
-      "title": "Both payroll employment (+57,000) and unemployment rate (4.2%) change little in June",
-      "link": "https://www.bls.gov/news.release/archives/empsit_07022026.htm",
-      "summary": "",
-      "published_at": "2026-07-02T07:50:52.662-04:00",
-      "source": "bls_jobs",
-      "category": "labor",
+      "title": "Personal Income and Outlays, July 2026",
+      "link": "https://www.bea.gov/news/2026/personal-income-and-outlays-july-2026",
+      "summary": "Personal income increased $115.1 billion (0.4 percent at a monthly rate) in July, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)-personal income less personal current taxes-increased $125.9 billion (0.5 percent), and personal consumption expenditures (PCE) increased $36.3 billion (0.2 percent). Personal outlays-the sum of PCE, personal interest payments, and personal current transfer payments-increased $36.6 billion in July. ",
+      "published_at": "Wed, 26 Aug 2026 08:30:00 EDT",
+      "source": "bea",
+      "category": "growth",
       "impact": "high",
       "gold_bias": "neutral",
-      "why_key": "labor_neutral",
-      "_translation_hash": "eb18da463121b0d2c9cd94121ed8c59b235586218cc502f3c4f35ddf2611ec44"
+      "why_key": "growth_neutral",
+      "_translation_hash": "68cf62db4fc21644f10bbe15a430714cf50b78b43f36819c182d325ed72697dd"
     },
     {
-      "title": "CPI for all items increases 0.4% in October; shelter rises",
-      "link": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
-      "summary": "",
-      "published_at": "2026-11-10T07:55:47.272-05:00",
-      "source": "bls_cpi",
-      "category": "inflation",
+      "title": "Personal Income and Outlays, June 2026",
+      "link": "https://www.bea.gov/news/2026/personal-income-and-outlays-june-2026",
+      "summary": "Personal income increased $54.9 billion (0.2 percent at a monthly rate) in June, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)-personal income less personal current taxes-increased $48.3 billion (0.2 percent), and personal consumption expenditures (PCE) increased $65.2 billion (0.3 percent). Personal outlays-the sum of PCE, personal interest payments, and personal current transfer payments-increased $70.0 billion in June. Pe",
+      "published_at": "Thu, 30 Jul 2026 08:30:00 EDT",
+      "source": "bea",
+      "category": "growth",
       "impact": "high",
       "gold_bias": "neutral",
-      "why_key": "inflation_neutral",
-      "_translation_hash": "d4e1f4bd825e1b0ab0b3497f79b688eab249440fc5dec9e8a5eb0c7e6c81a3b9"
+      "why_key": "growth_neutral",
+      "_translation_hash": "a27d21bdd239a9c134bde4e9121b7fd2884273d1ba44b456c289097046e4f70a"
     }
   ]
 }

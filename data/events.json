@@ -1,15 +1,7 @@
 {
-  "fetched_at": "2026-12-04T08:13:18.732296+00:00",
+  "fetched_at": "2026-12-04T17:05:02.079504+00:00",
   "timezone": "UTC",
   "events": [
-    {
-      "event_key": "nfp",
-      "title": "Employment Situation",
-      "starts_at": "2026-12-04T13:30:00+00:00",
-      "impact": "high",
-      "source": "BLS",
-      "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
-    },
     {
       "event_key": "bls_release",
       "title": "Productivity and Costs",

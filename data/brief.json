@@ -1,15 +1,16 @@
 {
-  "generated_at": "2026-12-04T08:13:18.976795+00:00",
+  "generated_at": "2026-12-04T17:05:02.214483+00:00",
   "direction": "bearish",
-  "label_key": "strong_bearish",
-  "confidence": 92,
-  "score": -57,
+  "label_key": "mild_bearish",
+  "confidence": 77,
+  "score": -16,
   "drivers": [
-    "fedwatch",
+    "fedwatch"
+  ],
+  "counter_risks": [
     "xau",
     "dxy"
   ],
-  "counter_risks": [],
   "top_news": [
     {
       "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
@@ -31,10 +32,10 @@
     }
   ],
   "next_event": {
-    "event_key": "nfp",
-    "title": "Employment Situation",
-    "starts_at": "2026-12-04T13:30:00+00:00",
-    "impact": "high",
+    "event_key": "bls_release",
+    "title": "Productivity and Costs",
+    "starts_at": "2026-12-08T13:30:00+00:00",
+    "impact": "medium",
     "source": "BLS",
     "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
   }
