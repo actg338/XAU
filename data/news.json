@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T20:05:03.913632+00:00",
+  "fetched_at": "2026-12-07T01:51:02.233481+00:00",
   "total": 116,
   "items": [
     {
@@ -2075,88 +2075,88 @@
       "_translation_hash": "8cb0feea009ec1c94d48c00d3404e09e4ff44e4246b3bf6320d20a9cbc5f450f"
     },
     {
-      "title": "PPI for final demand increases 0.3% in October; goods advance 0.5%, services rise 0.2%",
-      "link": "https://www.bls.gov/news.release/archives/ppi_11132026.htm",
+      "title": "October job openings, hires, and total separations change little",
+      "link": "https://www.bls.gov/news.release/archives/jolts_12012026.htm",
       "summary": "",
-      "published_at": "2026-11-13T07:50:34.956-05:00",
-      "source": "bls_ppi",
-      "category": "inflation",
+      "published_at": "2026-12-01T09:20:31.487-05:00",
+      "source": "bls_jolts",
+      "category": "labor",
       "impact": "medium",
       "gold_bias": "neutral",
-      "why_key": "inflation_neutral",
-      "_translation_hash": "c2f9364567be754d6c8a9eeeb80e6f915f5c9d51e44de0250276f9b726366d2b"
+      "why_key": "labor_neutral",
+      "_translation_hash": "6bdeffea4e8dd76181f6b41b99a995adaa9e67a7ab13feb220169a9c46203c31"
     },
     {
-      "title": "PPI for final demand increases 1.3% in September; goods advance 2.6%, services rise 0.8%",
-      "link": "https://www.bls.gov/news.release/archives/ppi_10152026.htm",
+      "title": "September job openings, hires, and total separations change little; quits increase",
+      "link": "https://www.bls.gov/news.release/archives/jolts_11032026.htm",
       "summary": "",
-      "published_at": "2026-10-15T07:50:51.146-04:00",
-      "source": "bls_ppi",
-      "category": "inflation",
+      "published_at": "2026-11-03T09:20:35.968-05:00",
+      "source": "bls_jolts",
+      "category": "labor",
       "impact": "medium",
       "gold_bias": "neutral",
-      "why_key": "inflation_neutral",
-      "_translation_hash": "8664b1562ed6090060f871b5acf8ca52f23a18c0161d2cf3015acbb3d55c6dad"
+      "why_key": "labor_neutral",
+      "_translation_hash": "aba05dda7c4881b1e6a1543222947192fb6495eea12f35d6128c0ee08213d6d3"
     },
     {
-      "title": "PPI for final demand moves up 0.4% in August; goods advance 1.1%, services rise 0.1%",
-      "link": "https://www.bls.gov/news.release/archives/ppi_09102026.htm",
+      "title": "August job openings and hires change little; total separations unchanged",
+      "link": "https://www.bls.gov/news.release/archives/jolts_09292026.htm",
       "summary": "",
-      "published_at": "2026-09-10T07:50:35.512-04:00",
-      "source": "bls_ppi",
-      "category": "inflation",
+      "published_at": "2026-09-29T09:20:32.09-04:00",
+      "source": "bls_jolts",
+      "category": "labor",
       "impact": "medium",
       "gold_bias": "neutral",
-      "why_key": "inflation_neutral",
-      "_translation_hash": "6bc5d87af039c76681b4c1b8b1fe0aca39ecece9bec831c16c25e1b94ac302a2"
+      "why_key": "labor_neutral",
+      "_translation_hash": "ae4643776403e9edf0d3aa5d8e13271c518393a47f56aa095daf1f73b02a8e61"
     },
     {
-      "title": "PPI for final demand unchanged in July; services advance 0.2%, goods fall 0.7%",
-      "link": "https://www.bls.gov/news.release/archives/ppi_08132026.htm",
+      "title": "Job openings, hires, and total separations change little in July",
+      "link": "https://www.bls.gov/news.release/archives/jolts_09012026.htm",
       "summary": "",
-      "published_at": "2026-08-13T07:50:26.955-04:00",
-      "source": "bls_ppi",
-      "category": "inflation",
+      "published_at": "2026-09-01T09:20:29.31-04:00",
+      "source": "bls_jolts",
+      "category": "labor",
       "impact": "medium",
       "gold_bias": "neutral",
-      "why_key": "inflation_neutral",
-      "_translation_hash": "e5eda0c1b186dad7cd3a3e09e191840fd831892d4ec1698f504a7eabfecfa319"
+      "why_key": "labor_neutral",
+      "_translation_hash": "500db7192b8fd428df83835fd500eb408147dab1fb52d83ef80ada6036db7c8d"
     },
     {
-      "title": "PPI for final demand declines 0.3% in June; goods fall 1.4%, services increase 0.2%",
-      "link": "https://www.bls.gov/news.release/archives/ppi_07152026.htm",
+      "title": "Job openings and total separations change little in June; hires unchanged",
+      "link": "https://www.bls.gov/news.release/archives/jolts_08042026.htm",
       "summary": "",
-      "published_at": "2026-07-15T07:50:27.246-04:00",
-      "source": "bls_ppi",
-      "category": "inflation",
+      "published_at": "2026-08-04T09:20:33.927-04:00",
+      "source": "bls_jolts",
+      "category": "labor",
       "impact": "medium",
       "gold_bias": "neutral",
-      "why_key": "inflation_neutral",
-      "_translation_hash": "8b521b53e939cb5cf9469629e9332eead7c0c79a2a3b8318c6f437652287e1cb"
+      "why_key": "labor_neutral",
+      "_translation_hash": "d00227b7be6a763bee3585cc6fca221db01a2f026811abb73476769f1264a94c"
     },
     {
-      "title": "CPI for all items increases 0.4% in October; shelter rises",
-      "link": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
+      "title": "May job openings and hires unchanged; total separations change little",
+      "link": "https://www.bls.gov/news.release/archives/jolts_06302026.htm",
       "summary": "",
-      "published_at": "2026-11-10T07:55:47.272-05:00",
-      "source": "bls_cpi",
-      "category": "inflation",
+      "published_at": "2026-06-30T09:21:39.266-04:00",
+      "source": "bls_jolts",
+      "category": "labor",
+      "impact": "medium",
+      "gold_bias": "neutral",
+      "why_key": "labor_neutral",
+      "_translation_hash": "7a5a157e46c0204cefb3020fa6a243ca7884265b56f9868c8d208129d202f7fb"
+    },
+    {
+      "title": "Nov. payroll employment (-6,000) essentially unchanged; jobless rate (4.0%) changes little",
+      "link": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "summary": "",
+      "published_at": "2026-12-04T07:57:35.779-05:00",
+      "source": "bls_jobs",
+      "category": "labor",
       "impact": "high",
       "gold_bias": "neutral",
-      "why_key": "inflation_neutral",
-      "_translation_hash": "d4e1f4bd825e1b0ab0b3497f79b688eab249440fc5dec9e8a5eb0c7e6c81a3b9"
-    },
-    {
-      "title": "CPI for all items increases 0.6% in September; gasoline rises",
-      "link": "https://www.bls.gov/news.release/archives/cpi_10142026.htm",
-      "summary": "",
-      "published_at": "2026-10-14T07:50:31.2-04:00",
-      "source": "bls_cpi",
-      "category": "inflation",
-      "impact": "high",
-      "gold_bias": "neutral",
-      "why_key": "inflation_neutral",
-      "_translation_hash": "7fef741aac2905fa4409098c1ff216f28dca8a73df99fa4b092c6807717f5588"
+      "why_key": "labor_neutral",
+      "_translation_hash": "4a3da93352f83d811b2993a3af2136111d0479075505d6611d8fb5ada0376b7d"
     }
   ]
 }
