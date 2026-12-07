@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "score": -42,
+  "score": -33,
   "direction": "bearish",
-  "label_key": "strong_bearish",
-  "signal": "strong_bearish",
+  "label_key": "mild_bearish",
+  "signal": "mild_bearish",
   "action": "wait_for_confirmation",
-  "confidence": 90,
+  "confidence": 81,
   "components": [
     {
       "key": "warsh",
@@ -13,7 +13,7 @@
       "direction": "neutral",
       "value": "NEUTRAL",
       "reason_key": "warsh_neutral",
-      "updated_at": "2026-12-07T01:51:00.380706+00:00"
+      "updated_at": "2026-12-07T10:47:47.521838+00:00"
     },
     {
       "key": "fedwatch",
@@ -21,31 +21,32 @@
       "direction": "bearish",
       "value": "cut 0.0% / hike 100.0%",
       "reason_key": "fedwatch_path",
-      "updated_at": "2026-12-07T01:51:01.465320+00:00"
+      "updated_at": "2026-12-07T10:47:49.253771+00:00"
     },
     {
       "key": "xau",
-      "score": -11,
+      "score": -8,
       "direction": "bearish",
-      "value": "-0.92%",
+      "value": "-0.68%",
       "reason_key": "xau_momentum",
-      "updated_at": "2026-12-07T01:50:58.857078+00:00"
+      "updated_at": "2026-12-07T10:47:45.605014+00:00"
     },
     {
       "key": "dxy",
-      "score": -1,
-      "direction": "bearish",
-      "value": "+0.04%",
+      "score": 5,
+      "direction": "bullish",
+      "value": "-0.27%",
       "reason_key": "dxy_momentum",
-      "updated_at": "2026-12-07T01:50:59.033054+00:00"
+      "updated_at": "2026-12-07T10:47:45.794507+00:00"
     }
   ],
   "supporting": [
     "fedwatch",
-    "xau",
+    "xau"
+  ],
+  "opposing": [
     "dxy"
   ],
-  "opposing": [],
   "reason": "warsh_neutral · fedwatch_path · xau_momentum · dxy_momentum",
   "reasons": [
     "warsh_neutral",
@@ -53,5 +54,5 @@
     "xau_momentum",
     "dxy_momentum"
   ],
-  "generated_at": "2026-12-07T01:51:02.405130+00:00"
+  "generated_at": "2026-12-07T10:47:50.462962+00:00"
 }
