@@ -1,12 +1,11 @@
 {
-  "generated_at": "2026-12-07T10:47:50.661170+00:00",
+  "generated_at": "2026-12-08T00:05:20.445454+00:00",
   "direction": "bearish",
   "label_key": "mild_bearish",
-  "confidence": 81,
-  "score": -33,
+  "confidence": 75,
+  "score": -25,
   "drivers": [
-    "fedwatch",
-    "xau"
+    "fedwatch"
   ],
   "counter_risks": [
     "dxy"

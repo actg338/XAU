@@ -1,7 +1,45 @@
 {
-  "fetched_at": "2026-12-07T10:47:50.309902+00:00",
-  "total": 116,
+  "fetched_at": "2026-12-08T00:05:16.910388+00:00",
+  "total": 115,
   "items": [
+    {
+      "title": "Quarterly Financial Report",
+      "link": "https://www.census.gov/econ/qfr/",
+      "summary": "Manufacturing corporations' not seasonally adjusted after-tax profits were $466.8 billion for the third quarter of 2026, up $100.1 (+/- 2.5) billion from second quarter of 2026. 3rd Qtr 2026: +100.1 Billions of Dollars 2nd Qtr 2026 (r): +81.1 Billions of Dollars",
+      "published_at": "Mon, 07 Dec 2026 10:00:00 -0500",
+      "source": "census",
+      "category": "other",
+      "impact": "low",
+      "gold_bias": "neutral",
+      "why_key": "other_neutral",
+      "_translation_hash": "e254853e50eba4f0a41ce6fa8b9569993102bd7ba5810fb901b6b4c09cd62922",
+      "translations": {
+        "zh-CN": {
+          "title": "季度财务报告",
+          "summary": "2026 年第三季度制造企业未经季节性调整的税后利润为 4,668 亿美元，较 2026 年第二季度增加 1,001 (+/- 25) 亿美元。 2026 年第三季度：+1,001 亿美元 2026 年第二季度 (r)：+811 亿美元"
+        },
+        "ja": {
+          "title": "四半期財務報告書",
+          "summary": "2026年第3四半期の製造業の季節調整されていない税引き後利益は4,668億ドルで、2026年第2四半期から1,001億ドル(+/-25)億ドル増加しました。 2026年第3四半期: +1,001億ドル 2026年第2四半期(r): +811億ドル"
+        },
+        "de": {
+          "title": "Vierteljährlicher Finanzbericht",
+          "summary": "Die nicht saisonbereinigten Nachsteuergewinne der produzierenden Unternehmen beliefen sich im dritten Quartal 2026 auf 466,8 Milliarden US-Dollar, ein Plus von 100,1 (+/- 2,5) Milliarden US-Dollar gegenüber dem zweiten Quartal 2026. 3. Quartal 2026: +100,1 Milliarden Dollar 2. Quartal 2026 (r): +81,1 Milliarden Dollar"
+        },
+        "ko": {
+          "title": "분기별 재무 보고서",
+          "summary": "제조 기업의 계절 조정되지 않은 세후 이익은 2026년 3분기에 4,668억 달러로 2026년 2분기보다 1,001억 달러(+/- 25억) 증가했습니다. 2026년 3분기: +1,001억 달러 2026년 2분기(r): +811억 달러"
+        },
+        "fr": {
+          "title": "Rapport financier trimestriel",
+          "summary": "Les bénéfices après impôts non désaisonnalisés des sociétés manufacturières s'élevaient à 466,8 milliards de dollars pour le troisième trimestre 2026, en hausse de 100,1 (+/- 2,5) milliards de dollars par rapport au deuxième trimestre 2026. 3e trimestre 2026 : +100,1 milliards de dollars 2e trimestre 2026 (r) : +81,1 milliards de dollars"
+        },
+        "zh-TW": {
+          "title": "季度財務報告",
+          "summary": "2026 年第三季製造企業未經季節性調整的稅後利潤為 4,668 億美元，較 2026 年第二季增加 1,001 (+/- 25) 億美元。 2026 年第三季：+1,001 億美元 2026 年第二季 (r)：+811 億美元"
+        }
+      }
+    },
     {
       "title": "President Trump Signs Landmark Permitting Reform to Cut Energy Bills and Get America Building Again",
       "link": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/",
@@ -231,40 +269,40 @@
       }
     },
     {
-      "title": "Advance Retail Inventories",
+      "title": "Advance U.S. International Trade in Goods",
       "link": "https://www.census.gov/econ/indicators/index.html",
-      "summary": "October 2026 end-of-month inventories were $893.2 billion, up 0.8 percent (+/-0.2 percent) from last month. October 2026: +0.8 % Change in Inventories September 2026 (r): +0.7 % Change in Inventories",
+      "summary": "The advance international trade deficit in goods increased to $149.5 billion in October from $135.1 billion in September as imports increased more than exports. October 2026: 10.7° % Change September 2026: 2.2° % Change",
       "published_at": "Fri, 27 Nov 2026 08:30:00 -0500",
       "source": "census",
-      "category": "other",
-      "impact": "low",
+      "category": "trade",
+      "impact": "medium",
       "gold_bias": "neutral",
-      "why_key": "other_neutral",
-      "_translation_hash": "542a3b514677076e00f95efbd0c25b1b89ae9d71480439c1498444fd436a582a",
+      "why_key": "trade_neutral",
+      "_translation_hash": "93fbe85fb548ee09a1325887ed6fe9eec530831e17ede8064718e0feeb963c1d",
       "translations": {
         "zh-CN": {
-          "title": "预付零售库存",
-          "summary": "2026 年 10 月月末库存为 8,932 亿美元，比上月增长 0.8% (+/-0.2%)。 2026 年 10 月：库存变化 +0.8% 2026 年 9 月 (r)：库存变化 +0.7%"
+          "title": "推进美国国际货物贸易",
+          "summary": "由于进口增幅大于出口增幅，10 月份预付国际货物贸易逆差从 9 月份的 1,351 亿美元增至 1,495 亿美元。 2026 年 10 月：10.7° % 变化 2026 年 9 月：2.2° % 变化"
         },
         "ja": {
-          "title": "事前小売在庫",
-          "summary": "２０２６年１０月の月末在庫は８９３２億ドルで、前月比０．８％（±０．２％）増加した。 2026年10月: +0.8 % 在庫変動 2026年9月(r): +0.7 % 在庫変動"
-        },
-        "ko": {
-          "title": "사전 소매 재고",
-          "summary": "2026년 10월 월말 재고는 8,932억 달러로 전월 대비 0.8%(+/-0.2%) 증가했습니다. 2026년 10월: 재고 변동 +0.8% 2026년 9월(r): 재고 변동 +0.7%"
-        },
-        "zh-TW": {
-          "title": "預付零售庫存",
-          "summary": "2026 年 10 月月底庫存為 8,932 億美元，比上月增長 0.8% (+/-0.2%)。 2026 年 10 月：庫存變動 +0.8% 2026 年 9 月 (r)：庫存變動 +0.7%"
+          "title": "米国の国際商品貿易を前進させる",
+          "summary": "輸入の増加が輸出を上回ったため、モノの事前国際貿易赤字は9月の1,351億ドルから10月には1,495億ドルに増加した。 2026年10月: 10.7° %変化 2026年9月: 2.2° %変化"
         },
         "de": {
-          "title": "Vorab Lagerbestände im Einzelhandel",
-          "summary": "Die Lagerbestände zum Monatsende im Oktober 2026 beliefen sich auf 893,2 Milliarden US-Dollar, ein Plus von 0,8 Prozent (+/-0,2 Prozent) gegenüber dem Vormonat. Oktober 2026: +0,8 % Bestandsveränderung September 2026 (r): +0,7 % Bestandsveränderung"
+          "title": "Förderung des internationalen Warenhandels der USA",
+          "summary": "Das vorläufige Defizit im internationalen Warenhandel stieg von 135,1 Milliarden US-Dollar im September auf 149,5 Milliarden US-Dollar im Oktober, da die Importe stärker zunahmen als die Exporte. Oktober 2026: 10,7° % Veränderung September 2026: 2,2° % Veränderung"
+        },
+        "ko": {
+          "title": "미국의 국제 상품 무역 증진",
+          "summary": "수입이 수출보다 더 많이 증가함에 따라 상품 부문의 국제 무역 적자는 9월의 1,351억 달러에서 10월 1,495억 달러로 증가했습니다. 2026년 10월: 10.7° % 변화 2026년 9월: 2.2° % 변화"
         },
         "fr": {
-          "title": "Avancer les stocks de détail",
-          "summary": "Les stocks de fin de mois d'octobre 2026 s'élevaient à 893,2 milliards de dollars, en hausse de 0,8 % (+/-0,2 %) par rapport au mois dernier. Octobre 2026 : +0,8 % Variation des Stocks Septembre 2026 (r) : +0,7 % Variation des Stocks"
+          "title": "Faire progresser le commerce international des marchandises aux États-Unis",
+          "summary": "Le déficit anticipé du commerce international de biens a augmenté pour atteindre 149,5 milliards de dollars en octobre, contre 135,1 milliards de dollars en septembre, les importations ayant augmenté plus que les exportations. Octobre 2026 : 10,7° % d’évolution Septembre 2026 : 2,2° % d’évolution"
+        },
+        "zh-TW": {
+          "title": "推进美国国际货物贸易",
+          "summary": "由於進口增幅大於出口增幅，10 月預付國際貨物貿易逆差從 9 月的 1,351 億美元增加到 1,495 億美元。 2026 年 10 月：10.7° % 變化 2026 年 9 月：2.2° % 變化"
         }
       }
     },
@@ -379,44 +417,6 @@
         "fr": {
           "title": "Procès-verbaux des séances d'actualisation du Conseil des 19 et 28 octobre 2026",
           "summary": "Procès-verbaux des séances d'actualisation du Conseil des 19 et 28 octobre 2026"
-        }
-      }
-    },
-    {
-      "title": "Gas Prices Plunge Ahead of Thanksgiving — Just as President Trump Predicted",
-      "link": "https://www.whitehouse.gov/releases/2026/11/gas-prices-plunge-ahead-of-thanksgiving-just-as-president-trump-predicted/",
-      "summary": "Just as President Donald J. Trump predicted, gas prices are tumbling down — and American families are feeling the relief just in time for Thanksgiving. From coast to coast, prices at the pump are falling fast, with the national average falling to its lowest price in eight months after the biggest three-week dive since 2008. […] The post Gas Prices Plunge Ahead of Thanksgiving — Just as President Trump Predicted appeared first on The White House .",
-      "published_at": "Tue, 24 Nov 2026 17:18:40 +0000",
-      "source": "white_house",
-      "category": "other",
-      "impact": "low",
-      "gold_bias": "neutral",
-      "why_key": "other_neutral",
-      "_translation_hash": "efc447c58bf85ad19a91f3b40928cdf7812997efe21d6936d8ecd71ee7071ad9",
-      "translations": {
-        "ja": {
-          "title": "ガソリン価格は感謝祭を前に急落 – トランプ大統領の予測通り",
-          "summary": "ドナルド・J・トランプ大統領の予言通り、ガソリン価格は下落しており、米国の家族はちょうど感謝祭に間に合うように安堵感を感じている。海岸から海岸まで、ポンプ価格は急速に下落しており、全国平均は2008年以来3週間で最大の暴落の後、8カ月ぶりの最低価格まで下落している。"
-        },
-        "zh-CN": {
-          "title": "正如特朗普总统所预测的那样，感恩节前汽油价格暴跌",
-          "summary": "正如唐纳德·J·特朗普总统所预测的那样，汽油价格正在下跌，而美国家庭在感恩节前也感到松了口气。从一个海岸到另一个海岸，加油站的价格正在快速下跌，全国平均价格在经历了自 2008 年以来最大的三周跳水之后，跌至八个月来的最低水平。 […] 感恩节前汽油价格暴跌——正如特朗普总统预测的那样，首先出现在白宫。"
-        },
-        "ko": {
-          "title": "추수감사절을 앞두고 휘발유 가격이 급락 - 트럼프 대통령이 예측한 대로",
-          "summary": "도널드 J. 트럼프 대통령이 예측한 대로 휘발유 가격이 폭락하고 있으며 미국 가족들은 추수감사절에 맞춰 안도감을 느끼고 있습니다. 해안에서 해안까지, 주유기 가격은 빠르게 하락하고 있으며, 전국 평균은 2008년 이후 최대 3주간의 급락 이후 8개월 만에 최저 가격으로 떨어졌습니다. […] 추수감사절을 앞두고 휘발유 가격이 급락합니다. 트럼프 대통령이 예측한 것처럼 백악관에 처음 등장했습니다."
-        },
-        "de": {
-          "title": "Die Benzinpreise fallen vor Thanksgiving – genau wie Präsident Trump es vorhergesagt hat",
-          "summary": "Wie Präsident Donald J. Trump vorhergesagt hat, sinken die Benzinpreise – und amerikanische Familien spüren die Erleichterung pünktlich zum Erntedankfest. Von Küste zu Küste fallen die Preise an den Zapfsäulen schnell, wobei der nationale Durchschnitt nach dem größten dreiwöchigen Einbruch seit 2008 auf den niedrigsten Preis seit acht Monaten fiel. […] Der Beitrag „Gaspreise fallen vor Thanksgiving – genau wie Präsident Trump es vorhergesagt hat“ erschien erstmals im Weißen Haus."
-        },
-        "zh-TW": {
-          "title": "正如川普總統所預測的那樣，感恩節前汽油價格暴跌",
-          "summary": "正如唐納德·J·特朗普總統所預測的那樣，汽油價格正在下跌，而美國家庭在感恩節前也感到鬆了一口氣。從一個海岸到另一個海岸，加油站的價格正在快速下跌，全國平均價格在經歷了自 2008 年以來最大的三週跳水之後，跌至八個月來的最低水平。 […] 感恩節前汽油價格暴跌——正如川普總統預測的那樣，首先出現在白宮。"
-        },
-        "fr": {
-          "title": "Les prix du gaz chutent avant Thanksgiving – tout comme le président Trump l’avait prédit",
-          "summary": "Tout comme le président Donald J. Trump l’avait prédit, les prix de l’essence chutent – et les familles américaines ressentent un soulagement juste à temps pour Thanksgiving. D’un océan à l’autre, les prix à la pompe chutent rapidement, la moyenne nationale tombant à son prix le plus bas en huit mois après la plus forte chute de trois semaines depuis 2008. […] L’article Les prix de l’essence plongent avant Thanksgiving — exactement comme le président Trump l’avait prédit est apparu en premier sur la Maison Blanche."
         }
       }
     },
@@ -1485,18 +1485,6 @@
       }
     },
     {
-      "title": "Quarterly Financial Report - Retail",
-      "link": "https://www.census.gov/econ/qfr/",
-      "summary": "Not seasonally adjusted after-tax profits for retail corporations with assets of $50 million and over were $112.3 billion for the second quarter 2026 (the 3 months ending July 31, 2026), up $47.2 (+/- 0.5) billion from first quarter 2026 (the 3 months ending April 30, 2026). 2nd Qtr 2026: +47.2 Billions of Dollars 1st Qtr 2026 (r): +1.7 Billions of Dollars",
-      "published_at": "Tue, 08 Sep 2026 10:00:00 -0400",
-      "source": "census",
-      "category": "other",
-      "impact": "low",
-      "gold_bias": "neutral",
-      "why_key": "other_neutral",
-      "_translation_hash": "a9ea78155c2a20e2cd0432f27385c29a98529759872bb83ac39c2c6c943a4662"
-    },
-    {
       "title": "Minutes of the Board's discount rate meetings on July 20 and July 29, 2026",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260825a.htm",
       "summary": "Minutes of the Board's discount rate meetings on July 20 and July 29, 2026",
@@ -2075,6 +2063,66 @@
       "_translation_hash": "8cb0feea009ec1c94d48c00d3404e09e4ff44e4246b3bf6320d20a9cbc5f450f"
     },
     {
+      "title": "PPI for final demand increases 0.3% in October; goods advance 0.5%, services rise 0.2%",
+      "link": "https://www.bls.gov/news.release/archives/ppi_11132026.htm",
+      "summary": "",
+      "published_at": "2026-11-13T07:50:34.956-05:00",
+      "source": "bls_ppi",
+      "category": "inflation",
+      "impact": "medium",
+      "gold_bias": "neutral",
+      "why_key": "inflation_neutral",
+      "_translation_hash": "c2f9364567be754d6c8a9eeeb80e6f915f5c9d51e44de0250276f9b726366d2b"
+    },
+    {
+      "title": "PPI for final demand increases 1.3% in September; goods advance 2.6%, services rise 0.8%",
+      "link": "https://www.bls.gov/news.release/archives/ppi_10152026.htm",
+      "summary": "",
+      "published_at": "2026-10-15T07:50:51.146-04:00",
+      "source": "bls_ppi",
+      "category": "inflation",
+      "impact": "medium",
+      "gold_bias": "neutral",
+      "why_key": "inflation_neutral",
+      "_translation_hash": "8664b1562ed6090060f871b5acf8ca52f23a18c0161d2cf3015acbb3d55c6dad"
+    },
+    {
+      "title": "PPI for final demand moves up 0.4% in August; goods advance 1.1%, services rise 0.1%",
+      "link": "https://www.bls.gov/news.release/archives/ppi_09102026.htm",
+      "summary": "",
+      "published_at": "2026-09-10T07:50:35.512-04:00",
+      "source": "bls_ppi",
+      "category": "inflation",
+      "impact": "medium",
+      "gold_bias": "neutral",
+      "why_key": "inflation_neutral",
+      "_translation_hash": "6bc5d87af039c76681b4c1b8b1fe0aca39ecece9bec831c16c25e1b94ac302a2"
+    },
+    {
+      "title": "PPI for final demand unchanged in July; services advance 0.2%, goods fall 0.7%",
+      "link": "https://www.bls.gov/news.release/archives/ppi_08132026.htm",
+      "summary": "",
+      "published_at": "2026-08-13T07:50:26.955-04:00",
+      "source": "bls_ppi",
+      "category": "inflation",
+      "impact": "medium",
+      "gold_bias": "neutral",
+      "why_key": "inflation_neutral",
+      "_translation_hash": "e5eda0c1b186dad7cd3a3e09e191840fd831892d4ec1698f504a7eabfecfa319"
+    },
+    {
+      "title": "PPI for final demand declines 0.3% in June; goods fall 1.4%, services increase 0.2%",
+      "link": "https://www.bls.gov/news.release/archives/ppi_07152026.htm",
+      "summary": "",
+      "published_at": "2026-07-15T07:50:27.246-04:00",
+      "source": "bls_ppi",
+      "category": "inflation",
+      "impact": "medium",
+      "gold_bias": "neutral",
+      "why_key": "inflation_neutral",
+      "_translation_hash": "8b521b53e939cb5cf9469629e9332eead7c0c79a2a3b8318c6f437652287e1cb"
+    },
+    {
       "title": "October job openings, hires, and total separations change little",
       "link": "https://www.bls.gov/news.release/archives/jolts_12012026.htm",
       "summary": "",
@@ -2109,54 +2157,6 @@
       "gold_bias": "neutral",
       "why_key": "labor_neutral",
       "_translation_hash": "ae4643776403e9edf0d3aa5d8e13271c518393a47f56aa095daf1f73b02a8e61"
-    },
-    {
-      "title": "Job openings, hires, and total separations change little in July",
-      "link": "https://www.bls.gov/news.release/archives/jolts_09012026.htm",
-      "summary": "",
-      "published_at": "2026-09-01T09:20:29.31-04:00",
-      "source": "bls_jolts",
-      "category": "labor",
-      "impact": "medium",
-      "gold_bias": "neutral",
-      "why_key": "labor_neutral",
-      "_translation_hash": "500db7192b8fd428df83835fd500eb408147dab1fb52d83ef80ada6036db7c8d"
-    },
-    {
-      "title": "Job openings and total separations change little in June; hires unchanged",
-      "link": "https://www.bls.gov/news.release/archives/jolts_08042026.htm",
-      "summary": "",
-      "published_at": "2026-08-04T09:20:33.927-04:00",
-      "source": "bls_jolts",
-      "category": "labor",
-      "impact": "medium",
-      "gold_bias": "neutral",
-      "why_key": "labor_neutral",
-      "_translation_hash": "d00227b7be6a763bee3585cc6fca221db01a2f026811abb73476769f1264a94c"
-    },
-    {
-      "title": "May job openings and hires unchanged; total separations change little",
-      "link": "https://www.bls.gov/news.release/archives/jolts_06302026.htm",
-      "summary": "",
-      "published_at": "2026-06-30T09:21:39.266-04:00",
-      "source": "bls_jolts",
-      "category": "labor",
-      "impact": "medium",
-      "gold_bias": "neutral",
-      "why_key": "labor_neutral",
-      "_translation_hash": "7a5a157e46c0204cefb3020fa6a243ca7884265b56f9868c8d208129d202f7fb"
-    },
-    {
-      "title": "Nov. payroll employment (-6,000) essentially unchanged; jobless rate (4.0%) changes little",
-      "link": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
-      "summary": "",
-      "published_at": "2026-12-04T07:57:35.779-05:00",
-      "source": "bls_jobs",
-      "category": "labor",
-      "impact": "high",
-      "gold_bias": "neutral",
-      "why_key": "labor_neutral",
-      "_translation_hash": "4a3da93352f83d811b2993a3af2136111d0479075505d6611d8fb5ada0376b7d"
     }
   ]
 }
