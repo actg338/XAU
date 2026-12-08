@@ -1,7 +1,45 @@
 {
-  "fetched_at": "2026-12-08T10:51:43.573813+00:00",
+  "fetched_at": "2026-12-08T22:10:09.367926+00:00",
   "total": 115,
   "items": [
+    {
+      "title": "U.S. International Trade in Goods and Services",
+      "link": "https://www.census.gov/foreign-trade/index.html",
+      "summary": "The nation's international trade deficit in goods and services increased to $120.3 billion in October from $104.5 billion in September (revised), as imports increased more than exports. October 2026: 15.0° % Change September 2026 (r): -0.8° % Change",
+      "published_at": "Tue, 08 Dec 2026 08:30:00 -0500",
+      "source": "census",
+      "category": "trade",
+      "impact": "medium",
+      "gold_bias": "neutral",
+      "why_key": "trade_neutral",
+      "_translation_hash": "e5f14150e0aead2aa39f2e3266971aabc5fb700e59dc94ce59310ab392dbb643",
+      "translations": {
+        "zh-CN": {
+          "title": "美国国际商品和服务贸易",
+          "summary": "由于进口增幅超过出口增幅，10 月份该国商品和服务国际贸易逆差从 9 月份的 1,045 亿美元（修正后）增至 1,203 亿美元。 2026 年 10 月：15.0° 变化百分比 2026 年 9 月 (r)：-0.8° 变化百分比"
+        },
+        "ja": {
+          "title": "米国の商品とサービスの国際貿易",
+          "summary": "輸入が輸出を上回ったため、同国の商品とサービスの国際貿易赤字は、9月の1,045億ドル（改定値）から10月には1,203億ドルに増加した。 2026年10月: 15.0° %変化 2026年9月(r): -0.8° %変化"
+        },
+        "ko": {
+          "title": "미국의 상품 및 서비스 국제 무역",
+          "summary": "상품 및 서비스 분야의 국가 국제 무역 적자는 수출보다 수입이 더 많이 증가함에 따라 9월(개정)의 1,045억 달러에서 10월 1,203억 달러로 증가했습니다. 2026년 10월: 15.0° % 변화 2026년 9월(r): -0.8° % 변화"
+        },
+        "zh-TW": {
+          "title": "美國國際商品與服務貿易",
+          "summary": "由於進口增幅超過出口增幅，10 月該國商品和服務國際貿易逆差從 9 月的 1,045 億美元（修正後）增加到 1,203 億美元。 2026 年 10 月：15.0° 變化百分比 2026 年 9 月 (r)：-0.8° 變化百分比"
+        },
+        "de": {
+          "title": "Internationaler Handel der USA mit Waren und Dienstleistungen",
+          "summary": "Das internationale Handelsdefizit des Landes bei Waren und Dienstleistungen stieg im Oktober von 104,5 Milliarden US-Dollar im September (revidiert) auf 120,3 Milliarden US-Dollar, da die Importe stärker zunahmen als die Exporte. Oktober 2026: 15,0° % Veränderung September 2026 (r): -0,8° % Veränderung"
+        },
+        "fr": {
+          "title": "Commerce international des biens et services des États-Unis",
+          "summary": "Le déficit du commerce international des biens et services du pays a augmenté à 120,3 milliards de dollars en octobre contre 104,5 milliards de dollars en septembre (révisé), les importations ayant augmenté plus que les exportations. Octobre 2026 : 15,0° % Variation Septembre 2026 (r) : -0,8° % Variation"
+        }
+      }
+    },
     {
       "title": "Quarterly Financial Report",
       "link": "https://www.census.gov/econ/qfr/",
@@ -269,40 +307,40 @@
       }
     },
     {
-      "title": "Advance U.S. International Trade in Goods",
+      "title": "Advance Wholesale Inventories",
       "link": "https://www.census.gov/econ/indicators/index.html",
-      "summary": "The advance international trade deficit in goods increased to $149.5 billion in October from $135.1 billion in September as imports increased more than exports. October 2026: 10.7° % Change September 2026: 2.2° % Change",
+      "summary": "October end-of-month inventories were $1,023.4 billion, up 0.9 percent (+/- 0.4 percent) from last month. October 2026: +0.9 % Change in Inventories September 2026 (r): +0.8 % Change in Inventories",
       "published_at": "Fri, 27 Nov 2026 08:30:00 -0500",
       "source": "census",
-      "category": "trade",
-      "impact": "medium",
+      "category": "other",
+      "impact": "low",
       "gold_bias": "neutral",
-      "why_key": "trade_neutral",
-      "_translation_hash": "93fbe85fb548ee09a1325887ed6fe9eec530831e17ede8064718e0feeb963c1d",
+      "why_key": "other_neutral",
+      "_translation_hash": "673af689eceeed66120b5e1d2f0904b27c0756fa760b0083dc42ecddcdfb6133",
       "translations": {
         "zh-CN": {
-          "title": "推进美国国际货物贸易",
-          "summary": "由于进口增幅大于出口增幅，10 月份预付国际货物贸易逆差从 9 月份的 1,351 亿美元增至 1,495 亿美元。 2026 年 10 月：10.7° % 变化 2026 年 9 月：2.2° % 变化"
+          "title": "预付批发库存",
+          "summary": "10 月末库存为 10,234 亿美元，比上月增长 0.9%（+/- 0.4%）。 2026 年 10 月：库存变化 +0.9% 2026 年 9 月 (r)：库存变化 +0.8%"
         },
         "ja": {
-          "title": "米国の国際商品貿易を前進させる",
-          "summary": "輸入の増加が輸出を上回ったため、モノの事前国際貿易赤字は9月の1,351億ドルから10月には1,495億ドルに増加した。 2026年10月: 10.7° %変化 2026年9月: 2.2° %変化"
-        },
-        "de": {
-          "title": "Förderung des internationalen Warenhandels der USA",
-          "summary": "Das vorläufige Defizit im internationalen Warenhandel stieg von 135,1 Milliarden US-Dollar im September auf 149,5 Milliarden US-Dollar im Oktober, da die Importe stärker zunahmen als die Exporte. Oktober 2026: 10,7° % Veränderung September 2026: 2,2° % Veränderung"
+          "title": "事前の卸売在庫",
+          "summary": "10月の月末在庫は1兆234億ドルで、前月比0.9％（±0.4％）増加した。 2026年10月: +0.9 % 在庫変動 2026年9月(r): +0.8 % 在庫変動"
         },
         "ko": {
-          "title": "미국의 국제 상품 무역 증진",
-          "summary": "수입이 수출보다 더 많이 증가함에 따라 상품 부문의 국제 무역 적자는 9월의 1,351억 달러에서 10월 1,495억 달러로 증가했습니다. 2026년 10월: 10.7° % 변화 2026년 9월: 2.2° % 변화"
-        },
-        "fr": {
-          "title": "Faire progresser le commerce international des marchandises aux États-Unis",
-          "summary": "Le déficit anticipé du commerce international de biens a augmenté pour atteindre 149,5 milliards de dollars en octobre, contre 135,1 milliards de dollars en septembre, les importations ayant augmenté plus que les exportations. Octobre 2026 : 10,7° % d’évolution Septembre 2026 : 2,2° % d’évolution"
+          "title": "사전 도매 재고",
+          "summary": "10월 월말 재고는 1조234억 달러로 전월 대비 0.9%(+/-0.4%) 증가했다. 2026년 10월: 재고 변동 +0.9% 2026년 9월(r): 재고 변동 +0.8%"
         },
         "zh-TW": {
-          "title": "推进美国国际货物贸易",
-          "summary": "由於進口增幅大於出口增幅，10 月預付國際貨物貿易逆差從 9 月的 1,351 億美元增加到 1,495 億美元。 2026 年 10 月：10.7° % 變化 2026 年 9 月：2.2° % 變化"
+          "title": "預付批發庫存",
+          "summary": "10 月末庫存為 10,234 億美元，比上月增長 0.9%（+/- 0.4%）。 2026 年 10 月：庫存變動 +0.9% 2026 年 9 月 (r)：庫存變動 +0.8%"
+        },
+        "de": {
+          "title": "Erweiterte Lagerbestände im Großhandel",
+          "summary": "Die Lagerbestände zum Monatsende im Oktober beliefen sich auf 1.023,4 Milliarden US-Dollar, ein Plus von 0,9 Prozent (+/- 0,4 Prozent) gegenüber dem Vormonat. Oktober 2026: +0,9 % Bestandsveränderung September 2026 (r): +0,8 % Bestandsveränderung"
+        },
+        "fr": {
+          "title": "Avancer les stocks en gros",
+          "summary": "Les stocks de fin de mois d'octobre s'élevaient à 1.023,4 milliards de dollars, en hausse de 0,9 pour cent (+/- 0,4 pour cent) par rapport au mois dernier. Octobre 2026 : +0,9 % Variation des Stocks Septembre 2026 (r) : +0,8 % Variation des Stocks"
         }
       }
     },
@@ -1143,44 +1181,6 @@
       }
     },
     {
-      "title": "U.S. International Trade in Goods and Services",
-      "link": "https://www.census.gov/foreign-trade/index.html",
-      "summary": "The nation's international trade deficit in goods and services decreased to $105.0 billion in September from $105.7 billion in August (revised), as exports increased more than imports. September 2026: -0.7° % Change August 2026 (r): 13.9° % Change",
-      "published_at": "Wed, 04 Nov 2026 08:30:00 -0500",
-      "source": "census",
-      "category": "trade",
-      "impact": "medium",
-      "gold_bias": "neutral",
-      "why_key": "trade_neutral",
-      "_translation_hash": "d5ed42711abc8449b4cfdac83bc612cd8e55408d1481ae6b3ca93b972ce09920",
-      "translations": {
-        "zh-CN": {
-          "title": "美国国际商品和服务贸易",
-          "summary": "由于出口增幅超过进口增幅，该国 9 月份商品和服务国际贸易逆差从 8 月份的 1,057 亿美元（修正后）降至 1,050 亿美元。 2026 年 9 月：-0.7° 变化百分比 2026 年 8 月 (r)：13.9° 变化百分比"
-        },
-        "ja": {
-          "title": "米国の商品とサービスの国際貿易",
-          "summary": "輸出の増加が輸入を上回ったため、同国の商品とサービスの国際貿易赤字は、8月の1,057億ドル（改定値）から9月には1,050億ドルに減少した。 2026年9月: -0.7° %変化 2026年8月(r): 13.9° %変化"
-        },
-        "zh-TW": {
-          "title": "美國國際商品與服務貿易",
-          "summary": "由於出口增幅超過進口增幅，該國 9 月商品和服務國際貿易逆差從 8 月的 1,057 億美元（修正後）降至 1,050 億美元。 2026 年 9 月：-0.7° 變化百分比 2026 年 8 月 (r)：13.9° 變化百分比"
-        },
-        "de": {
-          "title": "Internationaler Handel der USA mit Waren und Dienstleistungen",
-          "summary": "Das internationale Handelsdefizit des Landes bei Waren und Dienstleistungen sank von 105,7 Milliarden US-Dollar im August (revidiert) auf 105,0 Milliarden US-Dollar im September, da die Exporte stärker zunahmen als die Importe. September 2026: -0,7° % Veränderung August 2026 (r): 13,9° % Veränderung"
-        },
-        "ko": {
-          "title": "미국의 상품 및 서비스 국제 무역",
-          "summary": "수출이 수입보다 더 많이 증가함에 따라 상품 및 서비스 분야의 국가 국제 무역 적자는 8월(개정)의 1,057억 달러에서 9월 1,050억 달러로 감소했습니다. 2026년 9월: -0.7° % 변화 2026년 8월(r): 13.9° % 변화"
-        },
-        "fr": {
-          "title": "Commerce international des biens et services des États-Unis",
-          "summary": "Le déficit du commerce international des biens et services du pays a diminué à 105,0 milliards de dollars en septembre contre 105,7 milliards de dollars en août (révisé), les exportations ayant augmenté plus que les importations. Septembre 2026 : -0,7° % Variation Août 2026 (r) : 13,9° % Variation"
-        }
-      }
-    },
-    {
       "title": "Federal Reserve issues FOMC statement",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
       "summary": "Federal Reserve issues FOMC statement",
@@ -1219,42 +1219,16 @@
       }
     },
     {
-      "title": "Rental Vacancy Rate",
+      "title": "Housing Vacancies and Homeownership",
       "link": "https://www.census.gov/housing/hvs/",
-      "summary": "The rental vacancy rate of 7.6 percent was higher than the rate in the third quarter 2025. Compared to the third quarter 2025, the rental vacancy rates were higher in the Northeast and West, and they were not statistically different in the Midwest and South. 3rd Qtr 2026: +0.5 Percentage Points 3rd Qtr 2025: +0.2* Percentage Points",
+      "summary": "The homeownership rate of 65.5 percent was not statistically different from the rate in the third quarter 2025. The homeownership rates in the Northeast, Midwest, South, and West were not statistically different from third quarter 2025 rates. 3rd Qtr 2026: +0.2* Percentage Points 3rd Qtr 2025: -0.3* Percentage Points",
       "published_at": "Wed, 28 Oct 2026 10:00:00 -0400",
       "source": "census",
       "category": "other",
       "impact": "low",
       "gold_bias": "neutral",
       "why_key": "other_neutral",
-      "_translation_hash": "c843c1667244737b2b857388891edc2f4e1f7c4a215510d9c4637b6c267042f3",
-      "translations": {
-        "zh-CN": {
-          "title": "出租空置率",
-          "summary": "租赁空置率为7.6%，高于2025年第三季度。与2025年第三季度相比，东北部和西部地区的租赁空置率较高，中西部和南部没有统计差异。 2026 年第三季度：+0.5 个百分点 2025 年第三季度：+0.2* 个百分点"
-        },
-        "zh-TW": {
-          "title": "出租空置率",
-          "summary": "租賃空置率為7.6%，高於2025年第三季。與2025年第三季相比，東北部和西部地區的租賃空置率較高，中西部和南部沒有統計差異。 2026 年第三季：+0.5 個百分點 2025 年第三季：+0.2* 個百分點"
-        },
-        "ja": {
-          "title": "賃貸空室率",
-          "summary": "賃貸空室率は 7.6% で、2025 年第 3 四半期の空室率よりも高かった。2025 年第 3 四半期と比較して、賃貸空室率は北東部と西部で高く、中西部と南部では統計的な差はありませんでした。 2026 年第 3 四半期: +0.5 パーセント ポイント 2025 年第 3 四半期: +0.2* パーセント ポイント"
-        },
-        "ko": {
-          "title": "임대 공실률",
-          "summary": "임대 공실률은 7.6%로 2025년 3분기보다 높았다. 2025년 3분기와 비교해 임대 공실률은 북동부와 서부에서 높았고, 중서부와 남부에서도 통계적으로 차이가 없었다. 2026년 3분기: +0.5 백분율 포인트 2025년 3분기: +0.2* 백분율 포인트"
-        },
-        "fr": {
-          "title": "Taux d'inoccupation des logements locatifs",
-          "summary": "Le taux d'inoccupation des logements locatifs de 7,6 pour cent était supérieur à celui du troisième trimestre 2025. Par rapport au troisième trimestre 2025, les taux d'inoccupation des logements locatifs étaient plus élevés dans le Nord-Est et l'Ouest, et ils n'étaient pas statistiquement différents dans le Midwest et le Sud. 3e trimestre 2026 : +0,5 points de pourcentage 3e trimestre 2025 : +0,2* points de pourcentage"
-        },
-        "de": {
-          "title": "Mietleerstandsquote",
-          "summary": "Die Mietleerstandsquote lag mit 7,6 Prozent über der Quote im dritten Quartal 2025. Im Vergleich zum dritten Quartal 2025 waren die Mietleerstandsquoten im Nordosten und Westen höher und im Mittleren Westen und Süden statistisch gesehen nicht unterschiedlich. 3. Quartal 2026: +0,5 Prozentpunkte. 3. Quartal 2025: +0,2* Prozentpunkte"
-        }
-      }
+      "_translation_hash": "b06049b7e47f91f0113ff3fb0c8011f9db71d4ba98d395b099d7f1e2474d5a30"
     },
     {
       "title": "Bowman, Supervisory Modernization After Silicon Valley Bank",
@@ -2063,6 +2037,66 @@
       "_translation_hash": "8cb0feea009ec1c94d48c00d3404e09e4ff44e4246b3bf6320d20a9cbc5f450f"
     },
     {
+      "title": "CPI for all items increases 0.4% in October; shelter rises",
+      "link": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
+      "summary": "",
+      "published_at": "2026-11-10T07:55:47.272-05:00",
+      "source": "bls_cpi",
+      "category": "inflation",
+      "impact": "high",
+      "gold_bias": "neutral",
+      "why_key": "inflation_neutral",
+      "_translation_hash": "d4e1f4bd825e1b0ab0b3497f79b688eab249440fc5dec9e8a5eb0c7e6c81a3b9"
+    },
+    {
+      "title": "CPI for all items increases 0.6% in September; gasoline rises",
+      "link": "https://www.bls.gov/news.release/archives/cpi_10142026.htm",
+      "summary": "",
+      "published_at": "2026-10-14T07:50:31.2-04:00",
+      "source": "bls_cpi",
+      "category": "inflation",
+      "impact": "high",
+      "gold_bias": "neutral",
+      "why_key": "inflation_neutral",
+      "_translation_hash": "7fef741aac2905fa4409098c1ff216f28dca8a73df99fa4b092c6807717f5588"
+    },
+    {
+      "title": "CPI for all items increases 0.4% in August; gasoline rises",
+      "link": "https://www.bls.gov/news.release/archives/cpi_09112026.htm",
+      "summary": "",
+      "published_at": "2026-09-11T07:50:40.968-04:00",
+      "source": "bls_cpi",
+      "category": "inflation",
+      "impact": "high",
+      "gold_bias": "neutral",
+      "why_key": "inflation_neutral",
+      "_translation_hash": "16821baf0c127102bd383d0e61fff0c55916961de3535902f98a08a38ea62de5"
+    },
+    {
+      "title": "CPI for all items increases 0.1% in July; shelter rises",
+      "link": "https://www.bls.gov/news.release/archives/cpi_08122026.htm",
+      "summary": "",
+      "published_at": "2026-08-12T07:51:16.21-04:00",
+      "source": "bls_cpi",
+      "category": "inflation",
+      "impact": "high",
+      "gold_bias": "neutral",
+      "why_key": "inflation_neutral",
+      "_translation_hash": "d6b584203bb264bc2059d11979937dc1fd2e9dd0dd808175543d81d029af6502"
+    },
+    {
+      "title": "CPI for all items falls 0.4% in June; gasoline down",
+      "link": "https://www.bls.gov/news.release/archives/cpi_07142026.htm",
+      "summary": "",
+      "published_at": "2026-07-14T07:50:27.969-04:00",
+      "source": "bls_cpi",
+      "category": "inflation",
+      "impact": "high",
+      "gold_bias": "neutral",
+      "why_key": "inflation_neutral",
+      "_translation_hash": "08dca143e2e8c65c1767c4eeef1159cc40eaadd4ad1abce466eb3fd02fb6a679"
+    },
+    {
       "title": "October job openings, hires, and total separations change little",
       "link": "https://www.bls.gov/news.release/archives/jolts_12012026.htm",
       "summary": "",
@@ -2097,66 +2131,6 @@
       "gold_bias": "neutral",
       "why_key": "labor_neutral",
       "_translation_hash": "ae4643776403e9edf0d3aa5d8e13271c518393a47f56aa095daf1f73b02a8e61"
-    },
-    {
-      "title": "Job openings, hires, and total separations change little in July",
-      "link": "https://www.bls.gov/news.release/archives/jolts_09012026.htm",
-      "summary": "",
-      "published_at": "2026-09-01T09:20:29.31-04:00",
-      "source": "bls_jolts",
-      "category": "labor",
-      "impact": "medium",
-      "gold_bias": "neutral",
-      "why_key": "labor_neutral",
-      "_translation_hash": "500db7192b8fd428df83835fd500eb408147dab1fb52d83ef80ada6036db7c8d"
-    },
-    {
-      "title": "Job openings and total separations change little in June; hires unchanged",
-      "link": "https://www.bls.gov/news.release/archives/jolts_08042026.htm",
-      "summary": "",
-      "published_at": "2026-08-04T09:20:33.927-04:00",
-      "source": "bls_jolts",
-      "category": "labor",
-      "impact": "medium",
-      "gold_bias": "neutral",
-      "why_key": "labor_neutral",
-      "_translation_hash": "d00227b7be6a763bee3585cc6fca221db01a2f026811abb73476769f1264a94c"
-    },
-    {
-      "title": "May job openings and hires unchanged; total separations change little",
-      "link": "https://www.bls.gov/news.release/archives/jolts_06302026.htm",
-      "summary": "",
-      "published_at": "2026-06-30T09:21:39.266-04:00",
-      "source": "bls_jolts",
-      "category": "labor",
-      "impact": "medium",
-      "gold_bias": "neutral",
-      "why_key": "labor_neutral",
-      "_translation_hash": "7a5a157e46c0204cefb3020fa6a243ca7884265b56f9868c8d208129d202f7fb"
-    },
-    {
-      "title": "PPI for final demand increases 0.3% in October; goods advance 0.5%, services rise 0.2%",
-      "link": "https://www.bls.gov/news.release/archives/ppi_11132026.htm",
-      "summary": "",
-      "published_at": "2026-11-13T07:50:34.956-05:00",
-      "source": "bls_ppi",
-      "category": "inflation",
-      "impact": "medium",
-      "gold_bias": "neutral",
-      "why_key": "inflation_neutral",
-      "_translation_hash": "c2f9364567be754d6c8a9eeeb80e6f915f5c9d51e44de0250276f9b726366d2b"
-    },
-    {
-      "title": "PPI for final demand increases 1.3% in September; goods advance 2.6%, services rise 0.8%",
-      "link": "https://www.bls.gov/news.release/archives/ppi_10152026.htm",
-      "summary": "",
-      "published_at": "2026-10-15T07:50:51.146-04:00",
-      "source": "bls_ppi",
-      "category": "inflation",
-      "impact": "medium",
-      "gold_bias": "neutral",
-      "why_key": "inflation_neutral",
-      "_translation_hash": "8664b1562ed6090060f871b5acf8ca52f23a18c0161d2cf3015acbb3d55c6dad"
     }
   ]
 }
