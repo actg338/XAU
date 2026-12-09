@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "score": -32,
-  "direction": "bearish",
-  "label_key": "mild_bearish",
-  "signal": "mild_bearish",
+  "score": 6,
+  "direction": "neutral",
+  "label_key": "balanced",
+  "signal": "balanced",
   "action": "wait_for_confirmation",
-  "confidence": 88,
+  "confidence": 75,
   "components": [
     {
       "key": "warsh",
@@ -13,39 +13,41 @@
       "direction": "neutral",
       "value": "NEUTRAL",
       "reason_key": "warsh_neutral",
-      "updated_at": "2026-12-09T06:45:48.432497+00:00"
+      "updated_at": "2026-12-09T21:48:42.720692+00:00"
     },
     {
       "key": "fedwatch",
-      "score": -30,
+      "score": -22,
       "direction": "bearish",
-      "value": "cut 0.0% / hike 100.0%",
+      "value": "cut 0.0% / hike 73.5%",
       "reason_key": "fedwatch_path",
-      "updated_at": "2026-12-09T06:45:49.956383+00:00"
+      "updated_at": "2026-12-09T21:48:44.211661+00:00"
     },
     {
       "key": "xau",
-      "score": -1,
-      "direction": "bearish",
-      "value": "-0.09%",
+      "score": 25,
+      "direction": "bullish",
+      "value": "+2.14%",
       "reason_key": "xau_momentum",
-      "updated_at": "2026-12-09T06:45:47.093573+00:00"
+      "updated_at": "2026-12-09T21:48:40.698434+00:00"
     },
     {
       "key": "dxy",
-      "score": -1,
-      "direction": "bearish",
-      "value": "+0.08%",
+      "score": 3,
+      "direction": "bullish",
+      "value": "-0.19%",
       "reason_key": "dxy_momentum",
-      "updated_at": "2026-12-09T06:45:47.253555+00:00"
+      "updated_at": "2026-12-09T21:48:40.887427+00:00"
     }
   ],
   "supporting": [
+    "warsh"
+  ],
+  "opposing": [
     "fedwatch",
     "xau",
     "dxy"
   ],
-  "opposing": [],
   "reason": "warsh_neutral · fedwatch_path · xau_momentum · dxy_momentum",
   "reasons": [
     "warsh_neutral",
@@ -53,5 +55,5 @@
     "xau_momentum",
     "dxy_momentum"
   ],
-  "generated_at": "2026-12-09T06:45:50.872637+00:00"
+  "generated_at": "2026-12-09T21:48:48.530878+00:00"
 }

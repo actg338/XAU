@@ -1,7 +1,121 @@
 {
-  "fetched_at": "2026-12-09T06:45:50.760111+00:00",
+  "fetched_at": "2026-12-09T21:48:45.079705+00:00",
   "total": 115,
   "items": [
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "summary": "Federal Reserve issues FOMC statement",
+      "published_at": "Wed, 9 Dec 2026 19:00:00 GMT",
+      "source": "fed_press",
+      "category": "monetary_policy",
+      "impact": "high",
+      "gold_bias": "neutral",
+      "why_key": "monetary_policy_neutral",
+      "_translation_hash": "290e75caada0bd9ff13e5e910adcf7e75770b6638cd0e4e72f478e4de342e680",
+      "translations": {
+        "ja": {
+          "title": "FRBがFOMC声明を発表",
+          "summary": "FRBがFOMC声明を発表"
+        },
+        "zh-CN": {
+          "title": "美联储发表联邦公开市场委员会声明",
+          "summary": "美联储发表联邦公开市场委员会声明"
+        },
+        "ko": {
+          "title": "연준, FOMC 성명 발표",
+          "summary": "연준, FOMC 성명 발표"
+        },
+        "zh-TW": {
+          "title": "聯準會發表聯邦公開市場委員會聲明",
+          "summary": "聯準會發表聯邦公開市場委員會聲明"
+        },
+        "de": {
+          "title": "Federal Reserve gibt FOMC-Erklärung heraus",
+          "summary": "Federal Reserve gibt FOMC-Erklärung heraus"
+        },
+        "fr": {
+          "title": "La Réserve fédérale publie une déclaration du FOMC",
+          "summary": "La Réserve fédérale publie une déclaration du FOMC"
+        }
+      }
+    },
+    {
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "published_at": "Wed, 9 Dec 2026 19:00:00 GMT",
+      "source": "fed_press",
+      "category": "monetary_policy",
+      "impact": "high",
+      "gold_bias": "neutral",
+      "why_key": "monetary_policy_neutral",
+      "_translation_hash": "195dc549748f03e1b7ddcc90bff2e62340755d77d4ecc6e57c44e2a5986f9541",
+      "translations": {
+        "ja": {
+          "title": "米連邦準備理事会（FRB）と連邦公開市場委員会（FOMC）が12月8～9日のFOMC会合の経済予測を発表",
+          "summary": "米連邦準備理事会（FRB）と連邦公開市場委員会（FOMC）が12月8～9日のFOMC会合の経済予測を発表"
+        },
+        "zh-CN": {
+          "title": "美联储和联邦公开市场委员会发布 12 月 8 日至 9 日 FOMC 会议的经济预测",
+          "summary": "美联储和联邦公开市场委员会发布 12 月 8 日至 9 日 FOMC 会议的经济预测"
+        },
+        "ko": {
+          "title": "연방준비제도이사회(Federal Reserve Board)와 연방공개시장위원회(Federal Open Market Committee)는 12월 8~9일 FOMC 회의에서 경제 전망을 발표합니다.",
+          "summary": "연방준비제도이사회(Federal Reserve Board)와 연방공개시장위원회(Federal Open Market Committee)는 12월 8~9일 FOMC 회의에서 경제 전망을 발표합니다."
+        },
+        "zh-TW": {
+          "title": "聯準會和聯邦公開市場委員會發布 12 月 8 日至 9 日 FOMC 會議的經濟預測",
+          "summary": "聯準會和聯邦公開市場委員會發布 12 月 8 日至 9 日 FOMC 會議的經濟預測"
+        },
+        "de": {
+          "title": "Federal Reserve Board und Federal Open Market Committee veröffentlichen Wirtschaftsprognosen von der FOMC-Sitzung vom 8. bis 9. Dezember",
+          "summary": "Federal Reserve Board und Federal Open Market Committee veröffentlichen Wirtschaftsprognosen von der FOMC-Sitzung vom 8. bis 9. Dezember"
+        },
+        "fr": {
+          "title": "Le Conseil de la Réserve fédérale et le Comité fédéral de l'Open Market publient les projections économiques de la réunion du FOMC des 8 et 9 décembre.",
+          "summary": "Le Conseil de la Réserve fédérale et le Comité fédéral de l'Open Market publient les projections économiques de la réunion du FOMC des 8 et 9 décembre."
+        }
+      }
+    },
+    {
+      "title": "Monthly Wholesale Trade: Sales and Inventories",
+      "link": "https://www.census.gov/wholesale/index.html",
+      "summary": "October 2026 sales of merchant wholesalers were $849.3 billion, up 1.1 percent (+/- 0.4 percent) from last month. End-of-month inventories were $1,024.5 billion, up 1.0 percent (+/- 0.4 percent) from last month. October 2026: +1.0 % Change in Inventories September 2026 (r): +0.8 % Change in Inventories",
+      "published_at": "Wed, 09 Dec 2026 10:00:00 -0500",
+      "source": "census",
+      "category": "trade",
+      "impact": "medium",
+      "gold_bias": "neutral",
+      "why_key": "trade_neutral",
+      "_translation_hash": "a55e027aa3a3bf4acad9665229073c0166dc47ad1d27d71b015864ea6de1d0ec",
+      "translations": {
+        "ja": {
+          "title": "月次卸売業の売上高と在庫状況",
+          "summary": "2026年10月の商業卸売業者の売上高は8,493億ドルで、前月比1.1パーセント（±0.4パーセント）増加しました。月末の在庫は１兆０２４５億ドルで、前月比１．０％（±０．４％）増加した。 2026年10月: +1.0 % 在庫変動 2026年9月(r): +0.8 % 在庫変動"
+        },
+        "zh-CN": {
+          "title": "月度批发贸易：销售和库存",
+          "summary": "2026 年 10 月商业批发商销售额为 8,493 亿美元，比上月增长 1.1%（+/- 0.4%）。月末库存为 10,245 亿美元，比上月增长 1.0%（+/- 0.4%）。 2026 年 10 月：库存变化 +1.0% 2026 年 9 月 (r)：库存变化 +0.8%"
+        },
+        "ko": {
+          "title": "월별 도매 무역: 판매 및 재고",
+          "summary": "2026년 10월 종합도매업자 매출은 8,493억 달러로 전월 대비 1.1%(+/-0.4%) 증가했다. 월말 재고자산은 1조245억 달러로 전월 대비 1.0%(+/-0.4%) 증가했다. 2026년 10월: 재고 변동 +1.0% 2026년 9월(r): 재고 변동 +0.8%"
+        },
+        "zh-TW": {
+          "title": "月度批發貿易：銷售和庫存",
+          "summary": "2026 年 10 月商業批發商銷售額為 8,493 億美元，較上月成長 1.1%（+/- 0.4%）。月末庫存為 10,245 億美元，比上月增長 1.0%（+/- 0.4%）。 2026 年 10 月：庫存變動 +1.0% 2026 年 9 月 (r)：庫存變動 +0.8%"
+        },
+        "de": {
+          "title": "Monatlicher Großhandel: Verkäufe und Lagerbestände",
+          "summary": "Der Umsatz der Handelsgroßhändler belief sich im Oktober 2026 auf 849,3 Milliarden US-Dollar, ein Plus von 1,1 Prozent (+/- 0,4 Prozent) gegenüber dem Vormonat. Die Lagerbestände zum Monatsende beliefen sich auf 1.024,5 Milliarden US-Dollar, ein Plus von 1,0 Prozent (+/- 0,4 Prozent) gegenüber dem Vormonat. Oktober 2026: +1,0 % Bestandsveränderung September 2026 (r): +0,8 % Bestandsveränderung"
+        },
+        "fr": {
+          "title": "Commerce de gros mensuel : ventes et stocks",
+          "summary": "Les ventes des grossistes marchands en octobre 2026 s'élevaient à 849,3 milliards de dollars, en hausse de 1,1 % (+/- 0,4 %) par rapport au mois dernier. Les stocks de fin de mois s'élevaient à 1.024,5 milliards de dollars, en hausse de 1,0 pour cent (+/- 0,4 pour cent) par rapport au mois dernier. Octobre 2026 : +1,0 % Variation des Stocks Septembre 2026 (r) : +0,8 % Variation des Stocks"
+        }
+      }
+    },
     {
       "title": "U.S. International Trade in Goods and Services",
       "link": "https://www.census.gov/foreign-trade/index.html",
@@ -1143,44 +1257,6 @@
       }
     },
     {
-      "title": "Monthly Wholesale Trade: Sales and Inventories",
-      "link": "https://www.census.gov/wholesale/index.html",
-      "summary": "September 2026 sales of merchant wholesalers were $840.1 billion, up 2.8 percent (+/- 0.4 percent) from last month. End-of-month inventories were $1,013.1 billion, up 0.7 percent (+/- 0.2 percent) from last month. September 2026: +0.7 % Change in Inventories August 2026 (r): +0.6 % Change in Inventories",
-      "published_at": "Mon, 09 Nov 2026 10:00:00 -0500",
-      "source": "census",
-      "category": "trade",
-      "impact": "medium",
-      "gold_bias": "neutral",
-      "why_key": "trade_neutral",
-      "_translation_hash": "eff736178547ca4897903e0a909cc8796206ad51ea29de70fad76243da37343b",
-      "translations": {
-        "ja": {
-          "title": "月次卸売業の売上と在庫",
-          "summary": "2026年9月の商業卸売業者の売上高は8,401億ドルで、前月比2.8パーセント（±0.4パーセント）増加しました。月末の在庫は１兆０１３１億ドルで、前月比０．７％（±０．２％）増加した。 2026年9月: +0.7 % 在庫変動 2026年8月(r): +0.6 % 在庫変動"
-        },
-        "zh-CN": {
-          "title": "月度批发贸易：销售和库存",
-          "summary": "2026 年 9 月商业批发商销售额为 8,401 亿美元，比上月增长 2.8%（+/- 0.4%）。月末库存为 10,131 亿美元，比上月增长 0.7%（+/- 0.2%）。 2026 年 9 月：库存变化 +0.7% 2026 年 8 月 (r)：库存变化 +0.6%"
-        },
-        "de": {
-          "title": "Monatlicher Großhandel: Verkäufe und Lagerbestände",
-          "summary": "Der Umsatz der Handelsgroßhändler belief sich im September 2026 auf 840,1 Milliarden US-Dollar, ein Plus von 2,8 Prozent (+/- 0,4 Prozent) gegenüber dem Vormonat. Die Lagerbestände zum Monatsende beliefen sich auf 1.013,1 Milliarden US-Dollar, ein Plus von 0,7 Prozent (+/- 0,2 Prozent) gegenüber dem Vormonat. September 2026: +0,7 % Bestandsveränderung August 2026 (r): +0,6 % Bestandsveränderung"
-        },
-        "zh-TW": {
-          "title": "月度批發貿易：銷售和庫存",
-          "summary": "2026 年 9 月商業批發商銷售額為 8,401 億美元，較上月成長 2.8%（+/- 0.4%）。月末庫存為 10,131 億美元，比上月增長 0.7%（+/- 0.2%）。 2026 年 9 月：庫存變化 +0.7% 2026 年 8 月 (r)：庫存變化 +0.6%"
-        },
-        "ko": {
-          "title": "월별 도매 무역: 판매 및 재고",
-          "summary": "2026년 9월 도매상 매출은 8,401억 달러로 전월 대비 2.8%(+/-0.4%) 증가했습니다. 월말 재고자산은 1조131억 달러로 전월 대비 0.7%(+/-0.2%) 증가했다. 2026년 9월: 재고 변동 +0.7% 2026년 8월(r): 재고 변동 +0.6%"
-        },
-        "fr": {
-          "title": "Commerce de gros mensuel : ventes et stocks",
-          "summary": "En septembre 2026, les ventes des grossistes marchands s'élevaient à 840,1 milliards de dollars, en hausse de 2,8 % (+/- 0,4 %) par rapport au mois dernier. Les stocks de fin de mois s'élevaient à 1.013,1 milliards de dollars, en hausse de 0,7 pour cent (+/- 0,2 pour cent) par rapport au mois dernier. Septembre 2026 : +0,7 % variation des stocks Août 2026 (r) : +0,6 % variation des stocks"
-        }
-      }
-    },
-    {
       "title": "Federal Reserve issues FOMC statement",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
       "summary": "Federal Reserve issues FOMC statement",
@@ -1273,7 +1349,7 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
       "summary": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
       "published_at": "Tue, 13 Oct 2026 18:00:00 GMT",
-      "source": "fed_press",
+      "source": "fed_policy",
       "category": "other",
       "impact": "low",
       "gold_bias": "neutral",
@@ -1645,82 +1721,6 @@
         "fr": {
           "title": "La Réserve fédérale annonce le leadership et les objectifs de ses groupes de travail pour faire progresser la conduite de la politique monétaire",
           "summary": "La Réserve fédérale annonce le leadership et les objectifs de ses groupes de travail pour faire progresser la conduite de la politique monétaire"
-        }
-      }
-    },
-    {
-      "title": "Minutes of the Federal Open Market Committee, June 16-17, 2026",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260708a.htm",
-      "summary": "Minutes of the Federal Open Market Committee, June 16-17, 2026",
-      "published_at": "Wed, 8 Jul 2026 18:00:00 GMT",
-      "source": "fed_policy",
-      "category": "other",
-      "impact": "low",
-      "gold_bias": "neutral",
-      "why_key": "other_neutral",
-      "_translation_hash": "34ec650653fe32efaea5d06c1c55c3a9cd6e9e7e5fb94d61d1fe47ddcc221da6",
-      "translations": {
-        "zh-CN": {
-          "title": "联邦公开市场委员会会议纪要，2026 年 6 月 16 日至 17 日",
-          "summary": "联邦公开市场委员会会议纪要，2026 年 6 月 16 日至 17 日"
-        },
-        "zh-TW": {
-          "title": "聯邦公開市場委員會會議紀要，2026 年 6 月 16 日至 17 日",
-          "summary": "聯邦公開市場委員會會議紀要，2026 年 6 月 16 日至 17 日"
-        },
-        "ja": {
-          "title": "連邦公開市場委員会の議事録、2026 年 6 月 16 ～ 17 日",
-          "summary": "連邦公開市場委員会の議事録、2026 年 6 月 16 ～ 17 日"
-        },
-        "ko": {
-          "title": "연방공개시장위원회 회의록, 2026년 6월 16~17일",
-          "summary": "연방공개시장위원회 회의록, 2026년 6월 16~17일"
-        },
-        "de": {
-          "title": "Protokoll des Federal Open Market Committee, 16.-17. Juni 2026",
-          "summary": "Protokoll des Federal Open Market Committee, 16.-17. Juni 2026"
-        },
-        "fr": {
-          "title": "Procès-verbal du Comité fédéral de l'open market, 16-17 juin 2026",
-          "summary": "Procès-verbal du Comité fédéral de l'open market, 16-17 juin 2026"
-        }
-      }
-    },
-    {
-      "title": "Federal Reserve issues FOMC statement",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
-      "summary": "Federal Reserve issues FOMC statement",
-      "published_at": "Wed, 17 Jun 2026 18:00:00 GMT",
-      "source": "fed_policy",
-      "category": "monetary_policy",
-      "impact": "high",
-      "gold_bias": "neutral",
-      "why_key": "monetary_policy_neutral",
-      "_translation_hash": "290e75caada0bd9ff13e5e910adcf7e75770b6638cd0e4e72f478e4de342e680",
-      "translations": {
-        "zh-CN": {
-          "title": "美联储发表联邦公开市场委员会声明",
-          "summary": "美联储发表联邦公开市场委员会声明"
-        },
-        "ko": {
-          "title": "연준, FOMC 성명 발표",
-          "summary": "연준, FOMC 성명 발표"
-        },
-        "ja": {
-          "title": "FRBがFOMC声明を発表",
-          "summary": "FRBがFOMC声明を発表"
-        },
-        "zh-TW": {
-          "title": "聯準會發表聯邦公開市場委員會聲明",
-          "summary": "聯準會發表聯邦公開市場委員會聲明"
-        },
-        "de": {
-          "title": "Federal Reserve gibt FOMC-Erklärung heraus",
-          "summary": "Federal Reserve gibt FOMC-Erklärung heraus"
-        },
-        "fr": {
-          "title": "La Réserve fédérale publie une déclaration du FOMC",
-          "summary": "La Réserve fédérale publie une déclaration du FOMC"
         }
       }
     },
