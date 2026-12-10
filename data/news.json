@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T21:48:45.079705+00:00",
+  "fetched_at": "2026-12-10T10:00:15.363893+00:00",
   "total": 115,
   "items": [
     {
@@ -2037,78 +2037,6 @@
       "_translation_hash": "8cb0feea009ec1c94d48c00d3404e09e4ff44e4246b3bf6320d20a9cbc5f450f"
     },
     {
-      "title": "Nov. payroll employment (-6,000) essentially unchanged; jobless rate (4.0%) changes little",
-      "link": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
-      "summary": "",
-      "published_at": "2026-12-04T07:57:35.779-05:00",
-      "source": "bls_jobs",
-      "category": "labor",
-      "impact": "high",
-      "gold_bias": "neutral",
-      "why_key": "labor_neutral",
-      "_translation_hash": "4a3da93352f83d811b2993a3af2136111d0479075505d6611d8fb5ada0376b7d"
-    },
-    {
-      "title": "Payroll employment rises by 165,000 in October; unemployment rate changes little at 4.1%",
-      "link": "https://www.bls.gov/news.release/archives/empsit_11062026.htm",
-      "summary": "",
-      "published_at": "2026-11-06T07:50:31.965-05:00",
-      "source": "bls_jobs",
-      "category": "labor",
-      "impact": "high",
-      "gold_bias": "neutral",
-      "why_key": "labor_neutral",
-      "_translation_hash": "9722cb61a6a73107b6fd1b55cc7889fc86dc058c01b76886a580981bdfb03fb7"
-    },
-    {
-      "title": "Both payroll employment (+29,000) and unemployment rate (4.2%) change little in September",
-      "link": "https://www.bls.gov/news.release/archives/empsit_10022026.htm",
-      "summary": "",
-      "published_at": "2026-10-02T07:51:08.289-04:00",
-      "source": "bls_jobs",
-      "category": "labor",
-      "impact": "high",
-      "gold_bias": "neutral",
-      "why_key": "labor_neutral",
-      "_translation_hash": "96841db93c0b04c1b65eabfa6b25531e2ea9b14f1619ecf8beef34b102ef9ef5"
-    },
-    {
-      "title": "Payroll employment increases by 162,000 in August; unemployment rate unchanged at 4.1%",
-      "link": "https://www.bls.gov/news.release/archives/empsit_09042026.htm",
-      "summary": "",
-      "published_at": "2026-09-04T07:51:08.695-04:00",
-      "source": "bls_jobs",
-      "category": "labor",
-      "impact": "high",
-      "gold_bias": "neutral",
-      "why_key": "labor_neutral",
-      "_translation_hash": "49b1542c52b1f8034e8ab011771940c7a52f53795abb67536de62c040206f247"
-    },
-    {
-      "title": "Both payroll employment (-23,000) and unemployment rate (4.1%) change little in July",
-      "link": "https://www.bls.gov/news.release/archives/empsit_08072026.htm",
-      "summary": "",
-      "published_at": "2026-08-07T07:50:34.021-04:00",
-      "source": "bls_jobs",
-      "category": "labor",
-      "impact": "high",
-      "gold_bias": "neutral",
-      "why_key": "labor_neutral",
-      "_translation_hash": "2fea409a8f0ce6ef44be9fa047cb23023b83659a75711cfa6dc325a532e2e4c0"
-    },
-    {
-      "title": "Both payroll employment (+57,000) and unemployment rate (4.2%) change little in June",
-      "link": "https://www.bls.gov/news.release/archives/empsit_07022026.htm",
-      "summary": "",
-      "published_at": "2026-07-02T07:50:52.662-04:00",
-      "source": "bls_jobs",
-      "category": "labor",
-      "impact": "high",
-      "gold_bias": "neutral",
-      "why_key": "labor_neutral",
-      "_translation_hash": "eb18da463121b0d2c9cd94121ed8c59b235586218cc502f3c4f35ddf2611ec44"
-    },
-    {
       "title": "CPI for all items increases 0.4% in October; shelter rises",
       "link": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
       "summary": "",
@@ -2131,6 +2059,78 @@
       "gold_bias": "neutral",
       "why_key": "inflation_neutral",
       "_translation_hash": "7fef741aac2905fa4409098c1ff216f28dca8a73df99fa4b092c6807717f5588"
+    },
+    {
+      "title": "CPI for all items increases 0.4% in August; gasoline rises",
+      "link": "https://www.bls.gov/news.release/archives/cpi_09112026.htm",
+      "summary": "",
+      "published_at": "2026-09-11T07:50:40.968-04:00",
+      "source": "bls_cpi",
+      "category": "inflation",
+      "impact": "high",
+      "gold_bias": "neutral",
+      "why_key": "inflation_neutral",
+      "_translation_hash": "16821baf0c127102bd383d0e61fff0c55916961de3535902f98a08a38ea62de5"
+    },
+    {
+      "title": "CPI for all items increases 0.1% in July; shelter rises",
+      "link": "https://www.bls.gov/news.release/archives/cpi_08122026.htm",
+      "summary": "",
+      "published_at": "2026-08-12T07:51:16.21-04:00",
+      "source": "bls_cpi",
+      "category": "inflation",
+      "impact": "high",
+      "gold_bias": "neutral",
+      "why_key": "inflation_neutral",
+      "_translation_hash": "d6b584203bb264bc2059d11979937dc1fd2e9dd0dd808175543d81d029af6502"
+    },
+    {
+      "title": "CPI for all items falls 0.4% in June; gasoline down",
+      "link": "https://www.bls.gov/news.release/archives/cpi_07142026.htm",
+      "summary": "",
+      "published_at": "2026-07-14T07:50:27.969-04:00",
+      "source": "bls_cpi",
+      "category": "inflation",
+      "impact": "high",
+      "gold_bias": "neutral",
+      "why_key": "inflation_neutral",
+      "_translation_hash": "08dca143e2e8c65c1767c4eeef1159cc40eaadd4ad1abce466eb3fd02fb6a679"
+    },
+    {
+      "title": "October job openings, hires, and total separations change little",
+      "link": "https://www.bls.gov/news.release/archives/jolts_12012026.htm",
+      "summary": "",
+      "published_at": "2026-12-01T09:20:31.487-05:00",
+      "source": "bls_jolts",
+      "category": "labor",
+      "impact": "medium",
+      "gold_bias": "neutral",
+      "why_key": "labor_neutral",
+      "_translation_hash": "6bdeffea4e8dd76181f6b41b99a995adaa9e67a7ab13feb220169a9c46203c31"
+    },
+    {
+      "title": "September job openings, hires, and total separations change little; quits increase",
+      "link": "https://www.bls.gov/news.release/archives/jolts_11032026.htm",
+      "summary": "",
+      "published_at": "2026-11-03T09:20:35.968-05:00",
+      "source": "bls_jolts",
+      "category": "labor",
+      "impact": "medium",
+      "gold_bias": "neutral",
+      "why_key": "labor_neutral",
+      "_translation_hash": "aba05dda7c4881b1e6a1543222947192fb6495eea12f35d6128c0ee08213d6d3"
+    },
+    {
+      "title": "August job openings and hires change little; total separations unchanged",
+      "link": "https://www.bls.gov/news.release/archives/jolts_09292026.htm",
+      "summary": "",
+      "published_at": "2026-09-29T09:20:32.09-04:00",
+      "source": "bls_jolts",
+      "category": "labor",
+      "impact": "medium",
+      "gold_bias": "neutral",
+      "why_key": "labor_neutral",
+      "_translation_hash": "ae4643776403e9edf0d3aa5d8e13271c518393a47f56aa095daf1f73b02a8e61"
     }
   ]
 }
