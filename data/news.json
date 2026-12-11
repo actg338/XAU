@@ -1,7 +1,83 @@
 {
-  "fetched_at": "2026-12-11T03:17:38.611418+00:00",
+  "fetched_at": "2026-12-11T19:52:51.858179+00:00",
   "total": 115,
   "items": [
+    {
+      "title": "Cook, Continuous Improvement in Financial Stability Analysis",
+      "link": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+      "summary": "Speech At the New York Association for Business Economics, New York, New York",
+      "published_at": "Fri, 11 Dec 2026 19:15:00 GMT",
+      "source": "fed_remarks",
+      "category": "other",
+      "impact": "low",
+      "gold_bias": "neutral",
+      "why_key": "other_neutral",
+      "_translation_hash": "b00983c75e5be10c84de4815f943967c4509f80b1487cb707826a273c63e5cc2",
+      "translations": {
+        "zh-CN": {
+          "title": "库克，《金融稳定分析的持续改进》",
+          "summary": "在纽约商业经济协会的演讲，纽约，纽约"
+        },
+        "ja": {
+          "title": "クック氏、財務安定性分析の継続的改善",
+          "summary": "ニューヨーク州ニューヨークのニューヨーク経営経済協会での講演"
+        },
+        "zh-TW": {
+          "title": "庫克，《金融穩定分析的持續改善》",
+          "summary": "在紐約商業經濟協會的演講，紐約，紐約"
+        },
+        "ko": {
+          "title": "Cook, 재무 안정성 분석의 지속적인 개선",
+          "summary": "뉴욕 비즈니스 경제 협회(New York Association for Business Economics)에서 연설(뉴욕, 뉴욕)"
+        },
+        "de": {
+          "title": "Cook, Kontinuierliche Verbesserung der Finanzstabilitätsanalyse",
+          "summary": "Rede bei der New York Association for Business Economics, New York, New York"
+        },
+        "fr": {
+          "title": "Cook, Amélioration continue de l'analyse de la stabilité financière",
+          "summary": "Discours à la New York Association for Business Economics, New York, New York"
+        }
+      }
+    },
+    {
+      "title": "Business Formation Statistics",
+      "link": "https://www.census.gov/econ/bfs/",
+      "summary": "Total U.S. Business Applications were 513,508 in November 2026, up 2.5% from October 2026. November 2026: +2.5° % Change October 2026 (r): -5.9° % Change",
+      "published_at": "Fri, 11 Dec 2026 10:00:00 -0500",
+      "source": "census",
+      "category": "other",
+      "impact": "low",
+      "gold_bias": "neutral",
+      "why_key": "other_neutral",
+      "_translation_hash": "e9909e0e41122be80ddf1cd15d32d0fdb1cd5bdcaea6d5b0a58f8a08018f5423",
+      "translations": {
+        "zh-CN": {
+          "title": "企业组建统计",
+          "summary": "2026 年 11 月美国商业申请总数为 513,508 件，较 2026 年 10 月增长 2.5%。 2026 年 11 月：+2.5° 变化百分比 2026 年 10 月 (r)：-5.9° 变化百分比"
+        },
+        "ja": {
+          "title": "企業形成統計",
+          "summary": "2026 年 11 月の米国ビジネスアプリケーションの合計は 513,508 件で、2026 年 10 月から 2.5% 増加しました。 2026 年 11 月: +2.5° % 変化 2026 年 10 月 (r): -5.9° % 変化"
+        },
+        "zh-TW": {
+          "title": "企業組成統計",
+          "summary": "2026 年 11 月美國商業申請總數為 513,508 件，較 2026 年 10 月增加 2.5%。 2026 年 11 月：+2.5° 變化百分比 2026 年 10 月 (r)：-5.9° 變化百分比"
+        },
+        "ko": {
+          "title": "사업형성통계",
+          "summary": "2026년 11월 미국의 총 비즈니스 신청 건수는 513,508건으로 2026년 10월보다 2.5% 증가했습니다. 2026년 11월: +2.5° % 변화 2026년 10월(r): -5.9° % 변화"
+        },
+        "de": {
+          "title": "Statistik der Unternehmensgründung",
+          "summary": "Die Gesamtzahl der Geschäftsanträge in den USA belief sich im November 2026 auf 513.508, ein Anstieg von 2,5 % gegenüber Oktober 2026. November 2026: +2,5° % Veränderung. Oktober 2026 (r): -5,9° % Veränderung"
+        },
+        "fr": {
+          "title": "Statistiques sur la création d'entreprises",
+          "summary": "Le nombre total d'applications commerciales aux États-Unis s'élevait à 513 508 en novembre 2026, en hausse de 2,5 % par rapport à octobre 2026. Novembre 2026 : +2,5° % de variation Octobre 2026 (r) : -5,9° % de variation"
+        }
+      }
+    },
     {
       "title": "Gas Prices Plunge as President Trump’s Energy Dominance Agenda Delivers Real Relief",
       "link": "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/",
@@ -83,7 +159,7 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "summary": "Federal Reserve issues FOMC statement",
       "published_at": "Wed, 9 Dec 2026 19:00:00 GMT",
-      "source": "fed_press",
+      "source": "fed_policy",
       "category": "monetary_policy",
       "impact": "high",
       "gold_bias": "neutral",
@@ -121,7 +197,7 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
       "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
       "published_at": "Wed, 9 Dec 2026 19:00:00 GMT",
-      "source": "fed_press",
+      "source": "fed_policy",
       "category": "monetary_policy",
       "impact": "high",
       "gold_bias": "neutral",
@@ -577,7 +653,7 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
       "summary": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
       "published_at": "Tue, 24 Nov 2026 19:00:00 GMT",
-      "source": "fed_press",
+      "source": "fed_policy",
       "category": "other",
       "impact": "low",
       "gold_bias": "neutral",
@@ -1143,44 +1219,6 @@
       }
     },
     {
-      "title": "Business Formation Statistics",
-      "link": "https://www.census.gov/econ/bfs/",
-      "summary": "Total U.S. Business Applications were 501,609 in October 2026, down 6.0% from September 2026. October 2026: -6.0° % Change September 2026 (r): +0.6° % Change",
-      "published_at": "Thu, 12 Nov 2026 10:00:00 -0500",
-      "source": "census",
-      "category": "other",
-      "impact": "low",
-      "gold_bias": "neutral",
-      "why_key": "other_neutral",
-      "_translation_hash": "3525a8bd8e3eaef1b1ad1a97261d4f08aa8e461bcabf607429eb54349f881eee",
-      "translations": {
-        "zh-CN": {
-          "title": "企业组建统计",
-          "summary": "2026 年 10 月美国商业申请总数为 501,609 份，比 2026 年 9 月下降 6.0%。 2026 年 10 月：-6.0° 变化百分比 2026 年 9 月 (r)：+0.6° 变化百分比"
-        },
-        "ja": {
-          "title": "企業形成統計",
-          "summary": "2026年10月の米国ビジネスアプリケーションの合計は501,609件で、2026年9月から6.0%減少しました。 2026年10月: -6.0° %変化 2026年9月(r): +0.6° %変化"
-        },
-        "ko": {
-          "title": "사업형성통계",
-          "summary": "2026년 10월 미국의 총 비즈니스 신청 건수는 501,609건으로 2026년 9월보다 6.0% 감소했습니다. 2026년 10월: -6.0° % 변화 2026년 9월(r): +0.6° % 변화"
-        },
-        "zh-TW": {
-          "title": "企業組成統計",
-          "summary": "2026 年 10 月美國商業申請總數為 501,609 份，較 2026 年 9 月下降 6.0%。 2026 年 10 月：-6.0° 變化百分比 2026 年 9 月 (r)：+0.6° 變化百分比"
-        },
-        "de": {
-          "title": "Statistik der Unternehmensgründung",
-          "summary": "Die Gesamtzahl der Geschäftsanträge in den USA betrug im Oktober 2026 501.609, ein Rückgang von 6,0 % gegenüber September 2026. Oktober 2026: -6,0° % Veränderung September 2026 (r): +0,6° % Veränderung"
-        },
-        "fr": {
-          "title": "Statistiques sur la création d'entreprises",
-          "summary": "Le nombre total d'applications commerciales aux États-Unis s'élevait à 501 609 en octobre 2026, en baisse de 6,0 % par rapport à septembre 2026. Octobre 2026 : -6,0° % de variation Septembre 2026 (d) : +0,6° % de variation"
-        }
-      }
-    },
-    {
       "title": "Bowman, The U.S. Economy and Considerations for Monetary Policy",
       "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261110a.htm",
       "summary": "Speech At the C. Peter McColough Series on International Economics Council on Foreign Relations, Washington, D.C.",
@@ -1261,7 +1299,7 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
       "summary": "Federal Reserve issues FOMC statement",
       "published_at": "Wed, 28 Oct 2026 18:00:00 GMT",
-      "source": "fed_press",
+      "source": "fed_policy",
       "category": "monetary_policy",
       "impact": "high",
       "gold_bias": "neutral",
@@ -1379,44 +1417,6 @@
         "fr": {
           "title": "Procès-verbaux des réunions du conseil d'administration des 17 août, 9 septembre et 16 septembre 2026",
           "summary": "Procès-verbaux des réunions du conseil d'administration des 17 août, 9 septembre et 16 septembre 2026"
-        }
-      }
-    },
-    {
-      "title": "Waller, The Signaling Value of the Summary of Economic Projections",
-      "link": "https://www.federalreserve.gov/newsevents/speech/waller20261008a.htm",
-      "summary": "Speech At the Istanbul Economic Forum, Central Bank of the Republic of Türkiye, Istanbul, Türkiye",
-      "published_at": "Thu, 8 Oct 2026 08:30:00 GMT",
-      "source": "fed_remarks",
-      "category": "other",
-      "impact": "low",
-      "gold_bias": "neutral",
-      "why_key": "other_neutral",
-      "_translation_hash": "f4f2f37f6d6e1a1f42ede10aadd01ea9a703c6f10d7076c703a3250fc2d10a62",
-      "translations": {
-        "zh-CN": {
-          "title": "沃勒，经济预测摘要的信号价值",
-          "summary": "在土耳其共和国中央银行伊斯坦布尔经济论坛上的演讲，土耳其伊斯坦布尔"
-        },
-        "ja": {
-          "title": "ウォーラー、経済予測の概要が示す価値",
-          "summary": "トゥルキエ共和国イスタンブール中央銀行イスタンブール経済フォーラムでのスピーチ"
-        },
-        "zh-TW": {
-          "title": "沃勒，经济预测摘要的信号价值",
-          "summary": "在土耳其共和國中央銀行伊斯坦堡經濟論壇上的演講，土耳其伊斯坦堡"
-        },
-        "ko": {
-          "title": "Waller, 경제 전망 요약의 신호 가치",
-          "summary": "터키 이스탄불 중앙은행, 이스탄불 경제 포럼에서 연설"
-        },
-        "de": {
-          "title": "Waller, Der Signalwert der Zusammenfassung der Wirtschaftsprognosen",
-          "summary": "Rede beim Istanbul Economic Forum, Zentralbank der Republik Türkiye, Istanbul, Türkiye"
-        },
-        "fr": {
-          "title": "Waller, La valeur signalétique du résumé des projections économiques",
-          "summary": "Discours au Forum économique d'Istanbul, Banque centrale de la République de Turquie, Istanbul, Turquie"
         }
       }
     },
@@ -2025,66 +2025,6 @@
       "_translation_hash": "3cf36b7f6c0604e7034eb43f333ae8feac6eac4367d5f6ca80f8a0db7ec3c7f4"
     },
     {
-      "title": "PPI for final demand increases 0.3% in October; goods advance 0.5%, services rise 0.2%",
-      "link": "https://www.bls.gov/news.release/archives/ppi_11132026.htm",
-      "summary": "",
-      "published_at": "2026-11-13T07:50:34.956-05:00",
-      "source": "bls_ppi",
-      "category": "inflation",
-      "impact": "medium",
-      "gold_bias": "neutral",
-      "why_key": "inflation_neutral",
-      "_translation_hash": "c2f9364567be754d6c8a9eeeb80e6f915f5c9d51e44de0250276f9b726366d2b"
-    },
-    {
-      "title": "PPI for final demand increases 1.3% in September; goods advance 2.6%, services rise 0.8%",
-      "link": "https://www.bls.gov/news.release/archives/ppi_10152026.htm",
-      "summary": "",
-      "published_at": "2026-10-15T07:50:51.146-04:00",
-      "source": "bls_ppi",
-      "category": "inflation",
-      "impact": "medium",
-      "gold_bias": "neutral",
-      "why_key": "inflation_neutral",
-      "_translation_hash": "8664b1562ed6090060f871b5acf8ca52f23a18c0161d2cf3015acbb3d55c6dad"
-    },
-    {
-      "title": "PPI for final demand moves up 0.4% in August; goods advance 1.1%, services rise 0.1%",
-      "link": "https://www.bls.gov/news.release/archives/ppi_09102026.htm",
-      "summary": "",
-      "published_at": "2026-09-10T07:50:35.512-04:00",
-      "source": "bls_ppi",
-      "category": "inflation",
-      "impact": "medium",
-      "gold_bias": "neutral",
-      "why_key": "inflation_neutral",
-      "_translation_hash": "6bc5d87af039c76681b4c1b8b1fe0aca39ecece9bec831c16c25e1b94ac302a2"
-    },
-    {
-      "title": "PPI for final demand unchanged in July; services advance 0.2%, goods fall 0.7%",
-      "link": "https://www.bls.gov/news.release/archives/ppi_08132026.htm",
-      "summary": "",
-      "published_at": "2026-08-13T07:50:26.955-04:00",
-      "source": "bls_ppi",
-      "category": "inflation",
-      "impact": "medium",
-      "gold_bias": "neutral",
-      "why_key": "inflation_neutral",
-      "_translation_hash": "e5eda0c1b186dad7cd3a3e09e191840fd831892d4ec1698f504a7eabfecfa319"
-    },
-    {
-      "title": "PPI for final demand declines 0.3% in June; goods fall 1.4%, services increase 0.2%",
-      "link": "https://www.bls.gov/news.release/archives/ppi_07152026.htm",
-      "summary": "",
-      "published_at": "2026-07-15T07:50:27.246-04:00",
-      "source": "bls_ppi",
-      "category": "inflation",
-      "impact": "medium",
-      "gold_bias": "neutral",
-      "why_key": "inflation_neutral",
-      "_translation_hash": "8b521b53e939cb5cf9469629e9332eead7c0c79a2a3b8318c6f437652287e1cb"
-    },
-    {
       "title": "Nov. payroll employment (-6,000) essentially unchanged; jobless rate (4.0%) changes little",
       "link": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
       "summary": "",
@@ -2131,6 +2071,66 @@
       "gold_bias": "neutral",
       "why_key": "labor_neutral",
       "_translation_hash": "49b1542c52b1f8034e8ab011771940c7a52f53795abb67536de62c040206f247"
+    },
+    {
+      "title": "Both payroll employment (-23,000) and unemployment rate (4.1%) change little in July",
+      "link": "https://www.bls.gov/news.release/archives/empsit_08072026.htm",
+      "summary": "",
+      "published_at": "2026-08-07T07:50:34.021-04:00",
+      "source": "bls_jobs",
+      "category": "labor",
+      "impact": "high",
+      "gold_bias": "neutral",
+      "why_key": "labor_neutral",
+      "_translation_hash": "2fea409a8f0ce6ef44be9fa047cb23023b83659a75711cfa6dc325a532e2e4c0"
+    },
+    {
+      "title": "Both payroll employment (+57,000) and unemployment rate (4.2%) change little in June",
+      "link": "https://www.bls.gov/news.release/archives/empsit_07022026.htm",
+      "summary": "",
+      "published_at": "2026-07-02T07:50:52.662-04:00",
+      "source": "bls_jobs",
+      "category": "labor",
+      "impact": "high",
+      "gold_bias": "neutral",
+      "why_key": "labor_neutral",
+      "_translation_hash": "eb18da463121b0d2c9cd94121ed8c59b235586218cc502f3c4f35ddf2611ec44"
+    },
+    {
+      "title": "PPI for final demand increases 0.3% in October; goods advance 0.5%, services rise 0.2%",
+      "link": "https://www.bls.gov/news.release/archives/ppi_11132026.htm",
+      "summary": "",
+      "published_at": "2026-11-13T07:50:34.956-05:00",
+      "source": "bls_ppi",
+      "category": "inflation",
+      "impact": "medium",
+      "gold_bias": "neutral",
+      "why_key": "inflation_neutral",
+      "_translation_hash": "c2f9364567be754d6c8a9eeeb80e6f915f5c9d51e44de0250276f9b726366d2b"
+    },
+    {
+      "title": "PPI for final demand increases 1.3% in September; goods advance 2.6%, services rise 0.8%",
+      "link": "https://www.bls.gov/news.release/archives/ppi_10152026.htm",
+      "summary": "",
+      "published_at": "2026-10-15T07:50:51.146-04:00",
+      "source": "bls_ppi",
+      "category": "inflation",
+      "impact": "medium",
+      "gold_bias": "neutral",
+      "why_key": "inflation_neutral",
+      "_translation_hash": "8664b1562ed6090060f871b5acf8ca52f23a18c0161d2cf3015acbb3d55c6dad"
+    },
+    {
+      "title": "PPI for final demand moves up 0.4% in August; goods advance 1.1%, services rise 0.1%",
+      "link": "https://www.bls.gov/news.release/archives/ppi_09102026.htm",
+      "summary": "",
+      "published_at": "2026-09-10T07:50:35.512-04:00",
+      "source": "bls_ppi",
+      "category": "inflation",
+      "impact": "medium",
+      "gold_bias": "neutral",
+      "why_key": "inflation_neutral",
+      "_translation_hash": "6bc5d87af039c76681b4c1b8b1fe0aca39ecece9bec831c16c25e1b94ac302a2"
     }
   ]
 }
