@@ -1,16 +1,23 @@
 {
-  "generated_at": "2026-12-10T10:00:15.996079+00:00",
+  "generated_at": "2026-12-11T03:17:41.558350+00:00",
   "direction": "bearish",
-  "label_key": "strong_bearish",
-  "confidence": 92,
-  "score": -49,
+  "label_key": "mild_bearish",
+  "confidence": 81,
+  "score": -34,
   "drivers": [
     "fedwatch",
-    "xau",
+    "xau"
+  ],
+  "counter_risks": [
     "dxy"
   ],
-  "counter_risks": [],
   "top_news": [
+    {
+      "title": "Gas Prices Plunge as President Trump’s Energy Dominance Agenda Delivers Real Relief",
+      "link": "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/",
+      "category": "inflation",
+      "bias": "neutral"
+    },
     {
       "title": "Federal Reserve issues FOMC statement",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
@@ -22,18 +29,12 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
       "category": "monetary_policy",
       "bias": "neutral"
-    },
-    {
-      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-      "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-      "category": "monetary_policy",
-      "bias": "neutral"
     }
   ],
   "next_event": {
-    "event_key": "cpi",
-    "title": "Consumer Price Index",
-    "starts_at": "2026-12-10T13:30:00+00:00",
+    "event_key": "ppi",
+    "title": "Producer Price Index",
+    "starts_at": "2026-12-15T13:30:00+00:00",
     "impact": "high",
     "source": "BLS",
     "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
