@@ -1,26 +1,26 @@
 {
   "market": "COMEX Gold Futures",
   "marketCode": "088691",
-  "reportDate": "2026-12-01",
-  "previousReportDate": "2026-11-24",
-  "publishedAt": "2026-12-11T19:52:47.810405+00:00",
-  "openInterest": 349733,
+  "reportDate": "2026-12-08",
+  "previousReportDate": "2026-12-01",
+  "publishedAt": "2026-12-12T10:23:50.077143+00:00",
+  "openInterest": 352525,
   "producer": {
-    "long": 12686,
-    "short": 13231,
-    "net": -545
+    "long": 12946,
+    "short": 12425,
+    "net": 521
   },
   "swapDealer": {
-    "long": 25156,
-    "short": 196201,
-    "net": -171045
+    "long": 23887,
+    "short": 205671,
+    "net": -181784
   },
   "managedMoney": {
-    "long": 120824,
-    "short": 28530,
-    "net": 92294
+    "long": 124338,
+    "short": 25487,
+    "net": 98851
   },
-  "managedMoneyWeeklyChange": -9117,
+  "managedMoneyWeeklyChange": 6557,
   "source": "https://www.cftc.gov/files/dea/history/fut_disagg_txt_2026.zip",
   "frequency": "weekly"
 }
