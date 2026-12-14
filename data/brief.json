@@ -1,17 +1,15 @@
 {
-  "generated_at": "2026-12-13T16:00:43.248725+00:00",
-  "direction": "neutral",
-  "label_key": "balanced",
-  "confidence": 75,
-  "score": -5,
+  "generated_at": "2026-12-14T06:20:02.080505+00:00",
+  "direction": "bearish",
+  "label_key": "strong_bearish",
+  "confidence": 89,
+  "score": -35,
   "drivers": [
-    "warsh"
-  ],
-  "counter_risks": [
     "fedwatch",
     "xau",
     "dxy"
   ],
+  "counter_risks": [],
   "top_news": [
     {
       "title": "Gas Prices Plunge as President Trump’s Energy Dominance Agenda Delivers Real Relief",
