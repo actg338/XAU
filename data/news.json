@@ -1,7 +1,31 @@
 {
-  "fetched_at": "2026-12-15T02:20:40.256676+00:00",
-  "total": 115,
+  "fetched_at": "2026-12-15T21:55:04.983999+00:00",
+  "total": 116,
   "items": [
+    {
+      "title": "Through Strong Leadership, President Trump Delivers American Energy Dominance and Unleashes American Innovation",
+      "link": "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/",
+      "summary": "President Donald J. Trump’s energy dominance policies are strengthening Americans and powering the Golden Age of Innovation. Today, the United States is the world’s leading supplier to energy, the largest producer and exporter of oil and natural gas, and is driving technological breakthroughs and scientific discovery that deliver real results for the American people. Through […] The post Through Strong Leadership, President Trump Delivers American Energy Dominance and Unleashes American Innovati",
+      "published_at": "Tue, 15 Dec 2026 17:58:10 +0000",
+      "source": "white_house",
+      "category": "trade",
+      "impact": "medium",
+      "gold_bias": "neutral",
+      "why_key": "trade_neutral",
+      "_translation_hash": "8dcb1784d90f40a33f744b3ab510bb96cb9a6d39fceb4289d94e8721fa3575dd"
+    },
+    {
+      "title": "Bowman, Introductory Remarks",
+      "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
+      "summary": "Speech At the Financial Stability Board Virtual Outreach Event on the Consultation Report for Regulatory and Supervisory Modernisation (via pre-recorded video)",
+      "published_at": "Tue, 15 Dec 2026 12:00:00 GMT",
+      "source": "fed_remarks",
+      "category": "other",
+      "impact": "low",
+      "gold_bias": "neutral",
+      "why_key": "other_neutral",
+      "_translation_hash": "d80da89bf6c65fb8828f6d7f1f6d3f3be83b53d98f6b8081142a38aabfe7aef5"
+    },
     {
       "title": "Bowman, Supervision and Regulation",
       "link": "https://www.federalreserve.gov/newsevents/testimony/bowman20261215a.htm",
@@ -1295,44 +1319,6 @@
       }
     },
     {
-      "title": "Waller, The Economic Outlook and Some Thoughts on Labor Market Dynamism",
-      "link": "https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm",
-      "summary": "Speech At the Bank of England Watchers Conference King’s Business School and Money, Macro and Finance Society, London, United Kingdom",
-      "published_at": "Tue, 10 Nov 2026 09:00:00 GMT",
-      "source": "fed_remarks",
-      "category": "labor",
-      "impact": "medium",
-      "gold_bias": "neutral",
-      "why_key": "labor_neutral",
-      "_translation_hash": "0144fe38b195de012cd930d48b2836db74a5c9478ea5426d19756f5f65a96f0e",
-      "translations": {
-        "ja": {
-          "title": "ウォーラー、経済見通しと労働市場のダイナミズムに関する考察",
-          "summary": "英国、ロンドンのキングス・ビジネス・スクールとマネー・マクロ・金融協会でのイングランド銀行ウォッチャー会議での講演"
-        },
-        "zh-CN": {
-          "title": "沃勒，经济展望和对劳动力市场动态的一些思考",
-          "summary": "在英国伦敦国王商学院和货币、宏观与金融学会英格兰银行观察者会议上的演讲"
-        },
-        "de": {
-          "title": "Waller, The Economic Outlook und einige Gedanken zur Arbeitsmarktdynamik",
-          "summary": "Rede auf der Bank of England Watchers Conference der King’s Business School und der Money, Macro and Finance Society, London, Vereinigtes Königreich"
-        },
-        "zh-TW": {
-          "title": "沃勒，經濟展望與對勞動市場動態的一些思考",
-          "summary": "在英國倫敦國王商學院和貨幣、宏觀與金融學會英格蘭銀行觀察者會議上的演講"
-        },
-        "ko": {
-          "title": "Waller, 경제 전망과 노동 시장 역동성에 대한 몇 가지 생각",
-          "summary": "영국 런던에서 열린 영국 은행 감시자 회의(Bank of England Watchers Conference)에서 연설"
-        },
-        "fr": {
-          "title": "Waller, Les perspectives économiques et quelques réflexions sur le dynamisme du marché du travail",
-          "summary": "Discours prononcé à la conférence des observateurs de la Banque d'Angleterre, King's Business School et Money, Macro and Finance Society, Londres, Royaume-Uni"
-        }
-      }
-    },
-    {
       "title": "Federal Reserve issues FOMC statement",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
       "summary": "Federal Reserve issues FOMC statement",
@@ -1977,18 +1963,6 @@
       "_translation_hash": "63d8b506d315ba3e4560544a9b60766982b6b421608f7d27e444c26cd9db126c"
     },
     {
-      "title": "PPI for final demand advances 0.2% in November; goods rise 0.9%, services unchanged",
-      "link": "https://www.bls.gov/news.release/archives/ppi_01142026.htm",
-      "summary": "",
-      "published_at": "2026-01-14T08:30:00-05:00",
-      "source": "bls_ppi",
-      "category": "inflation",
-      "impact": "medium",
-      "gold_bias": "neutral",
-      "why_key": "inflation_neutral",
-      "_translation_hash": "690c98f9bb74cebb41bfb0324947380de6ad560c826927d9e3bc12c373518155"
-    },
-    {
       "title": "CPI for all items rises 0.3% in December; shelter and food up",
       "link": "https://www.bls.gov/news.release/archives/cpi_01132026.htm",
       "summary": "",
@@ -2025,76 +1999,88 @@
       "_translation_hash": "3cf36b7f6c0604e7034eb43f333ae8feac6eac4367d5f6ca80f8a0db7ec3c7f4"
     },
     {
-      "title": "Nov. payroll employment (-6,000) essentially unchanged; jobless rate (4.0%) changes little",
-      "link": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "title": "October job openings, hires, and total separations change little",
+      "link": "https://www.bls.gov/news.release/archives/jolts_12012026.htm",
       "summary": "",
-      "published_at": "2026-12-04T07:57:35.779-05:00",
-      "source": "bls_jobs",
+      "published_at": "2026-12-01T09:20:31.487-05:00",
+      "source": "bls_jolts",
       "category": "labor",
-      "impact": "high",
+      "impact": "medium",
       "gold_bias": "neutral",
       "why_key": "labor_neutral",
-      "_translation_hash": "4a3da93352f83d811b2993a3af2136111d0479075505d6611d8fb5ada0376b7d"
+      "_translation_hash": "6bdeffea4e8dd76181f6b41b99a995adaa9e67a7ab13feb220169a9c46203c31"
     },
     {
-      "title": "Payroll employment rises by 165,000 in October; unemployment rate changes little at 4.1%",
-      "link": "https://www.bls.gov/news.release/archives/empsit_11062026.htm",
+      "title": "September job openings, hires, and total separations change little; quits increase",
+      "link": "https://www.bls.gov/news.release/archives/jolts_11032026.htm",
       "summary": "",
-      "published_at": "2026-11-06T07:50:31.965-05:00",
-      "source": "bls_jobs",
+      "published_at": "2026-11-03T09:20:35.968-05:00",
+      "source": "bls_jolts",
       "category": "labor",
-      "impact": "high",
+      "impact": "medium",
       "gold_bias": "neutral",
       "why_key": "labor_neutral",
-      "_translation_hash": "9722cb61a6a73107b6fd1b55cc7889fc86dc058c01b76886a580981bdfb03fb7"
+      "_translation_hash": "aba05dda7c4881b1e6a1543222947192fb6495eea12f35d6128c0ee08213d6d3"
     },
     {
-      "title": "Both payroll employment (+29,000) and unemployment rate (4.2%) change little in September",
-      "link": "https://www.bls.gov/news.release/archives/empsit_10022026.htm",
+      "title": "August job openings and hires change little; total separations unchanged",
+      "link": "https://www.bls.gov/news.release/archives/jolts_09292026.htm",
       "summary": "",
-      "published_at": "2026-10-02T07:51:08.289-04:00",
-      "source": "bls_jobs",
+      "published_at": "2026-09-29T09:20:32.09-04:00",
+      "source": "bls_jolts",
       "category": "labor",
-      "impact": "high",
+      "impact": "medium",
       "gold_bias": "neutral",
       "why_key": "labor_neutral",
-      "_translation_hash": "96841db93c0b04c1b65eabfa6b25531e2ea9b14f1619ecf8beef34b102ef9ef5"
+      "_translation_hash": "ae4643776403e9edf0d3aa5d8e13271c518393a47f56aa095daf1f73b02a8e61"
     },
     {
-      "title": "Payroll employment increases by 162,000 in August; unemployment rate unchanged at 4.1%",
-      "link": "https://www.bls.gov/news.release/archives/empsit_09042026.htm",
+      "title": "Job openings, hires, and total separations change little in July",
+      "link": "https://www.bls.gov/news.release/archives/jolts_09012026.htm",
       "summary": "",
-      "published_at": "2026-09-04T07:51:08.695-04:00",
-      "source": "bls_jobs",
+      "published_at": "2026-09-01T09:20:29.31-04:00",
+      "source": "bls_jolts",
       "category": "labor",
-      "impact": "high",
+      "impact": "medium",
       "gold_bias": "neutral",
       "why_key": "labor_neutral",
-      "_translation_hash": "49b1542c52b1f8034e8ab011771940c7a52f53795abb67536de62c040206f247"
+      "_translation_hash": "500db7192b8fd428df83835fd500eb408147dab1fb52d83ef80ada6036db7c8d"
     },
     {
-      "title": "Both payroll employment (-23,000) and unemployment rate (4.1%) change little in July",
-      "link": "https://www.bls.gov/news.release/archives/empsit_08072026.htm",
+      "title": "Job openings and total separations change little in June; hires unchanged",
+      "link": "https://www.bls.gov/news.release/archives/jolts_08042026.htm",
       "summary": "",
-      "published_at": "2026-08-07T07:50:34.021-04:00",
-      "source": "bls_jobs",
+      "published_at": "2026-08-04T09:20:33.927-04:00",
+      "source": "bls_jolts",
       "category": "labor",
-      "impact": "high",
+      "impact": "medium",
       "gold_bias": "neutral",
       "why_key": "labor_neutral",
-      "_translation_hash": "2fea409a8f0ce6ef44be9fa047cb23023b83659a75711cfa6dc325a532e2e4c0"
+      "_translation_hash": "d00227b7be6a763bee3585cc6fca221db01a2f026811abb73476769f1264a94c"
     },
     {
-      "title": "Both payroll employment (+57,000) and unemployment rate (4.2%) change little in June",
-      "link": "https://www.bls.gov/news.release/archives/empsit_07022026.htm",
+      "title": "May job openings and hires unchanged; total separations change little",
+      "link": "https://www.bls.gov/news.release/archives/jolts_06302026.htm",
       "summary": "",
-      "published_at": "2026-07-02T07:50:52.662-04:00",
-      "source": "bls_jobs",
+      "published_at": "2026-06-30T09:21:39.266-04:00",
+      "source": "bls_jolts",
       "category": "labor",
-      "impact": "high",
+      "impact": "medium",
       "gold_bias": "neutral",
       "why_key": "labor_neutral",
-      "_translation_hash": "eb18da463121b0d2c9cd94121ed8c59b235586218cc502f3c4f35ddf2611ec44"
+      "_translation_hash": "7a5a157e46c0204cefb3020fa6a243ca7884265b56f9868c8d208129d202f7fb"
+    },
+    {
+      "title": "PPI for final demand decreases 0.1% in November; goods decline 1.4%; services rise 0.5%",
+      "link": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
+      "summary": "",
+      "published_at": "2026-12-15T07:50:26.859-05:00",
+      "source": "bls_ppi",
+      "category": "inflation",
+      "impact": "medium",
+      "gold_bias": "neutral",
+      "why_key": "inflation_neutral",
+      "_translation_hash": "5ad5d4c2c54622281968c5fcecdfb73dbed82b736a79c576a953a07223167b1d"
     },
     {
       "title": "PPI for final demand increases 0.3% in October; goods advance 0.5%, services rise 0.2%",
@@ -2119,18 +2105,6 @@
       "gold_bias": "neutral",
       "why_key": "inflation_neutral",
       "_translation_hash": "8664b1562ed6090060f871b5acf8ca52f23a18c0161d2cf3015acbb3d55c6dad"
-    },
-    {
-      "title": "PPI for final demand moves up 0.4% in August; goods advance 1.1%, services rise 0.1%",
-      "link": "https://www.bls.gov/news.release/archives/ppi_09102026.htm",
-      "summary": "",
-      "published_at": "2026-09-10T07:50:35.512-04:00",
-      "source": "bls_ppi",
-      "category": "inflation",
-      "impact": "medium",
-      "gold_bias": "neutral",
-      "why_key": "inflation_neutral",
-      "_translation_hash": "6bc5d87af039c76681b4c1b8b1fe0aca39ecece9bec831c16c25e1b94ac302a2"
     }
   ]
 }

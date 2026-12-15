@@ -1,15 +1,16 @@
 {
-  "generated_at": "2026-12-15T02:20:43.879349+00:00",
-  "direction": "bearish",
-  "label_key": "mild_bearish",
-  "confidence": 79,
-  "score": -23,
+  "generated_at": "2026-12-15T21:55:13.820021+00:00",
+  "direction": "neutral",
+  "label_key": "balanced",
+  "confidence": 76,
+  "score": -9,
   "drivers": [
-    "fedwatch",
-    "dxy"
+    "warsh"
   ],
   "counter_risks": [
-    "xau"
+    "fedwatch",
+    "xau",
+    "dxy"
   ],
   "top_news": [
     {
@@ -32,10 +33,10 @@
     }
   ],
   "next_event": {
-    "event_key": "ppi",
-    "title": "Producer Price Index",
-    "starts_at": "2026-12-15T13:30:00+00:00",
-    "impact": "high",
+    "event_key": "bls_release",
+    "title": "Census of Fatal Occupational Injuries",
+    "starts_at": "2026-12-16T15:00:00+00:00",
+    "impact": "medium",
     "source": "BLS",
     "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
   }
