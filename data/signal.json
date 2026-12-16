@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "score": -9,
-  "direction": "neutral",
-  "label_key": "balanced",
-  "signal": "balanced",
+  "score": -46,
+  "direction": "bearish",
+  "label_key": "strong_bearish",
+  "signal": "strong_bearish",
   "action": "wait_for_confirmation",
-  "confidence": 76,
+  "confidence": 91,
   "components": [
     {
       "key": "warsh",
@@ -13,41 +13,39 @@
       "direction": "neutral",
       "value": "NEUTRAL",
       "reason_key": "warsh_neutral",
-      "updated_at": "2026-12-15T21:55:03.456827+00:00"
+      "updated_at": "2026-12-16T09:43:14.846330+00:00"
     },
     {
       "key": "fedwatch",
-      "score": -24,
+      "score": -25,
       "direction": "bearish",
-      "value": "cut 0.0% / hike 80.4%",
+      "value": "cut 0.0% / hike 82.7%",
       "reason_key": "fedwatch_path",
-      "updated_at": "2026-12-15T21:55:04.403650+00:00"
+      "updated_at": "2026-12-16T09:43:15.957936+00:00"
     },
     {
       "key": "xau",
-      "score": 13,
-      "direction": "bullish",
-      "value": "+1.07%",
+      "score": -14,
+      "direction": "bearish",
+      "value": "-1.18%",
       "reason_key": "xau_momentum",
-      "updated_at": "2026-12-15T21:55:02.417048+00:00"
+      "updated_at": "2026-12-16T09:43:13.510662+00:00"
     },
     {
       "key": "dxy",
-      "score": 2,
-      "direction": "bullish",
-      "value": "-0.10%",
+      "score": -7,
+      "direction": "bearish",
+      "value": "+0.38%",
       "reason_key": "dxy_momentum",
-      "updated_at": "2026-12-15T21:55:02.582696+00:00"
+      "updated_at": "2026-12-16T09:43:13.701149+00:00"
     }
   ],
   "supporting": [
-    "warsh"
-  ],
-  "opposing": [
     "fedwatch",
     "xau",
     "dxy"
   ],
+  "opposing": [],
   "reason": "warsh_neutral · fedwatch_path · xau_momentum · dxy_momentum",
   "reasons": [
     "warsh_neutral",
@@ -55,5 +53,5 @@
     "xau_momentum",
     "dxy_momentum"
   ],
-  "generated_at": "2026-12-15T21:55:13.575493+00:00"
+  "generated_at": "2026-12-16T09:43:19.629022+00:00"
 }
