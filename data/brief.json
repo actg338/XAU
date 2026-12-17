@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T01:06:12.508575+00:00",
+  "generated_at": "2026-12-17T07:12:44.282194+00:00",
   "direction": "bearish",
   "label_key": "mild_bearish",
-  "confidence": 78,
-  "score": -20,
+  "confidence": 77,
+  "score": -16,
   "drivers": [
     "fedwatch"
   ],
@@ -13,12 +13,6 @@
   ],
   "top_news": [
     {
-      "title": "Gas Prices Plunge as President Trump’s Energy Dominance Agenda Delivers Real Relief",
-      "link": "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/",
-      "category": "inflation",
-      "bias": "neutral"
-    },
-    {
       "title": "Federal Reserve issues FOMC statement",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "category": "monetary_policy",
@@ -27,6 +21,12 @@
     {
       "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "category": "monetary_policy",
+      "bias": "neutral"
+    },
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
       "category": "monetary_policy",
       "bias": "neutral"
     }
