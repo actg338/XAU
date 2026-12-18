@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T07:46:41.529606+00:00",
+  "generated_at": "2026-12-18T14:27:32.302877+00:00",
   "direction": "bearish",
   "label_key": "strong_bearish",
-  "confidence": 89,
-  "score": -36,
+  "confidence": 92,
+  "score": -50,
   "drivers": [
     "fedwatch",
     "xau",
@@ -11,6 +11,12 @@
   ],
   "counter_risks": [],
   "top_news": [
+    {
+      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+      "category": "monetary_policy",
+      "bias": "neutral"
+    },
     {
       "title": "Federal Reserve issues FOMC statement",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
@@ -20,12 +26,6 @@
     {
       "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-      "category": "monetary_policy",
-      "bias": "neutral"
-    },
-    {
-      "title": "Federal Reserve issues FOMC statement",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
       "category": "monetary_policy",
       "bias": "neutral"
     }
