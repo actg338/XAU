@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T14:27:32.302877+00:00",
+  "generated_at": "2026-12-18T19:12:06.403749+00:00",
   "direction": "bearish",
   "label_key": "strong_bearish",
-  "confidence": 92,
-  "score": -50,
+  "confidence": 91,
+  "score": -43,
   "drivers": [
     "fedwatch",
     "xau",
@@ -32,8 +32,8 @@
   ],
   "next_event": {
     "event_key": "bls_release",
-    "title": "Work Experience of the Population (Annual)",
-    "starts_at": "2026-12-18T15:00:00+00:00",
+    "title": "Metropolitan Area Employment and Unemployment (Monthly)",
+    "starts_at": "2026-12-30T15:00:00+00:00",
     "impact": "medium",
     "source": "BLS",
     "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
