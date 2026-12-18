@@ -1,16 +1,15 @@
 {
-  "generated_at": "2026-12-18T01:53:51.561043+00:00",
+  "generated_at": "2026-12-18T07:46:41.529606+00:00",
   "direction": "bearish",
-  "label_key": "mild_bearish",
-  "confidence": 78,
-  "score": -20,
+  "label_key": "strong_bearish",
+  "confidence": 89,
+  "score": -36,
   "drivers": [
-    "fedwatch"
-  ],
-  "counter_risks": [
+    "fedwatch",
     "xau",
     "dxy"
   ],
+  "counter_risks": [],
   "top_news": [
     {
       "title": "Federal Reserve issues FOMC statement",
