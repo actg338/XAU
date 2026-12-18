@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T22:52:12.384739+00:00",
+  "fetched_at": "2026-12-18T01:53:51.189316+00:00",
   "total": 121,
   "items": [
     {
@@ -2241,52 +2241,52 @@
       "_translation_hash": "3cf36b7f6c0604e7034eb43f333ae8feac6eac4367d5f6ca80f8a0db7ec3c7f4"
     },
     {
-      "title": "CPI for all items decreases 0.1% in November; gasoline falls",
-      "link": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "title": "PPI for final demand decreases 0.1% in November; goods decline 1.4%; services rise 0.5%",
+      "link": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
       "summary": "",
-      "published_at": "2026-12-10T08:00:44.161-05:00",
-      "source": "bls_cpi",
+      "published_at": "2026-12-15T07:50:26.859-05:00",
+      "source": "bls_ppi",
       "category": "inflation",
-      "impact": "high",
+      "impact": "medium",
       "gold_bias": "neutral",
       "why_key": "inflation_neutral",
-      "_translation_hash": "2e9f83bf6b2fc1d5d9fcf6bb72d877358f003b57760184f04cb280f100588331"
+      "_translation_hash": "5ad5d4c2c54622281968c5fcecdfb73dbed82b736a79c576a953a07223167b1d"
     },
     {
-      "title": "CPI for all items increases 0.4% in October; shelter rises",
-      "link": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
+      "title": "PPI for final demand increases 0.3% in October; goods advance 0.5%, services rise 0.2%",
+      "link": "https://www.bls.gov/news.release/archives/ppi_11132026.htm",
       "summary": "",
-      "published_at": "2026-11-10T07:55:47.272-05:00",
-      "source": "bls_cpi",
+      "published_at": "2026-11-13T07:50:34.956-05:00",
+      "source": "bls_ppi",
       "category": "inflation",
-      "impact": "high",
+      "impact": "medium",
       "gold_bias": "neutral",
       "why_key": "inflation_neutral",
-      "_translation_hash": "d4e1f4bd825e1b0ab0b3497f79b688eab249440fc5dec9e8a5eb0c7e6c81a3b9"
+      "_translation_hash": "c2f9364567be754d6c8a9eeeb80e6f915f5c9d51e44de0250276f9b726366d2b"
     },
     {
-      "title": "CPI for all items increases 0.6% in September; gasoline rises",
-      "link": "https://www.bls.gov/news.release/archives/cpi_10142026.htm",
+      "title": "PPI for final demand increases 1.3% in September; goods advance 2.6%, services rise 0.8%",
+      "link": "https://www.bls.gov/news.release/archives/ppi_10152026.htm",
       "summary": "",
-      "published_at": "2026-10-14T07:50:31.2-04:00",
-      "source": "bls_cpi",
+      "published_at": "2026-10-15T07:50:51.146-04:00",
+      "source": "bls_ppi",
       "category": "inflation",
-      "impact": "high",
+      "impact": "medium",
       "gold_bias": "neutral",
       "why_key": "inflation_neutral",
-      "_translation_hash": "7fef741aac2905fa4409098c1ff216f28dca8a73df99fa4b092c6807717f5588"
+      "_translation_hash": "8664b1562ed6090060f871b5acf8ca52f23a18c0161d2cf3015acbb3d55c6dad"
     },
     {
-      "title": "CPI for all items increases 0.4% in August; gasoline rises",
-      "link": "https://www.bls.gov/news.release/archives/cpi_09112026.htm",
+      "title": "PPI for final demand moves up 0.4% in August; goods advance 1.1%, services rise 0.1%",
+      "link": "https://www.bls.gov/news.release/archives/ppi_09102026.htm",
       "summary": "",
-      "published_at": "2026-09-11T07:50:40.968-04:00",
-      "source": "bls_cpi",
+      "published_at": "2026-09-10T07:50:35.512-04:00",
+      "source": "bls_ppi",
       "category": "inflation",
-      "impact": "high",
+      "impact": "medium",
       "gold_bias": "neutral",
       "why_key": "inflation_neutral",
-      "_translation_hash": "16821baf0c127102bd383d0e61fff0c55916961de3535902f98a08a38ea62de5"
+      "_translation_hash": "6bc5d87af039c76681b4c1b8b1fe0aca39ecece9bec831c16c25e1b94ac302a2"
     }
   ]
 }
