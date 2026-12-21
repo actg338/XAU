@@ -1,7 +1,19 @@
 {
-  "fetched_at": "2026-12-21T07:23:20.287668+00:00",
-  "total": 123,
+  "fetched_at": "2026-12-21T17:02:27.716606+00:00",
+  "total": 124,
   "items": [
+    {
+      "title": "Philip R. Lane: The December 2026 monetary policy decision",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+      "summary": "",
+      "published_at": "Mon, 21 Dec 2026 01:00:00 +0100",
+      "source": "ecb",
+      "category": "monetary_policy",
+      "impact": "medium",
+      "gold_bias": "neutral",
+      "why_key": "monetary_policy_neutral",
+      "_translation_hash": "e9355f0228e5dace0a42cafdeace814f807f489dea2519becbba991d0448fce7"
+    },
     {
       "title": "America First at Work – President Trump Fortified American Energy Dominance and Revived American Manufacturing with U.S.-Korea Deals",
       "link": "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals/",
@@ -2317,28 +2329,16 @@
       "_translation_hash": "3cf36b7f6c0604e7034eb43f333ae8feac6eac4367d5f6ca80f8a0db7ec3c7f4"
     },
     {
-      "title": "PPI for final demand decreases 0.1% in November; goods decline 1.4%; services rise 0.5%",
-      "link": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
+      "title": "October job openings, hires, and total separations change little",
+      "link": "https://www.bls.gov/news.release/archives/jolts_12012026.htm",
       "summary": "",
-      "published_at": "2026-12-15T07:50:26.859-05:00",
-      "source": "bls_ppi",
-      "category": "inflation",
+      "published_at": "2026-12-01T09:20:31.487-05:00",
+      "source": "bls_jolts",
+      "category": "labor",
       "impact": "medium",
       "gold_bias": "neutral",
-      "why_key": "inflation_neutral",
-      "_translation_hash": "5ad5d4c2c54622281968c5fcecdfb73dbed82b736a79c576a953a07223167b1d"
-    },
-    {
-      "title": "PPI for final demand increases 0.3% in October; goods advance 0.5%, services rise 0.2%",
-      "link": "https://www.bls.gov/news.release/archives/ppi_11132026.htm",
-      "summary": "",
-      "published_at": "2026-11-13T07:50:34.956-05:00",
-      "source": "bls_ppi",
-      "category": "inflation",
-      "impact": "medium",
-      "gold_bias": "neutral",
-      "why_key": "inflation_neutral",
-      "_translation_hash": "c2f9364567be754d6c8a9eeeb80e6f915f5c9d51e44de0250276f9b726366d2b"
+      "why_key": "labor_neutral",
+      "_translation_hash": "6bdeffea4e8dd76181f6b41b99a995adaa9e67a7ab13feb220169a9c46203c31"
     }
   ]
 }
