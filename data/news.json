@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T01:16:21.906301+00:00",
+  "fetched_at": "2026-12-21T07:23:20.287668+00:00",
   "total": 123,
   "items": [
     {
@@ -805,7 +805,7 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "summary": "Federal Reserve issues FOMC statement",
       "published_at": "Wed, 9 Dec 2026 19:00:00 GMT",
-      "source": "fed_press",
+      "source": "fed_policy",
       "category": "monetary_policy",
       "impact": "high",
       "gold_bias": "neutral",
@@ -843,7 +843,7 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
       "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
       "published_at": "Wed, 9 Dec 2026 19:00:00 GMT",
-      "source": "fed_press",
+      "source": "fed_policy",
       "category": "monetary_policy",
       "impact": "high",
       "gold_bias": "neutral",
@@ -1223,7 +1223,7 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
       "summary": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
       "published_at": "Tue, 24 Nov 2026 19:00:00 GMT",
-      "source": "fed_press",
+      "source": "fed_policy",
       "category": "other",
       "impact": "low",
       "gold_bias": "neutral",
@@ -2317,28 +2317,28 @@
       "_translation_hash": "3cf36b7f6c0604e7034eb43f333ae8feac6eac4367d5f6ca80f8a0db7ec3c7f4"
     },
     {
-      "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
-      "link": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
-      "summary": "Real personal consumption expenditures (PCE) by state increased in 47 states and the District of Columbia in 2025, with the percent change ranging from 5.6 percent in Florida to –0.1 percent in Nebraska and Utah and remained unchanged in South Dakota. Real PCE for the nation increased 2.6 percent in 2025. Real personal income increased in 47 states and the District of Columbia in 2025, with the percent change in real personal income ranging from 5.7 percent in West Virginia to –0.6 percent in Io",
-      "published_at": "Thu, 10 Dec 2026 08:30:00 EST",
-      "source": "bea",
-      "category": "growth",
-      "impact": "high",
-      "gold_bias": "neutral",
-      "why_key": "growth_neutral",
-      "_translation_hash": "143ee9697f4dad4274f57afc5791244d65a7afcd94225170a36204735f8d9e31"
-    },
-    {
-      "title": "U.S. International Trade in Goods and Services, October 2026",
-      "link": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
-      "summary": "The U.S. goods and services trade deficit increased in October 2026 according to the U.S. Bureau of Economic Analysis and the U.S. Census Bureau. The deficit increased from $104.5 billion in September (revised) to $120.3 billion in October, as imports increased more than exports. The goods deficit increased $14.6 billion in October to $150.3 billion. The services surplus decreased $1.2 billion in October to $30.0 billion.",
-      "published_at": "Tue, 08 Dec 2026 08:30:00 EST",
-      "source": "bea",
-      "category": "trade",
+      "title": "PPI for final demand decreases 0.1% in November; goods decline 1.4%; services rise 0.5%",
+      "link": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
+      "summary": "",
+      "published_at": "2026-12-15T07:50:26.859-05:00",
+      "source": "bls_ppi",
+      "category": "inflation",
       "impact": "medium",
       "gold_bias": "neutral",
-      "why_key": "trade_neutral",
-      "_translation_hash": "01032bbca0a6933ba6f0973e79d593be2800831ab0855b6496154c5acbf61b6f"
+      "why_key": "inflation_neutral",
+      "_translation_hash": "5ad5d4c2c54622281968c5fcecdfb73dbed82b736a79c576a953a07223167b1d"
+    },
+    {
+      "title": "PPI for final demand increases 0.3% in October; goods advance 0.5%, services rise 0.2%",
+      "link": "https://www.bls.gov/news.release/archives/ppi_11132026.htm",
+      "summary": "",
+      "published_at": "2026-11-13T07:50:34.956-05:00",
+      "source": "bls_ppi",
+      "category": "inflation",
+      "impact": "medium",
+      "gold_bias": "neutral",
+      "why_key": "inflation_neutral",
+      "_translation_hash": "c2f9364567be754d6c8a9eeeb80e6f915f5c9d51e44de0250276f9b726366d2b"
     }
   ]
 }
