@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T17:02:27.716606+00:00",
+  "fetched_at": "2026-12-21T23:31:00.926000+00:00",
   "total": 124,
   "items": [
     {
@@ -2329,16 +2329,16 @@
       "_translation_hash": "3cf36b7f6c0604e7034eb43f333ae8feac6eac4367d5f6ca80f8a0db7ec3c7f4"
     },
     {
-      "title": "October job openings, hires, and total separations change little",
-      "link": "https://www.bls.gov/news.release/archives/jolts_12012026.htm",
+      "title": "CPI for all items decreases 0.1% in November; gasoline falls",
+      "link": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
       "summary": "",
-      "published_at": "2026-12-01T09:20:31.487-05:00",
-      "source": "bls_jolts",
-      "category": "labor",
-      "impact": "medium",
+      "published_at": "2026-12-10T08:00:44.161-05:00",
+      "source": "bls_cpi",
+      "category": "inflation",
+      "impact": "high",
       "gold_bias": "neutral",
-      "why_key": "labor_neutral",
-      "_translation_hash": "6bdeffea4e8dd76181f6b41b99a995adaa9e67a7ab13feb220169a9c46203c31"
+      "why_key": "inflation_neutral",
+      "_translation_hash": "2e9f83bf6b2fc1d5d9fcf6bb72d877358f003b57760184f04cb280f100588331"
     }
   ]
 }
