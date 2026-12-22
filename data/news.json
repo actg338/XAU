@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T18:13:37.774070+00:00",
+  "fetched_at": "2026-12-22T23:15:46.971466+00:00",
   "total": 124,
   "items": [
     {
@@ -2355,16 +2355,16 @@
       "_translation_hash": "3cf36b7f6c0604e7034eb43f333ae8feac6eac4367d5f6ca80f8a0db7ec3c7f4"
     },
     {
-      "title": "October job openings, hires, and total separations change little",
-      "link": "https://www.bls.gov/news.release/archives/jolts_12012026.htm",
-      "summary": "",
-      "published_at": "2026-12-01T09:20:31.487-05:00",
-      "source": "bls_jolts",
-      "category": "labor",
-      "impact": "medium",
+      "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
+      "link": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
+      "summary": "Real personal consumption expenditures (PCE) by state increased in 47 states and the District of Columbia in 2025, with the percent change ranging from 5.6 percent in Florida to –0.1 percent in Nebraska and Utah and remained unchanged in South Dakota. Real PCE for the nation increased 2.6 percent in 2025. Real personal income increased in 47 states and the District of Columbia in 2025, with the percent change in real personal income ranging from 5.7 percent in West Virginia to –0.6 percent in Io",
+      "published_at": "Thu, 10 Dec 2026 08:30:00 EST",
+      "source": "bea",
+      "category": "growth",
+      "impact": "high",
       "gold_bias": "neutral",
-      "why_key": "labor_neutral",
-      "_translation_hash": "6bdeffea4e8dd76181f6b41b99a995adaa9e67a7ab13feb220169a9c46203c31"
+      "why_key": "growth_neutral",
+      "_translation_hash": "143ee9697f4dad4274f57afc5791244d65a7afcd94225170a36204735f8d9e31"
     }
   ]
 }
