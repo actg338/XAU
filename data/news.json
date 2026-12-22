@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T04:07:41.586612+00:00",
+  "fetched_at": "2026-12-22T11:31:44.433158+00:00",
   "total": 124,
   "items": [
     {
@@ -12,7 +12,33 @@
       "impact": "medium",
       "gold_bias": "neutral",
       "why_key": "monetary_policy_neutral",
-      "_translation_hash": "e9355f0228e5dace0a42cafdeace814f807f489dea2519becbba991d0448fce7"
+      "_translation_hash": "e9355f0228e5dace0a42cafdeace814f807f489dea2519becbba991d0448fce7",
+      "translations": {
+        "zh-CN": {
+          "title": "Philip R. Lane：2026 年 12 月货币政策决定",
+          "summary": ""
+        },
+        "ja": {
+          "title": "フィリップ・R・レーン: 2026年12月の金融政策決定",
+          "summary": ""
+        },
+        "zh-TW": {
+          "title": "Philip R. Lane：2026 年 12 月貨幣政策決定",
+          "summary": ""
+        },
+        "ko": {
+          "title": "Philip R. Lane: 2026년 12월 통화 정책 결정",
+          "summary": ""
+        },
+        "de": {
+          "title": "Philip R. Lane: Die geldpolitische Entscheidung vom Dezember 2026",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Philip R. Lane : La décision de politique monétaire de décembre 2026",
+          "summary": ""
+        }
+      }
     },
     {
       "title": "America First at Work – President Trump Fortified American Energy Dominance and Revived American Manufacturing with U.S.-Korea Deals",
@@ -817,7 +843,7 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "summary": "Federal Reserve issues FOMC statement",
       "published_at": "Wed, 9 Dec 2026 19:00:00 GMT",
-      "source": "fed_press",
+      "source": "fed_policy",
       "category": "monetary_policy",
       "impact": "high",
       "gold_bias": "neutral",
@@ -855,7 +881,7 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
       "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
       "published_at": "Wed, 9 Dec 2026 19:00:00 GMT",
-      "source": "fed_press",
+      "source": "fed_policy",
       "category": "monetary_policy",
       "impact": "high",
       "gold_bias": "neutral",
@@ -1235,7 +1261,7 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
       "summary": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
       "published_at": "Tue, 24 Nov 2026 19:00:00 GMT",
-      "source": "fed_press",
+      "source": "fed_policy",
       "category": "other",
       "impact": "low",
       "gold_bias": "neutral",
@@ -2329,16 +2355,16 @@
       "_translation_hash": "3cf36b7f6c0604e7034eb43f333ae8feac6eac4367d5f6ca80f8a0db7ec3c7f4"
     },
     {
-      "title": "October job openings, hires, and total separations change little",
-      "link": "https://www.bls.gov/news.release/archives/jolts_12012026.htm",
+      "title": "CPI for all items decreases 0.1% in November; gasoline falls",
+      "link": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
       "summary": "",
-      "published_at": "2026-12-01T09:20:31.487-05:00",
-      "source": "bls_jolts",
-      "category": "labor",
-      "impact": "medium",
+      "published_at": "2026-12-10T08:00:44.161-05:00",
+      "source": "bls_cpi",
+      "category": "inflation",
+      "impact": "high",
       "gold_bias": "neutral",
-      "why_key": "labor_neutral",
-      "_translation_hash": "6bdeffea4e8dd76181f6b41b99a995adaa9e67a7ab13feb220169a9c46203c31"
+      "why_key": "inflation_neutral",
+      "_translation_hash": "2e9f83bf6b2fc1d5d9fcf6bb72d877358f003b57760184f04cb280f100588331"
     }
   ]
 }

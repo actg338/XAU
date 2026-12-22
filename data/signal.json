@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "score": -30,
+  "score": -37,
   "direction": "bearish",
-  "label_key": "mild_bearish",
-  "signal": "mild_bearish",
+  "label_key": "strong_bearish",
+  "signal": "strong_bearish",
   "action": "wait_for_confirmation",
-  "confidence": 88,
+  "confidence": 89,
   "components": [
     {
       "key": "warsh",
@@ -13,7 +13,7 @@
       "direction": "neutral",
       "value": "NEUTRAL",
       "reason_key": "warsh_neutral",
-      "updated_at": "2026-12-22T04:07:40.082009+00:00"
+      "updated_at": "2026-12-22T11:31:42.032204+00:00"
     },
     {
       "key": "fedwatch",
@@ -21,23 +21,23 @@
       "direction": "bearish",
       "value": "cut 0.0% / hike 85.0%",
       "reason_key": "fedwatch_path",
-      "updated_at": "2026-12-22T04:07:40.879125+00:00"
+      "updated_at": "2026-12-22T11:31:43.631081+00:00"
     },
     {
       "key": "xau",
-      "score": -3,
+      "score": -10,
       "direction": "bearish",
-      "value": "-0.24%",
+      "value": "-0.85%",
       "reason_key": "xau_momentum",
-      "updated_at": "2026-12-22T04:07:39.167993+00:00"
+      "updated_at": "2026-12-22T11:31:40.374249+00:00"
     },
     {
       "key": "dxy",
       "score": -1,
       "direction": "bearish",
-      "value": "+0.08%",
+      "value": "+0.04%",
       "reason_key": "dxy_momentum",
-      "updated_at": "2026-12-22T04:07:39.260325+00:00"
+      "updated_at": "2026-12-22T11:31:40.522341+00:00"
     }
   ],
   "supporting": [
@@ -53,5 +53,5 @@
     "xau_momentum",
     "dxy_momentum"
   ],
-  "generated_at": "2026-12-22T04:07:50.033521+00:00"
+  "generated_at": "2026-12-22T11:31:46.623614+00:00"
 }
