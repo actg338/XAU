@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T17:35:49.452801+00:00",
+  "fetched_at": "2026-12-23T22:11:09.396114+00:00",
   "total": 125,
   "items": [
     {
@@ -12,7 +12,33 @@
       "impact": "low",
       "gold_bias": "neutral",
       "why_key": "other_neutral",
-      "_translation_hash": "906956f7bc4dbc8d80357062a84e2ba7ea3fbe25770152aec9004109ba4bff71"
+      "_translation_hash": "906956f7bc4dbc8d80357062a84e2ba7ea3fbe25770152aec9004109ba4bff71",
+      "translations": {
+        "ja": {
+          "title": "新築住宅販売",
+          "summary": "2026年11月の新築一戸建て住宅販売は季節調整済み年率56万2,000戸となった。これは、2026 年 10 月の改訂予測値である 632,000 人を 11.1 パーセント (+/- 11.5%)* 下回っています。 2026 年 11 月: -11.1* % 変化 2026 年 10 月 (r): +2.8* % 変化"
+        },
+        "zh-CN": {
+          "title": "新屋销售",
+          "summary": "2026 年 11 月新建单户住宅销量经季节性调整后的年增长率为 562,000 套。这比修订后的 2026 年 10 月估计数 632,000 低 11.1% (+/- 11.5%)*。 2026 年 11 月：-11.1* 变化百分比 2026 年 10 月 (r)：+2.8* 变化百分比"
+        },
+        "zh-TW": {
+          "title": "新屋銷售",
+          "summary": "2026 年 11 月新建單戶住宅銷售經季節性調整後的年增率為 562,000 套。這比修訂後的 2026 年 10 月估計數 632,000 低 11.1% (+/- 11.5%)*。 2026 年 11 月：-11.1* 變化百分比 2026 年 10 月 (r)：+2.8* 變化百分比"
+        },
+        "de": {
+          "title": "Verkauf neuer Häuser",
+          "summary": "Der Verkauf neuer Einfamilienhäuser lag im November 2026 bei einer saisonbereinigten Jahresrate von 562.000. Das sind 11,1 Prozent (+/- 11,5 %)* weniger als die revidierte Schätzung vom Oktober 2026 von 632.000. November 2026: -11,1* % Veränderung Oktober 2026 (r): +2,8* % Veränderung"
+        },
+        "ko": {
+          "title": "신규 주택 판매",
+          "summary": "2026년 11월 신규 단독주택 매매는 계절조정 연율 562,000건이었습니다. 이는 2026년 10월 수정된 추정치인 632,000보다 11.1%(+/- 11.5%)* 낮은 수치입니다. 2026년 11월: -11.1* % 변화 2026년 10월(r): +2.8* % 변화"
+        },
+        "fr": {
+          "title": "Ventes de maisons neuves",
+          "summary": "Les ventes de maisons unifamiliales neuves en novembre 2026 se sont établies à un rythme annuel désaisonnalisé de 562 000. Cela représente 11,1 pour cent (+/- 11,5%)* en dessous de l'estimation révisée d'octobre 2026 de 632 000. Novembre 2026 : -11,1* % de variation Octobre 2026 (r) : +2,8* % de variation"
+        }
+      }
     },
     {
       "title": "Advance Monthly Manufacturers' Shipments, Inventories, and Orders",
@@ -24,7 +50,33 @@
       "impact": "low",
       "gold_bias": "neutral",
       "why_key": "other_neutral",
-      "_translation_hash": "75a92b86995bbad6c6cd55d984d536c7a4a6042514474d99169b3f6c7200589f"
+      "_translation_hash": "75a92b86995bbad6c6cd55d984d536c7a4a6042514474d99169b3f6c7200589f",
+      "translations": {
+        "ja": {
+          "title": "メーカーの毎月の出荷、在庫、注文を前倒しする",
+          "summary": "11月の耐久財新規受注は5カ月連続増加から減少し、57億ドル（1.6％）減の3406億ドルとなった。 2026年11月: -1.6° %変化 2026年10月(r): +0.1° %変化"
+        },
+        "zh-CN": {
+          "title": "预付每月制造商的发货量、库存和订单",
+          "summary": "11 月份耐用品制成品新订单继连续五个月增长后下降，减少 57 亿美元或 1.6%，至 3,406 亿美元。 2026 年 11 月：-1.6° 变化百分比 2026 年 10 月 (r)：+0.1° 变化百分比"
+        },
+        "zh-TW": {
+          "title": "預付每月製造商的出貨量、庫存和訂單",
+          "summary": "11 月耐久財製成品新訂單繼連續五個月成長後下降，減少 57 億美元或 1.6%，至 3,406 億美元。 2026 年 11 月：-1.6° 變化百分比 2026 年 10 月 (r)：+0.1° 變化百分比"
+        },
+        "de": {
+          "title": "Vorausschauende monatliche Herstellerlieferungen, Lagerbestände und Bestellungen",
+          "summary": "Die Auftragseingänge für langlebige Industriegüter sanken im November nach fünf aufeinanderfolgenden monatlichen Zuwächsen um 5,7 Milliarden US-Dollar oder 1,6 Prozent auf 340,6 Milliarden US-Dollar. November 2026: -1,6° % Veränderung Oktober 2026 (r): +0,1° % Veränderung"
+        },
+        "ko": {
+          "title": "월간 제조업체의 선적, 재고 및 주문을 사전에 처리합니다.",
+          "summary": "5개월 연속 증가 이후 11월 내구재 제조 신규 주문은 57억 달러(1.6%) 감소한 3,406억 달러를 기록했습니다. 2026년 11월: -1.6° % 변동 2026년 10월(r): +0.1° % 변동"
+        },
+        "fr": {
+          "title": "Avancer les expéditions, les stocks et les commandes mensuelles des fabricants",
+          "summary": "Les nouvelles commandes de biens manufacturés durables en novembre, en baisse après cinq hausses mensuelles consécutives, ont diminué de 5,7 milliards de dollars, ou 1,6 pour cent, à 340,6 milliards de dollars. Novembre 2026 : -1,6° % Variation Octobre 2026 (r) : +0,1° % Variation"
+        }
+      }
     },
     {
       "title": "Philip R. Lane: The December 2026 monetary policy decision",
