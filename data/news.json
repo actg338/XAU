@@ -1,7 +1,45 @@
 {
-  "fetched_at": "2026-12-25T08:26:35.273099+00:00",
-  "total": 122,
+  "fetched_at": "2026-12-25T15:55:54.783405+00:00",
+  "total": 123,
   "items": [
+    {
+      "title": "Presidential Message on the 250th Anniversary of General George Washington’s Crossing of the Delaware",
+      "link": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-250th-anniversary-of-general-george-washingtons-crossing-of-the-delaware/",
+      "summary": "On this day 250 years ago, the cause of American Independence was gloriously rescued by General George Washington and 2,400 Patriots who braved the ice-choked Delaware River in the dead of night, shocked the world with Victory at Trenton, thereby saving the Revolution and setting the Continental Army on the path to ultimate triumph. Today, […] The post Presidential Message on the 250th Anniversary of General George Washington’s Crossing of the Delaware appeared first on The White House .",
+      "published_at": "Fri, 25 Dec 2026 13:00:00 +0000",
+      "source": "white_house",
+      "category": "geopolitics",
+      "impact": "medium",
+      "gold_bias": "bullish",
+      "why_key": "geopolitics_bullish",
+      "_translation_hash": "569b395f482c6a24d29b411f6368cc707419d7007865c091fc643ac4fc382a8a",
+      "translations": {
+        "zh-CN": {
+          "title": "乔治·华盛顿将军横渡特拉华河 250 周年总统致辞",
+          "summary": "250年前的今天，美国独立事业被乔治·华盛顿将军和2400名爱国者光荣拯救，他们在夜深人静的时候冒着冰封的特拉华河，以震惊世界的特伦顿胜利，拯救了革命，使大陆军走上了最终的胜利之路。今天，[…]乔治华盛顿将军横渡特拉华河 250 周年的总统致辞首先出现在白宫。"
+        },
+        "ko": {
+          "title": "조지 워싱턴 장군의 델라웨어강 도하 250주년을 기념하는 대통령 메시지",
+          "summary": "250년 전 오늘, 미국 독립의 대의는 조지 워싱턴 장군과 2,400명의 애국자들에 의해 영광스럽게 구출되었습니다. 그들은 한밤중에 얼어붙은 델라웨어 강을 용감히 건너 트렌턴에서 승리를 거두며 세계를 충격에 빠뜨렸고, 이를 통해 혁명을 구하고 대륙군을 궁극적인 승리의 길로 이끌었습니다. 오늘, […] 조지 워싱턴 장군의 델라웨어 강 횡단 250주년을 기념하는 대통령 메시지가 백악관에 처음 등장했습니다."
+        },
+        "ja": {
+          "title": "ジョージ・ワシントン将軍のデラウェア川渡河250周年に関する大統領メッセージ",
+          "summary": "250年前のこの日、アメリカ独立の大義は、真夜中に氷に閉ざされたデラウェア川を勇敢に乗り越えたジョージ・ワシントン将軍と2,400人の愛国者によって見事に救出され、トレントンでの勝利で世界に衝撃を与え、それによって革命を救い、大陸軍を究極の勝利への道に導いた。今日、[…]ジョージ・ワシントン将軍のデラウェア川渡河250周年に関する大統領ポストメッセージがホワイトハウスに初めて掲載された。"
+        },
+        "zh-TW": {
+          "title": "喬治華盛頓將軍橫渡特拉華河 250 週年總統致辭",
+          "summary": "250年前的今天，美國獨立事業被喬治·華盛頓將軍和2400名愛國者光榮拯救，他們在夜深人靜的時候冒著冰封的特拉華河，以震驚世界的特倫頓勝利，拯救了革命，使大陸軍走上了最終的勝利之路。今天，[…]喬治華盛頓將軍橫渡特拉華河 250 週年的總統致詞首先出現在白宮。"
+        },
+        "de": {
+          "title": "Botschaft des Präsidenten zum 250. Jahrestag der Überquerung des Delaware durch General George Washington",
+          "summary": "An diesem Tag vor 250 Jahren wurde die Sache der amerikanischen Unabhängigkeit glorreich von General George Washington und 2.400 Patrioten gerettet, die mitten in der Nacht dem eiskalten Delaware River trotzten, die Welt mit dem Sieg bei Trenton schockierten und so die Revolution retteten und die Kontinentalarmee auf den Weg zum endgültigen Triumph brachten. Heute, […] Die Botschaft des Präsidenten zum 250. Jahrestag der Überquerung des Delaware durch General George Washington erschien zuerst im Weißen Haus."
+        },
+        "fr": {
+          "title": "Message présidentiel à l'occasion du 250e anniversaire de la traversée du Delaware par le général George Washington",
+          "summary": "En ce jour, il y a 250 ans, la cause de l’indépendance américaine a été glorieusement sauvée par le général George Washington et 2 400 patriotes qui ont bravé le fleuve Delaware obstrué par les glaces en pleine nuit, ont choqué le monde avec la victoire à Trenton, sauvant ainsi la Révolution et mettant l’armée continentale sur la voie du triomphe ultime. Aujourd'hui, […] Le message post-présidentiel à l'occasion du 250e anniversaire de la traversée du Delaware par le général George Washington est apparu en premier à la Maison Blanche."
+        }
+      }
+    },
     {
       "title": "New Home Sales",
       "link": "https://www.census.gov/construction/nrs/",
@@ -2241,52 +2279,40 @@
       "_translation_hash": "3cf36b7f6c0604e7034eb43f333ae8feac6eac4367d5f6ca80f8a0db7ec3c7f4"
     },
     {
-      "title": "PPI for final demand decreases 0.1% in November; goods decline 1.4%; services rise 0.5%",
-      "link": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
+      "title": "CPI for all items decreases 0.1% in November; gasoline falls",
+      "link": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
       "summary": "",
-      "published_at": "2026-12-15T07:50:26.859-05:00",
-      "source": "bls_ppi",
+      "published_at": "2026-12-10T08:00:44.161-05:00",
+      "source": "bls_cpi",
       "category": "inflation",
-      "impact": "medium",
+      "impact": "high",
       "gold_bias": "neutral",
       "why_key": "inflation_neutral",
-      "_translation_hash": "5ad5d4c2c54622281968c5fcecdfb73dbed82b736a79c576a953a07223167b1d"
+      "_translation_hash": "2e9f83bf6b2fc1d5d9fcf6bb72d877358f003b57760184f04cb280f100588331"
     },
     {
-      "title": "PPI for final demand increases 0.3% in October; goods advance 0.5%, services rise 0.2%",
-      "link": "https://www.bls.gov/news.release/archives/ppi_11132026.htm",
+      "title": "CPI for all items increases 0.4% in October; shelter rises",
+      "link": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
       "summary": "",
-      "published_at": "2026-11-13T07:50:34.956-05:00",
-      "source": "bls_ppi",
+      "published_at": "2026-11-10T07:55:47.272-05:00",
+      "source": "bls_cpi",
       "category": "inflation",
-      "impact": "medium",
+      "impact": "high",
       "gold_bias": "neutral",
       "why_key": "inflation_neutral",
-      "_translation_hash": "c2f9364567be754d6c8a9eeeb80e6f915f5c9d51e44de0250276f9b726366d2b"
+      "_translation_hash": "d4e1f4bd825e1b0ab0b3497f79b688eab249440fc5dec9e8a5eb0c7e6c81a3b9"
     },
     {
-      "title": "PPI for final demand increases 1.3% in September; goods advance 2.6%, services rise 0.8%",
-      "link": "https://www.bls.gov/news.release/archives/ppi_10152026.htm",
+      "title": "CPI for all items increases 0.6% in September; gasoline rises",
+      "link": "https://www.bls.gov/news.release/archives/cpi_10142026.htm",
       "summary": "",
-      "published_at": "2026-10-15T07:50:51.146-04:00",
-      "source": "bls_ppi",
+      "published_at": "2026-10-14T07:50:31.2-04:00",
+      "source": "bls_cpi",
       "category": "inflation",
-      "impact": "medium",
+      "impact": "high",
       "gold_bias": "neutral",
       "why_key": "inflation_neutral",
-      "_translation_hash": "8664b1562ed6090060f871b5acf8ca52f23a18c0161d2cf3015acbb3d55c6dad"
-    },
-    {
-      "title": "PPI for final demand moves up 0.4% in August; goods advance 1.1%, services rise 0.1%",
-      "link": "https://www.bls.gov/news.release/archives/ppi_09102026.htm",
-      "summary": "",
-      "published_at": "2026-09-10T07:50:35.512-04:00",
-      "source": "bls_ppi",
-      "category": "inflation",
-      "impact": "medium",
-      "gold_bias": "neutral",
-      "why_key": "inflation_neutral",
-      "_translation_hash": "6bc5d87af039c76681b4c1b8b1fe0aca39ecece9bec831c16c25e1b94ac302a2"
+      "_translation_hash": "7fef741aac2905fa4409098c1ff216f28dca8a73df99fa4b092c6807717f5588"
     }
   ]
 }
