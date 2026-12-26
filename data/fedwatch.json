@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-25T08:57:16+00:00",
-  "source_updated_at": "2026-12-25T08:57:16+00:00",
+  "as_of": "2026-12-25T12:58:19+00:00",
+  "source_updated_at": "2026-12-25T12:58:19+00:00",
   "source": "CME FedWatch via QuikStrike",
   "source_url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html",
   "current_rate": "4.00-4.25%",
@@ -34,5 +34,5 @@
       "cut": 0.0
     }
   ],
-  "fetched_at": "2026-12-25T21:10:58.369575+00:00"
+  "fetched_at": "2026-12-26T01:12:56.826852+00:00"
 }
