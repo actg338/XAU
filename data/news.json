@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T22:42:27.208212+00:00",
+  "fetched_at": "2026-12-27T01:57:08.976061+00:00",
   "total": 123,
   "items": [
     {
@@ -843,7 +843,7 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "summary": "Federal Reserve issues FOMC statement",
       "published_at": "Wed, 9 Dec 2026 19:00:00 GMT",
-      "source": "fed_press",
+      "source": "fed_policy",
       "category": "monetary_policy",
       "impact": "high",
       "gold_bias": "neutral",
@@ -881,7 +881,7 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
       "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
       "published_at": "Wed, 9 Dec 2026 19:00:00 GMT",
-      "source": "fed_press",
+      "source": "fed_policy",
       "category": "monetary_policy",
       "impact": "high",
       "gold_bias": "neutral",
@@ -1185,7 +1185,7 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
       "summary": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
       "published_at": "Tue, 24 Nov 2026 19:00:00 GMT",
-      "source": "fed_press",
+      "source": "fed_policy",
       "category": "other",
       "impact": "low",
       "gold_bias": "neutral",
@@ -2279,40 +2279,40 @@
       "_translation_hash": "3cf36b7f6c0604e7034eb43f333ae8feac6eac4367d5f6ca80f8a0db7ec3c7f4"
     },
     {
-      "title": "October job openings, hires, and total separations change little",
-      "link": "https://www.bls.gov/news.release/archives/jolts_12012026.htm",
-      "summary": "",
-      "published_at": "2026-12-01T09:20:31.487-05:00",
-      "source": "bls_jolts",
-      "category": "labor",
-      "impact": "medium",
+      "title": "Personal Income and Outlays, November 2026",
+      "link": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "summary": "Personal income increased $94.3 billion (0.3 percent at a monthly rate) in November, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)-personal income less personal current taxes-increased $85.6 billion (0.3 percent), and personal consumption expenditures (PCE) increased $89.2 billion (0.4 percent). Personal outlays-the sum of PCE, personal interest payments, and personal current transfer payments-increased $96.0 billion in Nove",
+      "published_at": "Wed, 23 Dec 2026 08:30:00 EST",
+      "source": "bea",
+      "category": "growth",
+      "impact": "high",
       "gold_bias": "neutral",
-      "why_key": "labor_neutral",
-      "_translation_hash": "6bdeffea4e8dd76181f6b41b99a995adaa9e67a7ab13feb220169a9c46203c31"
+      "why_key": "growth_neutral",
+      "_translation_hash": "3e4353498eb720ac6801e0506c295b8270ba630af849294bb5ea3ceb6c00761e"
     },
     {
-      "title": "September job openings, hires, and total separations change little; quits increase",
-      "link": "https://www.bls.gov/news.release/archives/jolts_11032026.htm",
-      "summary": "",
-      "published_at": "2026-11-03T09:20:35.968-05:00",
-      "source": "bls_jolts",
-      "category": "labor",
-      "impact": "medium",
+      "title": "GDP, (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+      "link": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "summary": "Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026 (July, August, and September), according to the third estimate released today by the U.S. Bureau of Economic Analysis (BEA). In the second quarter, real GDP increased 2.2 percent. The contributors to the increase in real GDP in the third quarter were increases in investment, consumer spending, and government spending that were partly offset by a decrease in exports. Imports, which are a subt",
+      "published_at": "Wed, 23 Dec 2026 08:30:00 EST",
+      "source": "bea",
+      "category": "growth",
+      "impact": "high",
       "gold_bias": "neutral",
-      "why_key": "labor_neutral",
-      "_translation_hash": "aba05dda7c4881b1e6a1543222947192fb6495eea12f35d6128c0ee08213d6d3"
+      "why_key": "growth_neutral",
+      "_translation_hash": "5cd322132f15962833f0403ac0d7138f06f5f583d28a7f2b3d291d265628ea59"
     },
     {
-      "title": "August job openings and hires change little; total separations unchanged",
-      "link": "https://www.bls.gov/news.release/archives/jolts_09292026.htm",
-      "summary": "",
-      "published_at": "2026-09-29T09:20:32.09-04:00",
-      "source": "bls_jolts",
-      "category": "labor",
-      "impact": "medium",
+      "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
+      "link": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
+      "summary": "Real personal consumption expenditures (PCE) by state increased in 47 states and the District of Columbia in 2025, with the percent change ranging from 5.6 percent in Florida to –0.1 percent in Nebraska and Utah and remained unchanged in South Dakota. Real PCE for the nation increased 2.6 percent in 2025. Real personal income increased in 47 states and the District of Columbia in 2025, with the percent change in real personal income ranging from 5.7 percent in West Virginia to –0.6 percent in Io",
+      "published_at": "Thu, 10 Dec 2026 08:30:00 EST",
+      "source": "bea",
+      "category": "growth",
+      "impact": "high",
       "gold_bias": "neutral",
-      "why_key": "labor_neutral",
-      "_translation_hash": "ae4643776403e9edf0d3aa5d8e13271c518393a47f56aa095daf1f73b02a8e61"
+      "why_key": "growth_neutral",
+      "_translation_hash": "143ee9697f4dad4274f57afc5791244d65a7afcd94225170a36204735f8d9e31"
     }
   ]
 }
