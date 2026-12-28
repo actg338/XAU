@@ -1,11 +1,91 @@
 {
-  "fetched_at": "2026-12-28T12:08:59.326767+00:00",
+  "fetched_at": "2026-12-28T22:27:30.365493+00:00",
   "timezone": "UTC",
   "events": [
     {
       "event_key": "bls_release",
       "title": "Metropolitan Area Employment and Unemployment (Monthly)",
       "starts_at": "2026-12-30T15:00:00+00:00",
+      "impact": "medium",
+      "source": "BLS",
+      "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+    },
+    {
+      "event_key": "jolts",
+      "title": "Job Openings and Labor Turnover Survey",
+      "starts_at": "2027-01-05T15:00:00+00:00",
+      "impact": "high",
+      "source": "BLS",
+      "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+    },
+    {
+      "event_key": "nfp",
+      "title": "Employment Situation",
+      "starts_at": "2027-01-08T13:30:00+00:00",
+      "impact": "high",
+      "source": "BLS",
+      "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+    },
+    {
+      "event_key": "cpi",
+      "title": "Consumer Price Index",
+      "starts_at": "2027-01-13T13:30:00+00:00",
+      "impact": "high",
+      "source": "BLS",
+      "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+    },
+    {
+      "event_key": "bls_release",
+      "title": "Real Earnings",
+      "starts_at": "2027-01-13T13:30:00+00:00",
+      "impact": "medium",
+      "source": "BLS",
+      "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+    },
+    {
+      "event_key": "ppi",
+      "title": "Producer Price Index",
+      "starts_at": "2027-01-14T13:30:00+00:00",
+      "impact": "high",
+      "source": "BLS",
+      "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+    },
+    {
+      "event_key": "bls_release",
+      "title": "U.S. Import and Export Price Indexes",
+      "starts_at": "2027-01-15T13:30:00+00:00",
+      "impact": "medium",
+      "source": "BLS",
+      "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+    },
+    {
+      "event_key": "bls_release",
+      "title": "Usual Weekly Earnings of Wage and Salary Workers",
+      "starts_at": "2027-01-20T15:00:00+00:00",
+      "impact": "medium",
+      "source": "BLS",
+      "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+    },
+    {
+      "event_key": "bls_release",
+      "title": "Occupational Requirements in the United States",
+      "starts_at": "2027-01-22T15:00:00+00:00",
+      "impact": "medium",
+      "source": "BLS",
+      "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+    },
+    {
+      "event_key": "bls_release",
+      "title": "State Employment and Unemployment (Monthly)",
+      "starts_at": "2027-01-26T15:00:00+00:00",
+      "impact": "medium",
+      "source": "BLS",
+      "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+    },
+    {
+      "event_key": "bls_release",
+      "title": "Quarterly Data Series on Business Employment Dynamics",
+      "starts_at": "2027-01-27T15:00:00+00:00",
       "impact": "medium",
       "source": "BLS",
       "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
@@ -19,28 +99,100 @@
       "source_url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html"
     },
     {
-      "event_key": "fomc",
-      "title": "FOMC Rate Decision",
-      "starts_at": "2027-03-17T18:00:00+00:00",
+      "event_key": "eci",
+      "title": "Employment Cost Index",
+      "starts_at": "2027-01-29T13:30:00+00:00",
       "impact": "high",
-      "source": "CME/Federal Reserve",
-      "source_url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html"
+      "source": "BLS",
+      "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
     },
     {
-      "event_key": "fomc",
-      "title": "FOMC Rate Decision",
-      "starts_at": "2027-04-28T18:00:00+00:00",
+      "event_key": "jolts",
+      "title": "Job Openings and Labor Turnover Survey",
+      "starts_at": "2027-02-02T15:00:00+00:00",
       "impact": "high",
-      "source": "CME/Federal Reserve",
-      "source_url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html"
+      "source": "BLS",
+      "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
     },
     {
-      "event_key": "fomc",
-      "title": "FOMC Rate Decision",
-      "starts_at": "2027-06-09T18:00:00+00:00",
+      "event_key": "bls_release",
+      "title": "Union Membership (Annual)",
+      "starts_at": "2027-02-02T15:00:00+00:00",
+      "impact": "medium",
+      "source": "BLS",
+      "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+    },
+    {
+      "event_key": "bls_release",
+      "title": "Metropolitan Area Employment and Unemployment (Monthly)",
+      "starts_at": "2027-02-03T15:00:00+00:00",
+      "impact": "medium",
+      "source": "BLS",
+      "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+    },
+    {
+      "event_key": "bls_release",
+      "title": "Productivity and Costs",
+      "starts_at": "2027-02-04T13:30:00+00:00",
+      "impact": "medium",
+      "source": "BLS",
+      "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+    },
+    {
+      "event_key": "nfp",
+      "title": "Employment Situation",
+      "starts_at": "2027-02-05T13:30:00+00:00",
       "impact": "high",
-      "source": "CME/Federal Reserve",
-      "source_url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html"
+      "source": "BLS",
+      "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+    },
+    {
+      "event_key": "cpi",
+      "title": "Consumer Price Index",
+      "starts_at": "2027-02-11T13:30:00+00:00",
+      "impact": "high",
+      "source": "BLS",
+      "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+    },
+    {
+      "event_key": "bls_release",
+      "title": "Real Earnings",
+      "starts_at": "2027-02-11T13:30:00+00:00",
+      "impact": "medium",
+      "source": "BLS",
+      "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+    },
+    {
+      "event_key": "ppi",
+      "title": "Producer Price Index",
+      "starts_at": "2027-02-12T13:30:00+00:00",
+      "impact": "high",
+      "source": "BLS",
+      "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+    },
+    {
+      "event_key": "bls_release",
+      "title": "U.S. Import and Export Price Indexes",
+      "starts_at": "2027-02-17T13:30:00+00:00",
+      "impact": "medium",
+      "source": "BLS",
+      "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+    },
+    {
+      "event_key": "bls_release",
+      "title": "Major Work Stoppages (Annual)",
+      "starts_at": "2027-02-19T15:00:00+00:00",
+      "impact": "medium",
+      "source": "BLS",
+      "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+    },
+    {
+      "event_key": "bls_release",
+      "title": "County Employment and Wages",
+      "starts_at": "2027-03-03T15:00:00+00:00",
+      "impact": "medium",
+      "source": "BLS",
+      "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
     }
   ]
 }

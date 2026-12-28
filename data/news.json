@@ -1,7 +1,45 @@
 {
-  "fetched_at": "2026-12-28T12:08:59.055661+00:00",
-  "total": 123,
+  "fetched_at": "2026-12-28T22:27:27.439649+00:00",
+  "total": 120,
   "items": [
+    {
+      "title": "Advance Retail Inventories",
+      "link": "https://www.census.gov/econ/indicators/index.html",
+      "summary": "November 2026 end-of-month inventories were $891.6 billion, down 0.1 percent (+/-0.2 percent)* from last month. November 2026: -0.1* % Change in Inventories October 2026 (r): +0.7 % Change in Inventories",
+      "published_at": "Mon, 28 Dec 2026 08:30:00 -0500",
+      "source": "census",
+      "category": "other",
+      "impact": "low",
+      "gold_bias": "neutral",
+      "why_key": "other_neutral",
+      "_translation_hash": "39977469b0208aa86f7409977d940a856090d9914bcb1671a89f37fac609d0ce",
+      "translations": {
+        "zh-CN": {
+          "title": "预付零售库存",
+          "summary": "2026 年 11 月月末库存为 8,916 亿美元，比上月下降 0.1% (+/-0.2%)*。 2026 年 11 月：-0.1* 库存变化百分比 2026 年 10 月 (r)：+0.7 库存变化百分比"
+        },
+        "ja": {
+          "title": "事前小売在庫",
+          "summary": "2026 年 11 月の月末在庫は 8,916 億ドルで、前月比 0.1% (+/-0.2%)* 減少しました。 2026年11月: -0.1* % 在庫変動率 2026年10月(r): +0.7 % 在庫変動率"
+        },
+        "de": {
+          "title": "Vorab Lagerbestände im Einzelhandel",
+          "summary": "Die Lagerbestände zum Monatsende im November 2026 beliefen sich auf 891,6 Milliarden US-Dollar, was einem Rückgang von 0,1 Prozent (+/-0,2 Prozent)* gegenüber dem Vormonat entspricht. November 2026: -0,1* % Bestandsveränderung Oktober 2026 (r): +0,7 % Bestandsveränderung"
+        },
+        "ko": {
+          "title": "사전 소매 재고",
+          "summary": "2026년 11월 월말 재고는 8,916억 달러로 지난달보다 0.1%(+/-0.2%)* 감소했습니다. 2026년 11월: -0.1* 재고 변동률 % 2026년 10월(r): 재고 변동률 +0.7%"
+        },
+        "zh-TW": {
+          "title": "預付零售庫存",
+          "summary": "2026 年 11 月月底庫存為 8,916 億美元，較上月下降 0.1% (+/-0.2%)*。 2026 年 11 月：-0.1* 庫存變化百分比 2026 年 10 月 (r)：+0.7 庫存變化百分比"
+        },
+        "fr": {
+          "title": "Avancer les stocks de détail",
+          "summary": "Les stocks de fin de mois de novembre 2026 s'élevaient à 891,6 milliards de dollars, en baisse de 0,1 % (+/-0,2 %)* par rapport au mois dernier. Novembre 2026 : -0,1* % de variation des stocks Octobre 2026 (r) : +0,7 % de variation des stocks"
+        }
+      }
+    },
     {
       "title": "Presidential Message on the 250th Anniversary of General George Washington’s Crossing of the Delaware",
       "link": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-250th-anniversary-of-general-george-washingtons-crossing-of-the-delaware/",
@@ -421,82 +459,6 @@
       }
     },
     {
-      "title": "JOINT STATEMENT ON FRAMEWORK FOR UNITED STATES-COLOMBIA AGREEMENT ON RECIPROCAL TRADE",
-      "link": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/",
-      "summary": "The United States of America (the United States) and the Republic of Colombia (Colombia) have substantially concluded negotiation of an Agreement on Reciprocal Trade (Agreement) that further strengthens our bilateral economic and security relationship. The Agreement will build upon our longstanding economic engagement, including under the United States-Colombia Trade Promotion Agreement, which entered into force in 2012. Key terms […] The post JOINT STATEMENT ON FRAMEWORK FOR UNITED STATES-COLOM",
-      "published_at": "Wed, 16 Dec 2026 22:53:48 +0000",
-      "source": "white_house",
-      "category": "trade",
-      "impact": "medium",
-      "gold_bias": "neutral",
-      "why_key": "trade_neutral",
-      "_translation_hash": "f59f0a9fe444fb8f6b0626b4535a6e9c9672b4bd4ca1e44a9805f59ff0206f0d",
-      "translations": {
-        "zh-CN": {
-          "title": "关于美国-哥伦比亚互惠贸易协议框架的联合声明",
-          "summary": "美利坚合众国（美国）和哥伦比亚共和国（哥伦比亚）已实质性完成互惠贸易协定（协定）谈判，进一步加强我们的双边经济和安全关系。该协议将建立在我们长期的经济合作基础上，包括 2012 年生效的《美国-哥伦比亚贸易促进协议》。 关键条款 [...] 美国-哥伦比亚框架联合声明"
-        },
-        "ja": {
-          "title": "米国・コロンビア相互貿易協定の枠組みに関する共同声明",
-          "summary": "アメリカ合衆国（米国）とコロンビア共和国（コロンビア）は、二国間の経済・安全保障関係をさらに強化する相互貿易に関する協定（協定）の交渉を実質的に締結した。この協定は、2012年に発効した米国・コロンビア貿易促進協定に基づくものを含む、我が国の長年にわたる経済的関与を基礎とするものです。 重要な用語 […] 米国・コロンビアの枠組みに関するポスト共同声明"
-        },
-        "zh-TW": {
-          "title": "關於美國-哥倫比亞互惠貿易協定框架的聯合聲明",
-          "summary": "美利堅合眾國（美國）和哥倫比亞共和國（哥倫比亞）已實質完成互惠貿易協定（協定）談判，進一步加強我們的雙邊經濟和安全關係。該協議將建立在我們長期的經濟合作基礎上，包括 2012 年生效的《美國-哥倫比亞貿易促進協定》。 關鍵條款 [...] 美國-哥倫比亞框架聯合聲明"
-        },
-        "de": {
-          "title": "GEMEINSAME ERKLÄRUNG ZUM RAHMEN DES VEREINIGTEN STAATEN-KOLUMBIEN-ABKOMMENS ÜBER GEGENSEITIGEN HANDEL",
-          "summary": "Die Vereinigten Staaten von Amerika (die Vereinigten Staaten) und die Republik Kolumbien (Kolumbien) haben die Verhandlungen über ein gegenseitiges Handelsabkommen (Abkommen) im Wesentlichen abgeschlossen, das unsere bilateralen Wirtschafts- und Sicherheitsbeziehungen weiter stärkt. Das Abkommen wird auf unserem langjährigen wirtschaftlichen Engagement aufbauen, unter anderem im Rahmen des Handelsförderungsabkommens zwischen den Vereinigten Staaten und Kolumbien, das 2012 in Kraft trat. Schlüsselbegriffe […] Der Beitrag GEMEINSAME ERKLÄRUNG ZUM RAHMEN FÜR VEREINIGTE STAATEN-COLOM"
-        },
-        "ko": {
-          "title": "상호 무역에 관한 미국-콜롬비아 협정의 기본 틀에 관한 공동성명",
-          "summary": "미국(미국)과 콜롬비아공화국(콜롬비아)은 양자 경제 및 안보 관계를 더욱 강화하는 상호 무역 협정(협정) 협상을 실질적으로 타결했습니다. 이 협정은 2012년 발효된 미국-콜롬비아 무역촉진 협정을 포함하여 우리의 오랜 경제적 참여를 바탕으로 구축될 것입니다. 주요 용어 [...] 미국-콜롬비아 프레임워크에 관한 포스트 공동성명서"
-        },
-        "fr": {
-          "title": "DÉCLARATION COMMUNE SUR LE CADRE DE L'ACCORD ÉTATS-UNIS-COLOMBIE SUR LE COMMERCE RÉCIPROQUE",
-          "summary": "Les États-Unis d'Amérique (les États-Unis) et la République de Colombie (Colombie) ont pratiquement conclu les négociations d'un accord commercial réciproque (Accord) qui renforce encore nos relations bilatérales en matière économique et de sécurité. L'accord s'appuiera sur notre engagement économique de longue date, notamment dans le cadre de l'accord de promotion commerciale entre les États-Unis et la Colombie, entré en vigueur en 2012. Termes clés […] The post DÉCLARATION CONJOINTE SUR LE CADRE POUR LES ÉTATS-UNIS-COLOM"
-        }
-      }
-    },
-    {
-      "title": "“Time Has Now Run Out” – DNI Jay Clayton Issues Grave Warning to Congress, Urging Immediate Reauthorization of Critical National Security Tool",
-      "link": "https://www.whitehouse.gov/releases/2026/12/time-has-now-run-out-dni-jay-clayton-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national-security-tool/",
-      "summary": "Director of National Intelligence Jay Clayton urged Congress to immediately reauthorize Section 702 of the Foreign Intelligence Surveillance Act – issuing a dire warning that failure to act immediately could cause one of America’s most valuable sources of foreign intelligence to go dark, putting our national security at risk. In a new Fox News op-ed, DNI […] The post “Time Has Now Run Out” – DNI Jay Clayton Issues Grave Warning to Congress, Urging Immediate Reauthorization of Critical National S",
-      "published_at": "Wed, 16 Dec 2026 17:41:25 +0000",
-      "source": "white_house",
-      "category": "geopolitics",
-      "impact": "medium",
-      "gold_bias": "bullish",
-      "why_key": "geopolitics_bullish",
-      "_translation_hash": "019a9f00cb9518115ac7b09ee338486202e70f82bb96a6434d2f7792fdf3d49b",
-      "translations": {
-        "zh-CN": {
-          "title": "“时间已经不多了”——国家情报总监杰伊·克莱顿向国会发出严重警告，敦促立即重新授权关键的国家安全工具",
-          "summary": "国家情报总监杰伊·克莱顿敦促国会立即重新授权《外国情报监视法》第 702 条——发出可怕的警告，如果不立即采取行动，可能会导致美国最有价值的外国情报来源之一陷入黑暗，从而使我们的国家安全面临风险。在福克斯新闻的一篇新专栏中，国家情报总监 […] 的帖子“时间已经不多了”——国家情报总监杰伊·克莱顿向国会发出严重警告，敦促立即重新授权关键的国家安全"
-        },
-        "ja": {
-          "title": "「もう時間は尽きた」 – DNI ジェイ・クレイトンが議会に重大な警告を発し、重要な国家安全保障ツールの即時再認可を求める",
-          "summary": "ジェイ・クレイトン国家情報長官は、外国情報監視法第702条を直ちに再承認するよう議会に要請し、直ちに行動を起こさなければ、米国の最も貴重な外国情報源の一つが闇に陥り、我が国の安全保障が危険にさらされる可能性があると切実な警告を発した。新しいFOXニュースの論説で、DNIは[…]投稿「時間は尽きた」 – DNIジェイ・クレイトンが議会に重大な警告を発し、重要な国家Sの即時再認可を求める"
-        },
-        "zh-TW": {
-          "title": "「時間已經不多了」——國家情報總監傑伊·克萊頓向國會發出嚴重警告，敦促立即重新授權關鍵的國家安全工具",
-          "summary": "國家情報總監傑伊·克萊頓敦促國會立即重新授權《外國情報監視法》第 702 條——發出可怕的警告，如果不立即採取行動，可能會導緻美國最有價值的外國情報來源之一陷入黑暗，從而使我們的國家安全面臨風險。在福克斯新聞的一篇新專欄中，國家情報總監 […] 的帖子“時間已經不多了”——國家情報總監傑伊·克萊頓向國會發出嚴重警告，敦促立即重新授權關鍵的國家安全"
-        },
-        "ko": {
-          "title": "“이제 시간이 촉박합니다” – DNI Jay Clayton은 의회에 중대한 경고를 발령하고 중요한 국가 안보 도구의 즉각적인 재승인을 촉구했습니다.",
-          "summary": "제이 클레이튼 국가정보국장은 의회에 해외정보감시법 702조를 즉시 재승인할 것을 촉구했습니다. 즉각 조치를 취하지 않으면 미국의 가장 귀중한 해외 정보원 중 하나가 어두워져 국가 안보가 위험에 빠질 수 있다는 무서운 경고를 발령한 것입니다. 새로운 Fox News 논평에서 DNI [...] \"시간이 이제 다 되었습니다\"라는 게시물 – DNI Jay Clayton은 의회에 중대한 경고를 발령하고 중요한 National S에 대한 즉각적인 재승인을 촉구합니다."
-        },
-        "fr": {
-          "title": "« Le temps est désormais écoulé » – Le DNI Jay Clayton lance un grave avertissement au Congrès, appelant à la réautorisation immédiate d’un outil critique de sécurité nationale",
-          "summary": "Le directeur du renseignement national, Jay Clayton, a exhorté le Congrès à réautoriser immédiatement l’article 702 du Foreign Intelligence Surveillance Act – en lançant un terrible avertissement selon lequel le fait de ne pas agir immédiatement pourrait entraîner la disparition de l’une des sources américaines de renseignement étranger les plus précieuses, mettant ainsi notre sécurité nationale en danger. Dans un nouvel éditorial de Fox News, DNI […] Le message « Le temps est désormais écoulé » – DNI Jay Clayton lance un grave avertissement au Congrès, appelant à la réautorisation immédiate des mesures nationales critiques"
-        },
-        "de": {
-          "title": "„Die Zeit ist jetzt abgelaufen“ – DNI Jay Clayton richtet eine ernste Warnung an den Kongress und fordert die sofortige erneute Genehmigung eines wichtigen nationalen Sicherheitsinstruments",
-          "summary": "Der Direktor des Nationalen Geheimdienstes Jay Clayton forderte den Kongress auf, Abschnitt 702 des Foreign Intelligence Surveillance Act unverzüglich erneut zu genehmigen – und warnte eindringlich, dass ein Versäumnis, sofort zu handeln, dazu führen könnte, dass eine der wertvollsten Quellen für ausländische Geheimdienste Amerikas in Vergessenheit gerät und unsere nationale Sicherheit gefährdet wird. In einem neuen Leitartikel von Fox News […] Der Beitrag „Die Zeit ist jetzt abgelaufen“ – DNI Jay Clayton richtet eine ernste Warnung an den Kongress und drängt auf eine sofortige Neuautorisierung kritischer nationaler S"
-        }
-      }
-    },
-    {
       "title": "Manufacturing and Trade Inventories and Sales",
       "link": "https://www.census.gov/mtis/index.html",
       "summary": "U.S. total business end-of-month inventories for October 2026 were $2,898.6 billion, up 0.7 percent (+/- 0.1 percent) from last month. U.S. total business sales were $2,181.9 billion, up 0.9 percent (+/- 0.1 percent) from last month. October 2026: +0.7 % Change in Inventories September 2026 (r): +0.7 % Change in Inventories",
@@ -607,44 +569,6 @@
         "de": {
           "title": "Monatliche Vorverkäufe für Einzelhandel und Lebensmitteldienstleistungen",
           "summary": "Der US-Einzelhandels- und Lebensmitteldienstleistungsumsatz belief sich im November 2026 auf 748,7 Milliarden US-Dollar und blieb damit praktisch unverändert (+/-0,4 Prozent)* gegenüber dem Vormonat. November 2026: 0,0* % Veränderung Oktober 2026 (r): +0,3 % Veränderung"
-        }
-      }
-    },
-    {
-      "title": "President Trump’s Blockbuster G20 Summit Delivers Historic Trade and Security Wins for America",
-      "link": "https://www.whitehouse.gov/releases/2026/12/blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/",
-      "summary": "President Donald J. Trump hosted the world’s most powerful leaders on American soil for a G20 Summit unlike any before it: no climate extremism or anti-growth agendas, just a relentless focus on jobs, energy, trade, and innovation. In two days, President Trump locked in blockbuster trade deals with India and Vietnam, reopened a trade route […] The post President Trump’s Blockbuster G20 Summit Delivers Historic Trade and Security Wins for America appeared first on The White House .",
-      "published_at": "Wed, 16 Dec 2026 03:20:42 +0000",
-      "source": "white_house",
-      "category": "trade",
-      "impact": "medium",
-      "gold_bias": "neutral",
-      "why_key": "trade_neutral",
-      "_translation_hash": "7186b76eee8cde40d14a98fe470306082c23fe7bfdab28738f05beb7fceb06ab",
-      "translations": {
-        "zh-CN": {
-          "title": "特朗普总统轰动一时的 G20 峰会为美国带来历史性的贸易和安全胜利",
-          "summary": "唐纳德·J·特朗普总统在美国本土接待了世界上最有权势的领导人，参加了与以往任何一次不同的 G20 峰会：没有气候极端主义或反增长议程，只有对就业、能源、贸易和创新的不懈关注。两天之内，特朗普总统与印度和越南达成了重磅贸易协议，重新开辟了贸易路线……特朗普总统重磅 G20 峰会为美国带来历史性的贸易和安全胜利，首先出现在白宫。"
-        },
-        "ja": {
-          "title": "トランプ大統領の大ヒットG20サミットが米国に貿易と安全保障の歴史的な勝利をもたらす",
-          "summary": "ドナルド・J・トランプ大統領は、これまでとは異なるG20サミットのために世界の最も強力な指導者たちを米国の地に迎えました。気候変動過激主義や反成長政策はなく、ただ雇用、エネルギー、貿易、イノベーションに執拗に焦点を当てました。 2日間で、トランプ大統領はインドとベトナムとの大規模な貿易協定を締結し、通商ルートを再開した […] トランプ大統領の大規模なG20サミットが米国に歴史的な貿易と安全保障の勝利をもたらした記事は、最初にホワイトハウスに掲載された。"
-        },
-        "zh-TW": {
-          "title": "川普總統轟動一時的 G20 峰會為美國帶來歷史性的貿易和安全勝利",
-          "summary": "唐納德·J·川普總統在美國本土接待了世界上最有權勢的領導人，參加了與以往任何一次不同的 G20 峰會：沒有氣候極端主義或反增長議程，只有對就業、能源、貿易和創新的不懈關注。兩天之內，川普總統與印度和越南達成了重磅貿易協議，重新開闢了貿易路線……川普總統重磅 G20 峰會為美國帶來歷史性的貿易和安全勝利，首先出現在白宮。"
-        },
-        "ko": {
-          "title": "트럼프 대통령의 블록버스터 G20 정상회담, 미국에 역사적인 무역 및 안보 승리 제공",
-          "summary": "도널드 J. 트럼프 대통령은 이전과는 달리 G20 정상회담을 위해 세계에서 가장 강력한 지도자들을 미국 땅에서 초대했습니다. 기후 극단주의나 반성장 의제는 없고 일자리, 에너지, 무역 및 혁신에 대한 끊임없는 초점이 있었습니다. 이틀 만에 트럼프 대통령은 인도 및 베트남과 블록버스터 무역 거래를 체결하고 무역로를 재개했습니다. […] 트럼프 대통령의 블록버스터 G20 정상회담이 미국에 역사적인 무역 및 안보 승리를 제공한다는 게시물이 백악관에 처음 등장했습니다."
-        },
-        "fr": {
-          "title": "Le sommet à succès du G20 du président Trump apporte des victoires historiques en matière de commerce et de sécurité pour l’Amérique",
-          "summary": "Le président Donald J. Trump a accueilli les dirigeants les plus puissants du monde sur le sol américain pour un sommet du G20 sans précédent : pas d’extrémisme climatique ni de programmes anti-croissance, juste une concentration constante sur l’emploi, l’énergie, le commerce et l’innovation. En deux jours, le président Trump a conclu des accords commerciaux à succès avec l’Inde et le Vietnam, a rouvert une route commerciale […] L’article Le sommet à succès du G20 du président Trump apporte des victoires historiques en matière de commerce et de sécurité pour l’Amérique est apparu en premier sur La Maison Blanche."
-        },
-        "de": {
-          "title": "Der Blockbuster-G20-Gipfel von Präsident Trump beschert Amerika historische Handels- und Sicherheitsgewinne",
-          "summary": "Präsident Donald J. Trump empfing die mächtigsten Staats- und Regierungschefs der Welt auf amerikanischem Boden zu einem G20-Gipfel wie noch nie zuvor: kein Klimaextremismus oder wachstumsfeindliche Agenden, sondern nur ein unermüdlicher Fokus auf Arbeitsplätze, Energie, Handel und Innovation. Innerhalb von zwei Tagen schloss Präsident Trump Blockbuster-Handelsabkommen mit Indien und Vietnam ab und eröffnete eine Handelsroute wieder."
         }
       }
     },
@@ -1101,44 +1025,6 @@
         "fr": {
           "title": "Bowman, surveillance et réglementation",
           "summary": "Témoignage devant le Comité des services financiers, Chambre des représentants des États-Unis, Washington, D.C."
-        }
-      }
-    },
-    {
-      "title": "Advance Wholesale Inventories",
-      "link": "https://www.census.gov/econ/indicators/index.html",
-      "summary": "October end-of-month inventories were $1,023.4 billion, up 0.9 percent (+/- 0.4 percent) from last month. October 2026: +0.9 % Change in Inventories September 2026 (r): +0.8 % Change in Inventories",
-      "published_at": "Fri, 27 Nov 2026 08:30:00 -0500",
-      "source": "census",
-      "category": "other",
-      "impact": "low",
-      "gold_bias": "neutral",
-      "why_key": "other_neutral",
-      "_translation_hash": "673af689eceeed66120b5e1d2f0904b27c0756fa760b0083dc42ecddcdfb6133",
-      "translations": {
-        "zh-CN": {
-          "title": "预付批发库存",
-          "summary": "10 月末库存为 10,234 亿美元，比上月增长 0.9%（+/- 0.4%）。 2026 年 10 月：库存变化 +0.9% 2026 年 9 月 (r)：库存变化 +0.8%"
-        },
-        "ja": {
-          "title": "事前の卸売在庫",
-          "summary": "10月の月末在庫は1兆234億ドルで、前月比0.9％（±0.4％）増加した。 2026年10月: +0.9 % 在庫変動 2026年9月(r): +0.8 % 在庫変動"
-        },
-        "ko": {
-          "title": "사전 도매 재고",
-          "summary": "10월 월말 재고는 1조234억 달러로 전월 대비 0.9%(+/-0.4%) 증가했다. 2026년 10월: 재고 변동 +0.9% 2026년 9월(r): 재고 변동 +0.8%"
-        },
-        "zh-TW": {
-          "title": "預付批發庫存",
-          "summary": "10 月末庫存為 10,234 億美元，比上月增長 0.9%（+/- 0.4%）。 2026 年 10 月：庫存變動 +0.9% 2026 年 9 月 (r)：庫存變動 +0.8%"
-        },
-        "de": {
-          "title": "Erweiterte Lagerbestände im Großhandel",
-          "summary": "Die Lagerbestände zum Monatsende im Oktober beliefen sich auf 1.023,4 Milliarden US-Dollar, ein Plus von 0,9 Prozent (+/- 0,4 Prozent) gegenüber dem Vormonat. Oktober 2026: +0,9 % Bestandsveränderung September 2026 (r): +0,8 % Bestandsveränderung"
-        },
-        "fr": {
-          "title": "Avancer les stocks en gros",
-          "summary": "Les stocks de fin de mois d'octobre s'élevaient à 1.023,4 milliards de dollars, en hausse de 0,9 pour cent (+/- 0,4 pour cent) par rapport au mois dernier. Octobre 2026 : +0,9 % Variation des Stocks Septembre 2026 (r) : +0,8 % Variation des Stocks"
         }
       }
     },
@@ -2279,40 +2165,76 @@
       "_translation_hash": "3cf36b7f6c0604e7034eb43f333ae8feac6eac4367d5f6ca80f8a0db7ec3c7f4"
     },
     {
-      "title": "PPI for final demand decreases 0.1% in November; goods decline 1.4%; services rise 0.5%",
-      "link": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
-      "summary": "",
-      "published_at": "2026-12-15T07:50:26.859-05:00",
-      "source": "bls_ppi",
-      "category": "inflation",
-      "impact": "medium",
+      "title": "Personal Income and Outlays, November 2026",
+      "link": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "summary": "Personal income increased $94.3 billion (0.3 percent at a monthly rate) in November, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)-personal income less personal current taxes-increased $85.6 billion (0.3 percent), and personal consumption expenditures (PCE) increased $89.2 billion (0.4 percent). Personal outlays-the sum of PCE, personal interest payments, and personal current transfer payments-increased $96.0 billion in Nove",
+      "published_at": "Wed, 23 Dec 2026 08:30:00 EST",
+      "source": "bea",
+      "category": "growth",
+      "impact": "high",
       "gold_bias": "neutral",
-      "why_key": "inflation_neutral",
-      "_translation_hash": "5ad5d4c2c54622281968c5fcecdfb73dbed82b736a79c576a953a07223167b1d"
+      "why_key": "growth_neutral",
+      "_translation_hash": "3e4353498eb720ac6801e0506c295b8270ba630af849294bb5ea3ceb6c00761e"
     },
     {
-      "title": "PPI for final demand increases 0.3% in October; goods advance 0.5%, services rise 0.2%",
-      "link": "https://www.bls.gov/news.release/archives/ppi_11132026.htm",
-      "summary": "",
-      "published_at": "2026-11-13T07:50:34.956-05:00",
-      "source": "bls_ppi",
-      "category": "inflation",
-      "impact": "medium",
+      "title": "GDP, (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+      "link": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "summary": "Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026 (July, August, and September), according to the third estimate released today by the U.S. Bureau of Economic Analysis (BEA). In the second quarter, real GDP increased 2.2 percent. The contributors to the increase in real GDP in the third quarter were increases in investment, consumer spending, and government spending that were partly offset by a decrease in exports. Imports, which are a subt",
+      "published_at": "Wed, 23 Dec 2026 08:30:00 EST",
+      "source": "bea",
+      "category": "growth",
+      "impact": "high",
       "gold_bias": "neutral",
-      "why_key": "inflation_neutral",
-      "_translation_hash": "c2f9364567be754d6c8a9eeeb80e6f915f5c9d51e44de0250276f9b726366d2b"
+      "why_key": "growth_neutral",
+      "_translation_hash": "5cd322132f15962833f0403ac0d7138f06f5f583d28a7f2b3d291d265628ea59"
     },
     {
-      "title": "PPI for final demand increases 1.3% in September; goods advance 2.6%, services rise 0.8%",
-      "link": "https://www.bls.gov/news.release/archives/ppi_10152026.htm",
-      "summary": "",
-      "published_at": "2026-10-15T07:50:51.146-04:00",
-      "source": "bls_ppi",
-      "category": "inflation",
+      "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
+      "link": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
+      "summary": "Real personal consumption expenditures (PCE) by state increased in 47 states and the District of Columbia in 2025, with the percent change ranging from 5.6 percent in Florida to –0.1 percent in Nebraska and Utah and remained unchanged in South Dakota. Real PCE for the nation increased 2.6 percent in 2025. Real personal income increased in 47 states and the District of Columbia in 2025, with the percent change in real personal income ranging from 5.7 percent in West Virginia to –0.6 percent in Io",
+      "published_at": "Thu, 10 Dec 2026 08:30:00 EST",
+      "source": "bea",
+      "category": "growth",
+      "impact": "high",
+      "gold_bias": "neutral",
+      "why_key": "growth_neutral",
+      "_translation_hash": "143ee9697f4dad4274f57afc5791244d65a7afcd94225170a36204735f8d9e31"
+    },
+    {
+      "title": "U.S. International Trade in Goods and Services, October 2026",
+      "link": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+      "summary": "The U.S. goods and services trade deficit increased in October 2026 according to the U.S. Bureau of Economic Analysis and the U.S. Census Bureau. The deficit increased from $104.5 billion in September (revised) to $120.3 billion in October, as imports increased more than exports. The goods deficit increased $14.6 billion in October to $150.3 billion. The services surplus decreased $1.2 billion in October to $30.0 billion.",
+      "published_at": "Tue, 08 Dec 2026 08:30:00 EST",
+      "source": "bea",
+      "category": "trade",
       "impact": "medium",
       "gold_bias": "neutral",
-      "why_key": "inflation_neutral",
-      "_translation_hash": "8664b1562ed6090060f871b5acf8ca52f23a18c0161d2cf3015acbb3d55c6dad"
+      "why_key": "trade_neutral",
+      "_translation_hash": "01032bbca0a6933ba6f0973e79d593be2800831ab0855b6496154c5acbf61b6f"
+    },
+    {
+      "title": "GDP by County and Personal Income by County, 2025",
+      "link": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+      "summary": "Real gross domestic product (GDP) increased in 2,131 counties, decreased in 947 counties, and was unchanged in 37 counties in 2025. County-level changes ranged from a 127.2 percent increase in Esmeralda County, NV, to a 32.4 percent decline in Haskell County, KS. Personal income, in current dollars, increased in 3,087 counties, and decreased in 28 counties in 2025. County-level changes ranged from a 49.5 percent increase in Cochran County, TX, to a 16.9 percent decline in Haskell County, KS.",
+      "published_at": "Wed, 02 Dec 2026 08:30:00 EST",
+      "source": "bea",
+      "category": "growth",
+      "impact": "high",
+      "gold_bias": "neutral",
+      "why_key": "growth_neutral",
+      "_translation_hash": "d0ab470a3767233e9c8f447e6a0bd23e2f4084ae6b1982abc5969989521c3af6"
+    },
+    {
+      "title": "Personal Income and Outlays, October 2026",
+      "link": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+      "summary": "Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)–personal income less personal current taxes–increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 percent). Personal outlays–the sum of PCE, personal interest payments, and personal current transfer payments–increased $69.3 billion in Oct",
+      "published_at": "Wed, 25 Nov 2026 08:30:00 EST",
+      "source": "bea",
+      "category": "growth",
+      "impact": "high",
+      "gold_bias": "neutral",
+      "why_key": "growth_neutral",
+      "_translation_hash": "273c815d2000a86d80dab91da4b702b546a64a199e1d862f65c2e00666fd60ca"
     }
   ]
 }
