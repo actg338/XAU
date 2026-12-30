@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-30T16:34:27.715646+00:00",
-  "treasuryDate": "2026-12-29T00:00:00",
-  "us2y": 4.85,
-  "us10y": 5.07,
-  "real10y": 2.89,
-  "xauusd": 3529.28,
-  "dxy": 106.92,
+  "updatedAt": "2026-12-30T22:27:30.396966+00:00",
+  "treasuryDate": "2026-12-30T00:00:00",
+  "us2y": 4.83,
+  "us10y": 5.06,
+  "real10y": 2.9,
+  "xauusd": 3526.64,
+  "dxy": 106.94,
   "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml",
   "note": "Treasury yields are end-of-day; XAUUSD and DXY use the latest site snapshot."
 }
