@@ -1,16 +1,15 @@
 {
-  "generated_at": "2026-12-30T08:39:48.602814+00:00",
+  "generated_at": "2026-12-30T16:34:30.975789+00:00",
   "direction": "bearish",
   "label_key": "mild_bearish",
-  "confidence": 79,
-  "score": -24,
+  "confidence": 89,
+  "score": -33,
   "drivers": [
     "fedwatch",
+    "xau",
     "dxy"
   ],
-  "counter_risks": [
-    "xau"
-  ],
+  "counter_risks": [],
   "top_news": [
     {
       "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
@@ -32,10 +31,10 @@
     }
   ],
   "next_event": {
-    "event_key": "bls_release",
-    "title": "Metropolitan Area Employment and Unemployment (Monthly)",
-    "starts_at": "2026-12-30T15:00:00+00:00",
-    "impact": "medium",
+    "event_key": "jolts",
+    "title": "Job Openings and Labor Turnover Survey",
+    "starts_at": "2027-01-05T15:00:00+00:00",
+    "impact": "high",
     "source": "BLS",
     "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
   }
