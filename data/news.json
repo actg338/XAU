@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T22:27:32.724574+00:00",
+  "fetched_at": "2026-12-31T02:58:14.892848+00:00",
   "total": 118,
   "items": [
     {
@@ -729,7 +729,7 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "summary": "Federal Reserve issues FOMC statement",
       "published_at": "Wed, 9 Dec 2026 19:00:00 GMT",
-      "source": "fed_press",
+      "source": "fed_policy",
       "category": "monetary_policy",
       "impact": "high",
       "gold_bias": "neutral",
@@ -767,7 +767,7 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
       "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
       "published_at": "Wed, 9 Dec 2026 19:00:00 GMT",
-      "source": "fed_press",
+      "source": "fed_policy",
       "category": "monetary_policy",
       "impact": "high",
       "gold_bias": "neutral",
@@ -1033,7 +1033,7 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
       "summary": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
       "published_at": "Tue, 24 Nov 2026 19:00:00 GMT",
-      "source": "fed_press",
+      "source": "fed_policy",
       "category": "other",
       "impact": "low",
       "gold_bias": "neutral",
@@ -2161,28 +2161,28 @@
       "_translation_hash": "eb18da463121b0d2c9cd94121ed8c59b235586218cc502f3c4f35ddf2611ec44"
     },
     {
-      "title": "CPI for all items decreases 0.1% in November; gasoline falls",
-      "link": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "title": "October job openings, hires, and total separations change little",
+      "link": "https://www.bls.gov/news.release/archives/jolts_12012026.htm",
       "summary": "",
-      "published_at": "2026-12-10T08:00:44.161-05:00",
-      "source": "bls_cpi",
-      "category": "inflation",
-      "impact": "high",
+      "published_at": "2026-12-01T09:20:31.487-05:00",
+      "source": "bls_jolts",
+      "category": "labor",
+      "impact": "medium",
       "gold_bias": "neutral",
-      "why_key": "inflation_neutral",
-      "_translation_hash": "2e9f83bf6b2fc1d5d9fcf6bb72d877358f003b57760184f04cb280f100588331"
+      "why_key": "labor_neutral",
+      "_translation_hash": "6bdeffea4e8dd76181f6b41b99a995adaa9e67a7ab13feb220169a9c46203c31"
     },
     {
-      "title": "CPI for all items increases 0.4% in October; shelter rises",
-      "link": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
+      "title": "September job openings, hires, and total separations change little; quits increase",
+      "link": "https://www.bls.gov/news.release/archives/jolts_11032026.htm",
       "summary": "",
-      "published_at": "2026-11-10T07:55:47.272-05:00",
-      "source": "bls_cpi",
-      "category": "inflation",
-      "impact": "high",
+      "published_at": "2026-11-03T09:20:35.968-05:00",
+      "source": "bls_jolts",
+      "category": "labor",
+      "impact": "medium",
       "gold_bias": "neutral",
-      "why_key": "inflation_neutral",
-      "_translation_hash": "d4e1f4bd825e1b0ab0b3497f79b688eab249440fc5dec9e8a5eb0c7e6c81a3b9"
+      "why_key": "labor_neutral",
+      "_translation_hash": "aba05dda7c4881b1e6a1543222947192fb6495eea12f35d6128c0ee08213d6d3"
     }
   ]
 }
